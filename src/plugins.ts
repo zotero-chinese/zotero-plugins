@@ -785,6 +785,15 @@ export const plugins: PluginInfoBase[] = [
     publishInShadow: true,
   },
   {
+    repo: 'colin4k/renota-zotero',
+    summaryZh: '在 PDF、EPUB 和网页快照中结合阅读位置进行问答、翻译与知识检索，需自备模型 API Key；云同步为可选付费功能。',
+    keywords: ['阅读助手', '知识库', 'MCP', 'EPUB'],
+    releases: [],
+    tags: ['ai', 'reader', 'notes'],
+    discoverReleases: true,
+    publishInShadow: true,
+  },
+  {
     repo: 'CommanderPho/zotero-desktop-annotation',
     summaryZh: '增强 PDF 阅读器批注的工具快捷键、文字样式记忆、复制粘贴及便笺图标显示。',
     keywords: [
@@ -1208,6 +1217,15 @@ export const plugins: PluginInfoBase[] = [
     discoverReleases: true,
   },
   {
+    repo: 'ElsieHu/zot-owl',
+    summaryZh: '提供双语对照、骨架图导读、划词提问和笔记核对；AI 功能需配置模型，可选接入 MinerU 和 Translate for Zotero。',
+    keywords: ['双语阅读', '思维导图', '笔记核对', 'MinerU'],
+    releases: [],
+    tags: ['ai', 'reader', 'notes'],
+    discoverReleases: true,
+    publishInShadow: true,
+  },
+  {
     repo: 'endoretic/zotero-wallpaper',
     releases: [
       {
@@ -1466,6 +1484,15 @@ export const plugins: PluginInfoBase[] = [
       'utility',
     ],
     discoverReleases: true,
+  },
+  {
+    repo: 'GenePad/wps-citation',
+    summaryZh: '在 WPS 文字中插入和编辑 Zotero 引文、参考文献与笔记，支持刷新及与 Word 引文域互通；需安装 WPS。',
+    keywords: ['WPS', '引文', '参考文献'],
+    releases: [],
+    tags: ['writing', 'integration'],
+    discoverReleases: true,
+    publishInShadow: true,
   },
   {
     repo: 'GinixStudy/zotero-browser',
@@ -1997,6 +2024,16 @@ export const plugins: PluginInfoBase[] = [
       'reader',
     ],
     discoverReleases: true,
+  },
+  {
+    repo: 'Inkging/zotero-position-links',
+    nameZh: '双向位置关联',
+    summaryZh: '在跨文献批注和页面间建立双向关联，支持多目标筛选与前进后退；关联数据仅存本机，当前版本需手动更新。',
+    keywords: ['批注关联', '页面关联', '双向链接'],
+    releases: [],
+    tags: ['reader'],
+    discoverReleases: true,
+    publishInShadow: true,
   },
   {
     repo: 'introfini/mcp-server-zotero-dev',
@@ -2697,6 +2734,21 @@ export const plugins: PluginInfoBase[] = [
       'metadata',
     ],
     discoverReleases: true,
+  },
+  {
+    repo: 'lemingshen/Prism',
+    nameZh: 'Prism AI 科研助手',
+    summaryZh: '提供多模态论文问答、溯源跳转、文献提取矩阵和审批后写库，支持 MCP；需自备模型 API Key 或配置本地模型。',
+    keywords: ['Prism', 'AI', '论文问答', '文献提取', 'MCP'],
+    releases: [],
+    tags: [
+      'ai',
+      'reader',
+      'writing',
+      'productivity',
+    ],
+    discoverReleases: true,
+    publishInShadow: true,
   },
   {
     repo: 'lianghx123/zoteroknowledgemcp',
@@ -4609,6 +4661,30 @@ export const plugins: PluginInfoBase[] = [
     publishInShadow: true,
   },
   {
+    repo: 'Shir0Ai/zotero-if-grid',
+    nameZh: 'IF Grid 影响因子宫格视图',
+    summaryZh: '以宫格或瀑布流浏览文献，显示并排序期刊影响因子；查询数据需配置自己的 EasyScholar Key。',
+    keywords: ['影响因子', '宫格视图', '瀑布流', 'EasyScholar'],
+    releases: [],
+    tags: ['interface', 'metadata'],
+    discoverReleases: true,
+    publishInShadow: true,
+  },
+  {
+    repo: 'soheilsa-dev/byline-finder',
+    summaryZh: '从网页快照、在线页面和 Wayback Machine 补全作者与发布日期，为 PDF 创建文献父条目，并显示来源及支持撤销。',
+    keywords: [
+      '网页作者',
+      '发布日期',
+      '元数据',
+      'Wayback Machine',
+    ],
+    releases: [],
+    tags: ['metadata'],
+    discoverReleases: true,
+    publishInShadow: true,
+  },
+  {
     repo: 'SolveSaint/RSSrch-for-Zotero',
     releases: [
       {
@@ -5850,6 +5926,15 @@ export const plugins: PluginInfoBase[] = [
       'ai',
     ],
     discoverReleases: true,
+  },
+  {
+    repo: 'yckbz/zotero-vectorize',
+    summaryZh: '提供跨语言语义检索、PDF 段落跳转和后台向量索引，支持本地 MCP；默认本地推理，首次需下载模型，也可接入 Ollama 或模型 API。',
+    keywords: ['语义搜索', '向量检索', '跨语言检索', 'MCP', '本地模型'],
+    releases: [],
+    tags: ['ai', 'reader', 'productivity'],
+    discoverReleases: true,
+    publishInShadow: true,
   },
   {
     repo: 'yfengup/notion-item-opener-for-zotero',
