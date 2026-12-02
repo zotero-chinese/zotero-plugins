@@ -58,7 +58,7 @@ test('missing or invalid source dates fail instead of publishing collection time
       { name: 'other.xpi', updated_at: '2026-01-01T00:00:00Z' },
     ],
   })), /update time unavailable/)
-  await assert.rejects(getCustomReleaseDate('https://example.org/plugin.xpi'), /Unsupported custom release date source/)
+  await assert.rejects(getCustomReleaseDate('http://example.org/plugin.xpi'), /Unsupported custom release date source/)
 })
 
 test('a failed Gitee lookup leaves every release unchanged after another date has resolved', async () => {
@@ -109,4 +109,18 @@ test('raw GitHub packages use the last file commit at the pinned ref', async () 
   })
   assert.equal(date, '2026-11-19T00:00:00.000Z')
   await assert.rejects(getCustomReleaseDate(url, async () => []), /update time unavailable/)
+})
+
+test('HTTPS publisher packages use Last-Modified and reject missing or invalid metadata', async () => {
+  const url = 'https://publisher.example/downloads/2.3/plugin.xpi'
+  const date = await getCustomReleaseDate(url, undefined, undefined, async (request) => {
+    assert.equal(request, url)
+    return 'Fri, 27 Nov 2026 17:03:32 GMT'
+  })
+  assert.equal(date, '2026-11-27T17:03:32.000Z')
+  for (const value of [null, 'invalid'])
+    await assert.rejects(getCustomReleaseDate(url, undefined, undefined, async () => value), /update time unavailable/)
+  await assert.rejects(getCustomReleaseDate(url, undefined, undefined, async () => {
+    throw new Error('HEAD unavailable')
+  }), /HEAD unavailable/)
 })
