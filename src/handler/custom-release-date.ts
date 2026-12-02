@@ -4,6 +4,7 @@ import { ofetch } from 'ofetch'
 import { getRelease } from '../utils/github.js'
 
 type FetchCommits = (url: string) => Promise<{ commit?: { committer?: { date?: string } } }[]>
+type FetchLastModified = (url: string) => Promise<string | null>
 type FindRelease = (owner: string, repo: string, tag: string) => Promise<{ assets: { name: string, updated_at: string }[] } | undefined>
 
 /** Correct external shadow dates only after every Gitee file date has resolved. */
@@ -29,6 +30,7 @@ export async function getCustomReleaseDate(
       : undefined,
   }),
   findRelease: FindRelease = getRelease,
+  fetchLastModified: FetchLastModified = async url => (await ofetch.raw(url, { method: 'HEAD', timeout: 60000, retry: 2 })).headers.get('last-modified'),
 ): Promise<string> {
   const url = new URL(downloadUrl)
   const gitee = url.pathname.match(/^\/([^/]+)\/([^/]+)\/raw\/([^/]+)\/(.+)$/)
@@ -61,6 +63,9 @@ export async function getCustomReleaseDate(
       ? decodeURIComponent(tag)
       : 'latest')
     date = release?.assets.find(asset => asset.name === decodeURIComponent(file))?.updated_at
+  }
+  else if (url.protocol === 'https:') {
+    date = await fetchLastModified(downloadUrl) ?? undefined
   }
   else {
     throw new Error(`Unsupported custom release date source: ${downloadUrl}`)

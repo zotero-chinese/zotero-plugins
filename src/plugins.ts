@@ -163,6 +163,15 @@ export const plugins: PluginInfoBase[] = [
     publishInShadow: true,
   },
   {
+    repo: 'alexplaka/Zocrates',
+    summaryZh: '提供文库问答、证据摘录与文献关系分析；需本地 Python 后端、模型 API 或本地模型，项目建议至少 8 GB 内存及约 7 GB 磁盘空间。',
+    keywords: ['AI', '研究助手', '证据溯源', 'MCP'],
+    releases: [],
+    tags: ['ai', 'reader', 'visualization'],
+    discoverReleases: true,
+    publishInShadow: true,
+  },
+  {
     repo: 'alima-webdev/zotero-review-assistant',
     releases: [
       {
@@ -1710,6 +1719,32 @@ export const plugins: PluginInfoBase[] = [
     discoverReleases: true,
   },
   {
+    repo: 'huahsinsun/zotero-google-scholar-citation-count',
+    nameZh: 'Research Metrics 引用次数与期刊分区',
+    summaryZh: '查询 OpenAlex、Crossref 和 Google Scholar 被引次数及 SJR 分区；此分支与原版同 ID，安装会替换原版，当前更新清单仍指向原项目。',
+    description: 'Research Metrics fork: citation counts and SJR quartiles. Shares the original plugin ID and replaces it; this release still points to the original project for updates.',
+    keywords: [
+      '引用次数',
+      'SJR',
+      '期刊分区',
+      'Research Metrics',
+    ],
+    releases: [],
+    tags: ['metadata'],
+    discoverReleases: true,
+    publishInShadow: true,
+  },
+  {
+    repo: 'huahsinsun/zotero-reading-mentor',
+    nameZh: '文献导师',
+    summaryZh: '在阅读器侧栏结合全文、当前页、选段和批注进行问答，支持 Markdown、公式和页码跳转；需自行配置 OpenAI 兼容模型接口。',
+    keywords: ['Reading Mentor', '文献伴读', 'AI', 'Qwen'],
+    releases: [],
+    tags: ['ai', 'reader'],
+    discoverReleases: true,
+    publishInShadow: true,
+  },
+  {
     repo: 'Huoyuuu/zotero-ai-latex',
     releases: [
       {
@@ -1941,6 +1976,16 @@ export const plugins: PluginInfoBase[] = [
       'ai',
       'reader',
     ],
+    discoverReleases: true,
+    publishInShadow: true,
+  },
+  {
+    repo: 'iliasbeshimov/zotero-atlas',
+    summaryZh: '搜索、安装和管理插件，显示第三方目录评分并可暂停未经其审核的更新；默认上传插件清单、版本和启用状态等信息，可在设置中关闭。',
+    description: 'Find, install and manage plugins using third-party catalogue grades, with optional update holding. Sharing the installed-plugin list, versions, enabled state and system metadata is on by default and can be disabled in settings.',
+    keywords: ['插件管理', '插件安装', '更新管理', 'Atlas'],
+    releases: [],
+    tags: ['productivity', 'integration'],
     discoverReleases: true,
     publishInShadow: true,
   },
@@ -2706,6 +2751,32 @@ export const plugins: PluginInfoBase[] = [
       'utility',
     ],
     discoverReleases: true,
+  },
+  {
+    repo: 'lartpang/zotero-fulltext-plus',
+    nameZh: '全文增强',
+    summaryZh: '并行查找可用全文，支持超时取消、引用信息检查与撤销，并可从本地文件夹匹配 PDF；作者已实测 Zotero 10，8、9 尚未实测。',
+    keywords: [
+      'Fulltext Plus',
+      '查找全文',
+      'PDF',
+      'OpenAlex',
+      'Unpaywall',
+    ],
+    releases: [],
+    tags: ['attachment', 'metadata', 'productivity'],
+    discoverReleases: true,
+    publishInShadow: true,
+  },
+  {
+    repo: 'lartpang/zotero-ref-peek',
+    nameZh: '引文侧览',
+    summaryZh: '点击 PDF 中的引文、图表或章节链接，在分屏侧栏查看并高亮目标，保留正文阅读位置；悬停显示单条引文卡片。',
+    keywords: ['Ref Peek', '引用', '分屏', '悬停预览'],
+    releases: [],
+    tags: ['reader'],
+    discoverReleases: true,
+    publishInShadow: true,
   },
   {
     repo: 'leike0813/Zotero-Skills',
@@ -4574,6 +4645,15 @@ export const plugins: PluginInfoBase[] = [
     discoverReleases: true,
   },
   {
+    repo: 'seojihyuk26/reference-search-zotero',
+    summaryZh: '双击 PDF 参考文献通过 DOI、arXiv、Crossref 或搜索引擎打开原文，右键导入文献库，支持 DOI 查重及当前分类归档。',
+    keywords: ['参考文献', 'DOI', 'arXiv', 'Crossref'],
+    releases: [],
+    tags: ['reader', 'metadata'],
+    discoverReleases: true,
+    publishInShadow: true,
+  },
+  {
     repo: 'serbernardo/zotero-assistente-ia',
     summaryZh: '使用用户配置的 AI 阅读、评价和比较论文，生成思维导图。',
     keywords: ['AI Assistant', '论文问答', '思维导图'],
@@ -6054,6 +6134,23 @@ export const plugins: PluginInfoBase[] = [
     releases: [],
     tags: ['integration'],
     discoverReleases: true,
+    publishInShadow: true,
+  },
+  {
+    repo: 'yiyangbyts/twintext-document-engine',
+    nameZh: 'TwinText 双语对照翻译',
+    summaryZh: '在 PDF 阅读器中对照翻译并导出笔记或文件；基础版免费，Pro/Pro+ 付费，翻译依赖所选服务。安装包来自官网，GitHub 仅公开文档引擎。',
+    description: 'TwinText PDF bilingual translation and export. Free basic edition with paid Pro/Pro+ features; text is sent to the selected translation service. The plugin package is supplied by twintext.tech; this GitHub repository contains the document engine only.',
+    keywords: ['TwinText', '双语对照', '全文翻译', 'PDF'],
+    releases: [
+      {
+        targetZoteroVersion: '10',
+        tagName: 'custom',
+        customLink: 'https://twintext.tech/downloads/2.3.32/twintext.xpi',
+      },
+    ],
+    tags: ['reader', 'ai'],
+    discoverReleases: false,
     publishInShadow: true,
   },
   {
