@@ -1118,6 +1118,31 @@ export const plugins: PluginInfoBase[] = [
     publishInShadow: true,
   },
   {
+    repo: 'Drew131382/zotero-paper-questions',
+    nameZh: '问读',
+    summaryZh: 'Zotero 原生右侧边栏 AI 论文解读插件：支持 OpenAI 兼容 API 直连与本地 CLI，提供精炼中文概览、原生学术可视化图解、物理页码跳转、多轮追问论文与全库检索。',
+    keywords: [
+      'Paper Questions',
+      '问读',
+      'AI 论文解读',
+      '侧边栏',
+      '论文概览',
+      '可视化图解',
+      '多轮追问',
+      '页码跳转',
+      'DeepSeek',
+      'OpenAI API',
+    ],
+    releases: [],
+    tags: [
+      'ai',
+      'reader',
+      'visualization',
+    ],
+    discoverReleases: true,
+    publishInShadow: true,
+  },
+  {
     repo: 'DrinkTea905/zotero-paper-outline',
     releases: [
       {
