@@ -1,0 +1,78 @@
+name: 新插件收录 / New plugin
+description: 提交一个插件及其源码许可、收费信息 / Submit one plugin with licensing and pricing details.
+title: '[新插件收录] '
+body:
+  - type: input
+    id: plugin-name
+    attributes:
+      label: 插件名称 / Plugin name
+    validations:
+      required: true
+  - type: input
+    id: repository
+    attributes:
+      label: 仓库地址 / Repository URL
+      placeholder: https://github.com/owner/plugin
+    validations:
+      required: true
+  - type: textarea
+    id: purpose
+    attributes:
+      label: 用途 / Purpose
+    validations:
+      required: true
+  - type: input
+    id: release
+    attributes:
+      label: 发布／下载地址 / Release or download URL
+      placeholder: https://github.com/owner/plugin/releases
+    validations:
+      required: true
+  - type: input
+    id: compatibility
+    attributes:
+      label: 支持的 Zotero 版本 / Supported Zotero versions
+    validations:
+      required: true
+  - type: dropdown
+    id: source-status
+    attributes:
+      label: 插件源码状态 / Plugin source status
+      options:
+        - 开源 / Open source
+        - 源码公开但采用非开源许可或未提供许可 / Source available under a non-open-source or unspecified license
+        - 闭源或部分闭源 / Closed or partially closed source
+    validations:
+      required: true
+  - type: textarea
+    id: license
+    attributes:
+      label: 许可证与依据 / License and evidence
+      description: 针对插件本体提供源码及 LICENSE／条款链接；未提供许可、部分闭源或混合许可时注明范围。Link the plugin source and LICENSE/terms; specify missing licenses, partially closed source or mixed licensing.
+    validations:
+      required: true
+  - type: dropdown
+    id: pricing
+    attributes:
+      label: 插件收费模式 / Plugin pricing
+      description: 开源与免费分别填写；仅提供免费试用的选「付费」。Open source does not imply free; a trial-only offering counts as paid.
+      options:
+        - 免费 / Free
+        - 付费 / Paid
+        - 免费，含付费功能 / Free with paid features
+    validations:
+      required: true
+  - type: textarea
+    id: pricing-details
+    attributes:
+      label: 免费范围、付费项目及定价链接 / Free features, paid features and pricing URL
+      description: 说明免费功能／额度、付费功能、买断／订阅／按量计费、试用限制及官方定价或说明链接；没有收费项目填「无」。Describe free features/quotas, paid features, billing model, trial limits and link official pricing/docs; write “None” if there are no paid features.
+    validations:
+      required: true
+  - type: textarea
+    id: service-costs
+    attributes:
+      label: 第三方服务费用 / Third-party service costs
+      description: 如需用户自备 AI API 或云服务，说明涉及功能、是否必需及服务商计费链接；没有填「无」。For user-provided APIs/cloud services, list affected features, whether required and provider pricing; write “None” if absent.
+    validations:
+      required: true
