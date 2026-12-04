@@ -4,14 +4,34 @@ This repository maintains a local Zotero plugin catalog and independently collec
 
 ## New plugins and plugin updates
 
-We are accepting new plugin submissions and updates to existing plugin information again. Contributions are welcome through an [issue](https://github.com/zotero-chinese/zotero-plugins/issues/new) or pull request.
+We are accepting new plugin submissions and updates to existing plugin information again. Contributions are welcome through an [issue](https://github.com/zotero-chinese/zotero-plugins/issues/new/choose) or pull request.
 
 [Submission guide and listing badge instructions](https://github.com/zotero-chinese/zotero-plugins/issues/374)
 
-- For a new plugin, include the repository URL, a brief description, a release/download link and the supported Zotero versions. For a pull request, add an entry to `src/plugins.ts` in repository-name order, with `repo`, `tags`, `releases` and `discoverReleases: true`. An empty `releases` array enables discovery of the latest stable release.
-- Plugin updates: describe the correction, such as a repository transfer, category, download URL or historical compatibility range, and include supporting links.
+- For a new plugin, include the repository URL, a brief description, a release/download link, the supported Zotero versions, and the source/license and pricing disclosures below. For a pull request, add an entry to `src/plugins.ts` in repository-name order, with `repo`, `tags`, `releases` and `discoverReleases: true`. An empty `releases` array enables discovery of the latest stable release.
+- Plugin updates: describe the correction, such as a repository transfer, category, download URL, historical compatibility range, license or pricing model, and include supporting links. Submit an update when licensing, free features or pricing changes.
 
 The collector checks the latest stable release, so ordinary version releases generally require no manual catalog edit. Historical release selectors still need maintenance for older Zotero versions. Reviewed submissions enter the local catalog after merging; store availability depends on publication builds and the website's configured data source.
+
+### Source, license and pricing disclosures
+
+Every new plugin submission must include the following in its PR or issue body. Submit one plugin per issue form; describe each plugin separately in a batch PR. Open source and free of charge are independent: an open-source plugin may charge for access or features.
+
+| Information | Required disclosure |
+| --- | --- |
+| Plugin source status | Choose **open source**, **source available under a non-open-source or unspecified license**, or **closed or partially closed source**. |
+| License and evidence | Link to the source and LICENSE for open-source plugins. Otherwise explain source availability and license terms, explicitly noting any unspecified license. Specify the scope of mixed licensing or partially closed source. This concerns the plugin itself; disclose external services separately. |
+| Plugin pricing | Choose one of the three models below. |
+| Free and paid features | Explain free features/quotas, paid features, one-time/subscription/usage-based charges, and link to official pricing or documentation. Write “None” if there are no paid features. |
+| Third-party service costs | State whether API, model or cloud services incur separate fees, which features use them, whether they are required, and link to provider pricing. Write “None” if there are no such costs. |
+
+Pricing models:
+
+- **Free**: the plugin and its own features are free of charge. Optional donations do not count as paid features.
+- **Paid**: use requires a purchase, subscription or usage-based payment. A limited-time or limited-use free trial also belongs here; explain its limits.
+- **Free with paid features**: non-trial free features or recurring free quotas are available, with additional paid features, subscriptions or services, similar to an app store’s “in-app purchases” disclosure.
+
+A free plugin that requires the user’s own paid AI API should be marked “Free”, with those costs disclosed separately. If the plugin author also sells features, subscriptions or credits, choose “Paid” or “Free with paid features” as applicable. Put these disclosures in the submission body; do not add undefined fields to `src/plugins.ts`.
 
 ## Listed badge
 
