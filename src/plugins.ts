@@ -3524,6 +3524,26 @@ export const plugins: PluginInfoBase[] = [
     discoverReleases: true,
   },
   {
+    repo: 'Nemo4110/zotwiki-releases',
+    summaryZh: '把 LLM Wiki 工作流放进 Zotero 侧栏，支持 PDF 图表精读、强证据校验、Obsidian 知识页输出、Zotero 双向镜像与实时改元数据；闭源托管，免自备 API Key，需使用 30 天 Pass 卡密。',
+    keywords: [
+      'ZotWiki',
+      'LLM Wiki',
+      'Obsidian',
+      '知识页',
+      '论文精读',
+      'AI',
+    ],
+    releases: [],
+    tags: [
+      'ai',
+      'notes',
+      'integration',
+      'metadata',
+    ],
+    discoverReleases: true,
+  },
+  {
     repo: 'nian1147/-61-',
     releases: [
       {
