@@ -3095,6 +3095,16 @@ export const plugins: PluginInfoBase[] = [
     discoverReleases: true,
   },
   {
+    repo: 'magicx09/zotero-mac-tray',
+    nameZh: 'Zotero Mac 菜单栏与 Dock 控制',
+    summaryZh: '在 macOS 上关闭主窗口时从 Dock 和 Cmd+Tab 彻底隐藏，改为驻留顶部菜单栏托盘，同时保持 Word 插件与本地后台服务运行。',
+    keywords: ['macOS', 'Dock', '菜单栏', '托盘', '后台运行', 'Word'],
+    releases: [],
+    tags: ['interface', 'utility'],
+    discoverReleases: true,
+    publishInShadow: true,
+  },
+  {
     repo: 'MaiZiPiaoPiao/InkBridge',
     releases: [
       {
