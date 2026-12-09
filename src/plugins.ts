@@ -4046,6 +4046,12 @@ export const plugins: PluginInfoBase[] = [
     discoverReleases: true,
   },
   {
+    repo: 'purplelink-llc/purplelink-zotero',
+    releases: [],
+    tags: ['writing', 'integration'],
+    discoverReleases: true,
+  },
+  {
     repo: 'qingpy/zotero-pdf2md',
     releases: [
       {
