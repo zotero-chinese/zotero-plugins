@@ -408,6 +408,12 @@ export const plugins: PluginInfoBase[] = [
     publishInShadow: true,
   },
   {
+    repo: 'Asstrole/zotero-taxonomy-notetaker',
+    releases: [],
+    tags: ['notes', 'integration'],
+    discoverReleases: true,
+  },
+  {
     repo: 'astro-koko/deepseek-copilot-for-zotero',
     releases: [
       {
