@@ -6221,6 +6221,23 @@ export const plugins: PluginInfoBase[] = [
     publishInShadow: true,
   },
   {
+    repo: 'yuwenfu9/zotero-huawei-drive',
+    nameZh: '华为云盘同步',
+    summaryZh: '以本机 WebDAV 把 Zotero 附件同步到用户自己的华为云盘，并在云端维护可按编号检索的目录。',
+    keywords: ['华为云盘', 'WebDAV', '附件同步', '坚果云替代'],
+    releases: [
+      {
+        targetZoteroVersion: '7',
+        tagName: 'v0.6.0',
+        assetName: 'zotero-huawei-drive-0.6.0.xpi',
+      },
+    ],
+    tags: [
+      'attachment',
+    ],
+    discoverReleases: true,
+  },
+  {
     repo: 'ZBigFish/zotero-ccf-rank',
     releases: [
       {
