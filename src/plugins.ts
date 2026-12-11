@@ -3036,6 +3036,27 @@ export const plugins: PluginInfoBase[] = [
     discoverReleases: true,
   },
   {
+    repo: 'luckilygou86/research-copilot-zotero',
+    summaryZh: '面向 Zotero 7–10 的原生侧栏 AI 学术研究助手，支持自备 OpenAI 兼容 API（BYOK）、PDF 与多文献参考、AskPDF 本地 RAG、划词浮层翻译、AI 三级大纲、原文锚定批注以及 Better Notes / Obsidian 联动。',
+    keywords: [
+      'Research Copilot',
+      'AI',
+      'GPT',
+      'RAG',
+      'PDF',
+      '划词翻译',
+      '大纲',
+      '批注',
+    ],
+    releases: [],
+    tags: [
+      'ai',
+      'reader',
+      'notes',
+    ],
+    discoverReleases: true,
+  },
+  {
     repo: 'LuckYang1/PDF-to-md',
     releases: [
       {
