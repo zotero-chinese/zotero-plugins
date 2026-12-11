@@ -3803,6 +3803,26 @@ export const plugins: PluginInfoBase[] = [
     publishInShadow: true,
   },
   {
+    repo: 'oomol-lab/zotero-pdf-craft',
+    summaryZh: '调用 PDF Craft API 在 Zotero 内保留原排版翻译学术 PDF、OCR 扫描文献为 EPUB 或 Markdown，并生成双语 EPUB 自动附加到条目。',
+    keywords: [
+      'PDF Craft',
+      'PDF翻译',
+      '保留排版翻译',
+      'OCR',
+      '扫描版PDF',
+      'EPUB',
+      '双语EPUB',
+      'Markdown',
+    ],
+    releases: [],
+    tags: [
+      'ai',
+      'attachment',
+    ],
+    discoverReleases: true,
+  },
+  {
     repo: 'origin652/zotero-assistant',
     releases: [
       {
