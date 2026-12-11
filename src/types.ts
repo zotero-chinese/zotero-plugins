@@ -17,6 +17,12 @@ export interface PluginInfoBase {
   description?: string
   /** Search terms and familiar names, separate from repository aliases. */
   keywords?: string[]
+  /** Pricing and source availability verified for the storefront. */
+  disclosure?: {
+    pricing: ('free' | 'freemium' | 'subscription' | 'one-time' | 'usage-based' | 'other')[]
+    openSource: 'open' | 'partial' | 'closed'
+    pricingNotes: string
+  }
   /**
    * 插件的发布地址信息
    */

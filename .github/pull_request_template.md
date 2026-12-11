@@ -14,6 +14,7 @@ English: https://github.com/zotero-chinese/zotero-plugins/blob/main/README.md#so
 - 用途 / Purpose:
 - 发布／下载地址 / Release or download URL:
 - 支持的 Zotero 版本 / Supported Zotero versions:
+
 **付费形式 / Pricing** <!-- 可多选。「免费」单选。有长期免费版和付费升级时选「部分免费」及收费方式。仅限试用时选到期后的收费方式。Select all that apply. Choose Free alone, Freemium together with the paid methods, or the post-trial billing methods for trial-only access. -->
 
 - [ ] 免费 / Free
@@ -29,10 +30,12 @@ English: https://github.com/zotero-chinese/zotero-plugins/blob/main/README.md#so
 - [ ] 部分开源 / Partially open source
 - [ ] 非开源 / Not open source
 
-**插件备注 / Plugin notes**
+- 许可证或条款链接 / License or terms: <!-- 部分开源请说明范围，无许可证请注明。Identify any partially open components or missing license. -->
 
-<!-- 附许可证或条款链接。部分开源请写明开放范围，未提供许可请注明。涉及收费时，说明免费额度、付费功能及试用限制，并附定价链接。若第三方服务另收费，注明涉及功能、是否必需及计费链接。
-Link the license or terms, or state if none are provided. For a partially open-source plugin, identify the open components. Where applicable, describe free limits, paid features, trials and pricing. Identify any third-party fees, affected features and whether the service is required, and link its rates. -->
+**插件付费备注 / Plugin pricing notes**
+
+<!-- 简述免费与付费功能、试用限制及第三方服务费用（必需或可选）。有收费项目请另附定价链接，供审核核对。同步更新 src/plugins.ts 条目的 disclosure。
+Summarize free and paid features, trials and any required or optional third-party fees. Include supporting pricing links for review and update the entry's disclosure in src/plugins.ts. -->
 
 ## 验证 / Validation
 

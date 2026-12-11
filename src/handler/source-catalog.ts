@@ -24,7 +24,7 @@ export function applyCatalogMetadata(published: PluginInfo[], sources: PluginInf
     repo.toLowerCase(),
     p,
   ] as const)))
-  return published.map((plugin) => {
+  return published.map(({ disclosure: _upstreamDisclosure, ...plugin }) => {
     const source = catalog.get(plugin.repo.toLowerCase())
     return source
       ? {
@@ -33,6 +33,7 @@ export function applyCatalogMetadata(published: PluginInfo[], sources: PluginInf
           nameZh: source.nameZh,
           summaryZh: source.summaryZh,
           keywords: source.keywords,
+          ...(source.disclosure && { disclosure: source.disclosure }),
         }
       : plugin
   })
