@@ -55,7 +55,7 @@ body:
     id: pricing
     attributes:
       label: 插件收费模式 / Plugin pricing
-      description: 开源与免费分别填写；仅提供免费试用的选「付费」。Open source does not imply free; a trial-only offering counts as paid.
+      description: 免费下载安装不代表免费使用；仅提供免费试用的选「付费」。用户自备 API 等第三方费用在下方另填。Free installation does not imply free use; trial-only access counts as paid. Disclose third-party API costs separately below.
       options:
         - 免费 / Free
         - 付费 / Paid
@@ -65,8 +65,14 @@ body:
   - type: textarea
     id: pricing-details
     attributes:
-      label: 免费范围、付费项目及定价链接 / Free features, paid features and pricing URL
-      description: 说明免费功能／额度、付费功能、买断／订阅／按量计费、试用限制及官方定价或说明链接；没有收费项目填「无」。Describe free features/quotas, paid features, billing model, trial limits and link official pricing/docs; write “None” if there are no paid features.
+      label: 免费范围与付费方式 / Free features and pricing
+      description: 说明免费与付费的边界；多种收费方式可同时列出。没有收费项目填「无」。Describe what is free and what requires payment; list all applicable billing models. Write “None” if there are no paid features.
+      placeholder: |
+        免费功能／额度及限制 / Free features, quotas and limits:
+        付费功能／服务 / Paid features or services:
+        收费方式（买断、订阅、按次或额度等）/ Billing (one-time, subscription, per-use or credits):
+        试用期限及到期后的可用功能（如有）/ Trial duration and features available afterward, if any:
+        官方定价或说明链接 / Official pricing or documentation URL:
     validations:
       required: true
   - type: textarea
