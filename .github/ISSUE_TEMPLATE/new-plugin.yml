@@ -35,50 +35,41 @@ body:
     validations:
       required: true
   - type: dropdown
-    id: source-status
+    id: pricing
     attributes:
-      label: 插件源码状态 / Plugin source status
+      label: 付费形式 / Pricing
+      description: |
+        插件完全免费时只选「免费」。有长期免费功能和付费升级时，选「部分免费」并勾选收费方式。仅限试用时，直接选试用后的收费方式。
+        Choose Free alone for a fully free plugin. For a lasting free tier with paid upgrades, choose Freemium and the billing methods. For a trial, select how users pay afterward.
+      multiple: true
       options:
-        - 开源 / Open source
-        - 源码公开但采用非开源许可或未提供许可 / Source available under a non-open-source or unspecified license
-        - 闭源或部分闭源 / Closed or partially closed source
-    validations:
-      required: true
-  - type: textarea
-    id: license
-    attributes:
-      label: 许可证与依据 / License and evidence
-      description: 针对插件本体提供源码及 LICENSE／条款链接；未提供许可、部分闭源或混合许可时注明范围。Link the plugin source and LICENSE/terms; specify missing licenses, partially closed source or mixed licensing.
+        - 免费 / Free
+        - 部分免费 / Freemium
+        - 订阅 / Subscription
+        - 买断 / One-time purchase
+        - 按量／点数 / Usage-based or credits
+        - 其他付费形式 / Other paid model
     validations:
       required: true
   - type: dropdown
-    id: pricing
+    id: source-status
     attributes:
-      label: 插件收费模式 / Plugin pricing
-      description: 免费下载安装不代表免费使用；仅提供免费试用的选「付费」。用户自备 API 等第三方费用在下方另填。Free installation does not imply free use; trial-only access counts as paid. Disclose third-party API costs separately below.
+      label: 是否开源 / Open-source status
       options:
-        - 免费 / Free
-        - 付费 / Paid
-        - 免费，含付费功能 / Free with paid features
+        - 开源 / Open source
+        - 部分开源 / Partially open source
+        - 非开源 / Not open source
     validations:
       required: true
   - type: textarea
-    id: pricing-details
+    id: plugin-notes
     attributes:
-      label: 免费范围与付费方式 / Free features and pricing
-      description: 说明免费与付费的边界；多种收费方式可同时列出。没有收费项目填「无」。Describe what is free and what requires payment; list all applicable billing models. Write “None” if there are no paid features.
+      label: 插件备注 / Plugin notes
+      description: |
+        附许可证或条款链接。部分开源请写明开放范围，未提供许可请注明。涉及收费时，说明免费额度、付费功能及试用限制，并附定价链接。第三方服务另收费时，请注明涉及的功能、是否必需及计费链接。
+        Link the license or terms, or state if none are provided. For a partially open-source plugin, identify the open components. Where applicable, describe free limits, paid features and trial terms with a pricing link. For separate third-party fees, name the feature, whether the service is required and link its rates.
       placeholder: |
-        免费功能／额度及限制 / Free features, quotas and limits:
-        付费功能／服务 / Paid features or services:
-        收费方式（买断、订阅、按次或额度等）/ Billing (one-time, subscription, per-use or credits):
-        试用期限及到期后的可用功能（如有）/ Trial duration and features available afterward, if any:
-        官方定价或说明链接 / Official pricing or documentation URL:
-    validations:
-      required: true
-  - type: textarea
-    id: service-costs
-    attributes:
-      label: 第三方服务费用 / Third-party service costs
-      description: 如需用户自备 AI API 或云服务，说明涉及功能、是否必需及服务商计费链接；没有填「无」。For user-provided APIs/cloud services, list affected features, whether required and provider pricing; write “None” if absent.
+        MIT（许可证链接）。本地搜索免费，云同步按年订阅（定价链接）。
+        MIT (license link). Local search is free. Cloud sync requires an annual subscription (pricing link).
     validations:
       required: true

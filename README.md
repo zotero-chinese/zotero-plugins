@@ -15,23 +15,27 @@ The collector checks the latest stable release, so ordinary version releases gen
 
 ### Source, license and pricing disclosures
 
-Every new plugin submission must include the following in its PR or issue body. Submit one plugin per issue form; describe each plugin separately in a batch PR. Open source and free of charge are independent: an open-source plugin may charge for access or features.
+Every new plugin submission must include these three items in its PR or issue body. Submit one plugin per issue form; describe each plugin separately in a batch PR. Open source and free of charge are independent: an open-source plugin may charge for access or features.
 
 | Information | Required disclosure |
 | --- | --- |
-| Plugin source status | Choose **open source**, **source available under a non-open-source or unspecified license**, or **closed or partially closed source**. |
-| License and evidence | Link to the source and LICENSE for open-source plugins. Otherwise explain source availability and license terms, explicitly noting any unspecified license. Specify the scope of mixed licensing or partially closed source. This concerns the plugin itself; disclose external services separately. |
-| Plugin pricing | Choose one of the three models below. |
-| Free and paid features | Explain free features/quotas, paid features, one-time/subscription/usage-based charges, and link to official pricing or documentation. Write “None” if there are no paid features. |
-| Third-party service costs | State whether API, model or cloud services incur separate fees, which features use them, whether they are required, and link to provider pricing. Write “None” if there are no such costs. |
+| Payment forms | Select all that apply: **Free**, **Freemium**, **Subscription**, **One-time purchase**, **Usage-based or credits**, **Other paid model**. Select “Free” on its own. |
+| Open-source status | Select one: **Open source**, **Partially open source**, **Not open source**. Not open source includes closed source and publicly available code without an open-source license. This concerns the plugin itself; disclose external services separately. |
+| Plugin notes | Provide applicable licensing evidence, usage limits and third-party costs as described below. |
 
-Pricing models:
+Payment selection rules:
 
-- **Free**: the plugin and its own features are free of charge. Optional donations do not count as paid features.
-- **Paid**: use requires a purchase, subscription or usage-based payment. A limited-time or limited-use free trial also belongs here; explain its limits.
-- **Free with paid features**: non-trial free features or recurring free quotas are available, with additional paid features, subscriptions or services, similar to an app store’s “in-app purchases” disclosure.
+- **Free**: the plugin and its own features are free of charge. Optional donations do not count as charges; features unlocked by a donation count as paid features.
+- **Freemium**: ongoing non-trial free features or recurring free quotas are available alongside paid offerings. Also select the applicable billing models.
+- For trial-only access, select the billing models that apply after the trial; do not select “Free” or “Freemium”.
 
-A free plugin that requires the user’s own paid AI API should be marked “Free”, with those costs disclosed separately. If the plugin author also sells features, subscriptions or credits, choose “Paid” or “Free with paid features” as applicable. Put these disclosures in the submission body; do not add undefined fields to `src/plugins.ts`.
+Include the following in plugin notes where applicable:
+
+- **License and evidence**: link to the source and license for open-source plugins. For partially open-source plugins, identify each part's scope and license with supporting links. Otherwise explain source availability and license terms, explicitly noting any missing license.
+- **Free and paid access**: explain free features/quotas, paid offerings, trial limits and what remains available after a trial, with official pricing or documentation links.
+- **Third-party service costs**: disclose separate API, model or cloud service fees, affected features, whether those services are required or optional, and provider pricing links.
+
+A free plugin that requires the user's own paid AI API should still be marked “Free”, with service costs disclosed separately in the notes. If the plugin author also sells features, subscriptions or credits, select the applicable payment forms. Put these disclosures in the submission body; do not add undefined fields to `src/plugins.ts`.
 
 ## Listed badge
 
