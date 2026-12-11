@@ -2302,6 +2302,17 @@ export const plugins: PluginInfoBase[] = [
     discoverReleases: true,
   },
   {
+    repo: 'jianglinghan/Zotero-copy-attachment-url',
+    summaryZh: '在工具栏或条目右键菜单中复制 Zotero 条目及其附件文件的本地路径 URL。',
+    releases: [],
+    tags: [
+      'attachment',
+      'utility',
+    ],
+    discoverReleases: true,
+    publishInShadow: true,
+  },
+  {
     repo: 'jlegewie/beaver-zotero',
     releases: [
       {
