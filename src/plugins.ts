@@ -4100,7 +4100,17 @@ export const plugins: PluginInfoBase[] = [
   {
     repo: 'phoenix8701-ctrl/readin-yidu',
     nameZh: 'ReadIN 译读',
-    summaryZh: '在 ReadIN 中对照翻译、AI 阅读并将高亮和笔记回写 Zotero，需同机 Chrome 网页服务，AI 内测需资格，正式版含付费升级。',
+    summaryZh: '从 Zotero 打开 ReadIN，可整页中英对照翻译、查看带页码的 AI 速读、选中提问，并将高亮和笔记回写 Zotero。需本机 Chrome 或 Edge，无需自备 API 密钥。插件免费，ReadIN 内测期间 AI 免费，作者计划在正式版提供付费升级。',
+    keywords: [
+      'ReadIN',
+      '译读',
+      '翻译',
+      '中英对照',
+      '全文翻译',
+      '双语对照',
+      'AI 阅读',
+      '论文速读',
+    ],
     releases: [],
     tags: [
       'reader',
