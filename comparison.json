@@ -1,0 +1,740 @@
+{
+  "checkedAt": "2026-12-12T11:56:17.394Z",
+  "mode": "shadow",
+  "excludedByBlacklist": [],
+  "sourceCount": 469,
+  "externalCount": 412,
+  "collectedCount": 464,
+  "missingFromSource": [
+    "When-zh/zotero-paper-offline-zh"
+  ],
+  "sourceOnly": [
+    "6forwater29/citation-dialogue",
+    "AlexGrandbell/zotero-wdim",
+    "alexplaka/Zocrates",
+    "all11250/zotero-selection-translator",
+    "Aquascend/zotero-metafolio",
+    "artkuo/ZotGlance",
+    "Asstrole/zotero-taxonomy-notetaker",
+    "CHENYUZ-hub/zotero-literature-star-citation",
+    "cislunarspace/bibtex-clean",
+    "daewaf/zotero-term-ai",
+    "dcy456/kokoro-reader",
+    "DreamPerday/PaperLens-Zotero",
+    "Drew131382/zotero-paper-questions",
+    "ElsieHu/zot-owl",
+    "etShaw-zh/zotero-career-tracker",
+    "huahsinsun/zotero-google-scholar-citation-count",
+    "huahsinsun/zotero-reading-mentor",
+    "iliasbeshimov/zotero-atlas",
+    "Inkging/zotero-position-links",
+    "JackBlack419/wenxian-yidu",
+    "Jellyjujube/jujube-zotero-joplin",
+    "jianglinghan/Zotero-copy-attachment-url",
+    "JUDESTRAHM/reader-mouse-nav",
+    "JunyanKang/paper-loom",
+    "kmaog15-damao/bilingual-metadata",
+    "lartpang/zotero-fulltext-plus",
+    "lartpang/zotero-ref-peek",
+    "lianghx123/zoteroknowledgemcp",
+    "liangliu-nlp/reference-guard",
+    "lisontowind/zotero-tray",
+    "liuguanlin80-cell/zotero-sync-translate",
+    "Logan12l/pinyin-for-zotero",
+    "luckilygou86/research-copilot-zotero",
+    "magicx09/zotero-mac-tray",
+    "Mrxixixixi/XiTags",
+    "MuiseDestiny/zotero-claudero",
+    "Nemo4110/zotwiki-releases",
+    "NysaMisty/Batch-Citations",
+    "onlyls/DocBoxTrans",
+    "PeberWang/zotero-sysdict-lookup",
+    "Philippyang21/zotero-pdf-helper",
+    "purplelink-llc/purplelink-zotero",
+    "roey-angel/zotero-semantic-tagger",
+    "Rsuiyi/Zotero_PaperLoom",
+    "seojihyuk26/reference-search-zotero",
+    "serbernardo/zotero-assistente-ia",
+    "ShAn3003/ellipse-study-releases",
+    "shinmohuang/ZoteConf",
+    "Shir0Ai/zotero-if-grid",
+    "Ueky2000/zotero-tab-manager",
+    "wwtwwwt/zotero-drawio-integration",
+    "wzs2004/zotero-duxiu-meta",
+    "xrl-tjrxgq/zotero-draggable-reader-popup",
+    "y-0768/zotero-manuscript-grid",
+    "yiiwang118/zotero-glossa",
+    "yiyangbyts/twintext-document-engine",
+    "yuwenfu9/zotero-huawei-drive",
+    "zyj101511/zotero-zotranslator"
+  ],
+  "missingFromCollector": [
+    "CHENYUZ-hub/zotero-literature-star-citation",
+    "cislunarspace/bibtex-clean",
+    "etShaw-zh/zotero-career-tracker",
+    "occasional16/researchopia",
+    "xutaoya/paper-mind"
+  ],
+  "collectorOnly": [
+    "6forwater29/citation-dialogue",
+    "AlexGrandbell/zotero-wdim",
+    "alexplaka/Zocrates",
+    "all11250/zotero-selection-translator",
+    "Aquascend/zotero-metafolio",
+    "artkuo/ZotGlance",
+    "Asstrole/zotero-taxonomy-notetaker",
+    "daewaf/zotero-term-ai",
+    "dcy456/kokoro-reader",
+    "DreamPerday/PaperLens-Zotero",
+    "Drew131382/zotero-paper-questions",
+    "ElsieHu/zot-owl",
+    "huahsinsun/zotero-google-scholar-citation-count",
+    "huahsinsun/zotero-reading-mentor",
+    "iliasbeshimov/zotero-atlas",
+    "Inkging/zotero-position-links",
+    "JackBlack419/wenxian-yidu",
+    "Jellyjujube/jujube-zotero-joplin",
+    "jianglinghan/Zotero-copy-attachment-url",
+    "JUDESTRAHM/reader-mouse-nav",
+    "JunyanKang/paper-loom",
+    "kmaog15-damao/bilingual-metadata",
+    "lartpang/zotero-fulltext-plus",
+    "lartpang/zotero-ref-peek",
+    "lianghx123/zoteroknowledgemcp",
+    "liangliu-nlp/reference-guard",
+    "lisontowind/zotero-tray",
+    "liuguanlin80-cell/zotero-sync-translate",
+    "Logan12l/pinyin-for-zotero",
+    "luckilygou86/research-copilot-zotero",
+    "magicx09/zotero-mac-tray",
+    "Mrxixixixi/XiTags",
+    "MuiseDestiny/zotero-claudero",
+    "Nemo4110/zotwiki-releases",
+    "NysaMisty/Batch-Citations",
+    "onlyls/DocBoxTrans",
+    "PeberWang/zotero-sysdict-lookup",
+    "Philippyang21/zotero-pdf-helper",
+    "purplelink-llc/purplelink-zotero",
+    "roey-angel/zotero-semantic-tagger",
+    "Rsuiyi/Zotero_PaperLoom",
+    "seojihyuk26/reference-search-zotero",
+    "serbernardo/zotero-assistente-ia",
+    "ShAn3003/ellipse-study-releases",
+    "shinmohuang/ZoteConf",
+    "Shir0Ai/zotero-if-grid",
+    "Ueky2000/zotero-tab-manager",
+    "wwtwwwt/zotero-drawio-integration",
+    "wzs2004/zotero-duxiu-meta",
+    "xrl-tjrxgq/zotero-draggable-reader-popup",
+    "y-0768/zotero-manuscript-grid",
+    "yiiwang118/zotero-glossa",
+    "yiyangbyts/twintext-document-engine",
+    "yuwenfu9/zotero-huawei-drive",
+    "zyj101511/zotero-zotranslator"
+  ],
+  "repositoryAliases": [
+    {
+      "repo": "forrtproject/flora-zotero",
+      "aliases": [
+        "forrtproject/fred_zotero"
+      ]
+    },
+    {
+      "repo": "haohaomin/zotero-codex",
+      "aliases": [
+        "renhao12356578/zotero-codex"
+      ]
+    },
+    {
+      "repo": "lss3765/Zotero-Bilingual-Reader",
+      "aliases": [
+        "lss3765/Zotero-Bilingual-Reader-Public"
+      ]
+    },
+    {
+      "repo": "Moonweave-Research/zotero-reading-flow",
+      "aliases": [
+        "Moon-python/zotero-reading-flow"
+      ]
+    },
+    {
+      "repo": "MuiseDestiny/zotero-citation",
+      "aliases": [
+        "MuiseDestiny/eaiser-citation"
+      ]
+    },
+    {
+      "repo": "MuiseDestiny/zotero-style",
+      "aliases": [
+        "MuiseDestiny/ZoteroStyle"
+      ]
+    },
+    {
+      "repo": "Noahxie83/zotero-lexibridge",
+      "aliases": [
+        "Noahxie83/zotero-local-mdx-click"
+      ]
+    },
+    {
+      "repo": "nutstore/zotero-plugin-nutstore",
+      "aliases": [
+        "nutstore/zotero-plugin-nutstore-sso"
+      ]
+    },
+    {
+      "repo": "Visterainer/aidea-zotero",
+      "aliases": [
+        "Visterainer/zoteroAI"
+      ]
+    },
+    {
+      "repo": "vvvastrong/MarginMind",
+      "aliases": [
+        "vastronghq/MarginMind"
+      ]
+    },
+    {
+      "repo": "wangqian06/zotero-pdf-background",
+      "aliases": [
+        "q77190858/zotero-pdf-background"
+      ]
+    },
+    {
+      "repo": "xujialiu/Zotero-OpenReader",
+      "aliases": [
+        "xujialiu/Zotero-TTS"
+      ]
+    },
+    {
+      "repo": "zotero-cita/zotero-cita",
+      "aliases": [
+        "diegodlh/zotero-cita"
+      ]
+    }
+  ],
+  "missingReleases": [
+    {
+      "repo": "l0o0/jasminum",
+      "targetZoteroVersion": "13"
+    },
+    {
+      "repo": "l0o0/jasminum",
+      "targetZoteroVersion": "12"
+    },
+    {
+      "repo": "retorquere/zotero-better-bibtex",
+      "targetZoteroVersion": "13"
+    },
+    {
+      "repo": "retorquere/zotero-better-bibtex",
+      "targetZoteroVersion": "12"
+    },
+    {
+      "repo": "syt2/paper-chat-for-zotero",
+      "targetZoteroVersion": "13"
+    },
+    {
+      "repo": "syt2/paper-chat-for-zotero",
+      "targetZoteroVersion": "12"
+    },
+    {
+      "repo": "guaguastandup/zotero-pdf2zh",
+      "targetZoteroVersion": "12"
+    },
+    {
+      "repo": "MuiseDestiny/zotero-gpt",
+      "targetZoteroVersion": "13"
+    },
+    {
+      "repo": "MuiseDestiny/zotero-gpt",
+      "targetZoteroVersion": "12"
+    },
+    {
+      "repo": "54yyyu/zotero-mcp",
+      "targetZoteroVersion": "13"
+    },
+    {
+      "repo": "54yyyu/zotero-mcp",
+      "targetZoteroVersion": "12"
+    },
+    {
+      "repo": "yilewang/llm-for-zotero",
+      "targetZoteroVersion": "13"
+    },
+    {
+      "repo": "yilewang/llm-for-zotero",
+      "targetZoteroVersion": "12"
+    },
+    {
+      "repo": "egh/zotxt",
+      "targetZoteroVersion": "13"
+    },
+    {
+      "repo": "egh/zotxt",
+      "targetZoteroVersion": "12"
+    },
+    {
+      "repo": "SciImage/zotero-attachment-scanner",
+      "targetZoteroVersion": "13"
+    },
+    {
+      "repo": "SciImage/zotero-attachment-scanner",
+      "targetZoteroVersion": "12"
+    },
+    {
+      "repo": "B3000Kcn/minimize-zotero-to-tray",
+      "targetZoteroVersion": "13"
+    },
+    {
+      "repo": "B3000Kcn/minimize-zotero-to-tray",
+      "targetZoteroVersion": "12"
+    },
+    {
+      "repo": "OneOneLiu/zotero-annotation-summary",
+      "targetZoteroVersion": "13"
+    },
+    {
+      "repo": "OneOneLiu/zotero-annotation-summary",
+      "targetZoteroVersion": "12"
+    },
+    {
+      "repo": "Jarvis-Towne/paper-feed-zotero",
+      "targetZoteroVersion": "13"
+    },
+    {
+      "repo": "Jarvis-Towne/paper-feed-zotero",
+      "targetZoteroVersion": "12"
+    },
+    {
+      "repo": "Jajaho/zotero-citation-graph",
+      "targetZoteroVersion": "12"
+    },
+    {
+      "repo": "occasional16/researchopia",
+      "targetZoteroVersion": "13"
+    },
+    {
+      "repo": "occasional16/researchopia",
+      "targetZoteroVersion": "12"
+    },
+    {
+      "repo": "occasional16/researchopia",
+      "targetZoteroVersion": "11"
+    },
+    {
+      "repo": "occasional16/researchopia",
+      "targetZoteroVersion": "10"
+    },
+    {
+      "repo": "occasional16/researchopia",
+      "targetZoteroVersion": "9"
+    },
+    {
+      "repo": "occasional16/researchopia",
+      "targetZoteroVersion": "8"
+    },
+    {
+      "repo": "occasional16/researchopia",
+      "targetZoteroVersion": "7"
+    },
+    {
+      "repo": "max3925vats/zotero-docling",
+      "targetZoteroVersion": "13"
+    },
+    {
+      "repo": "max3925vats/zotero-docling",
+      "targetZoteroVersion": "12"
+    },
+    {
+      "repo": "forrtproject/flora-zotero",
+      "targetZoteroVersion": "13"
+    },
+    {
+      "repo": "forrtproject/flora-zotero",
+      "targetZoteroVersion": "12"
+    },
+    {
+      "repo": "lelelelelelelelelelelelele/arxiv-marker",
+      "targetZoteroVersion": "13"
+    },
+    {
+      "repo": "lelelelelelelelelelelelele/arxiv-marker",
+      "targetZoteroVersion": "12"
+    },
+    {
+      "repo": "B3000Kcn/daily-folder-for-zotero",
+      "targetZoteroVersion": "13"
+    },
+    {
+      "repo": "B3000Kcn/daily-folder-for-zotero",
+      "targetZoteroVersion": "12"
+    },
+    {
+      "repo": "SolveSaint/RSSrch-for-Zotero",
+      "targetZoteroVersion": "13"
+    },
+    {
+      "repo": "SolveSaint/RSSrch-for-Zotero",
+      "targetZoteroVersion": "12"
+    },
+    {
+      "repo": "ievlevpn/zotero-theorem-list",
+      "targetZoteroVersion": "13"
+    },
+    {
+      "repo": "ievlevpn/zotero-theorem-list",
+      "targetZoteroVersion": "12"
+    },
+    {
+      "repo": "ievlevpn/zotero-theorem-list",
+      "targetZoteroVersion": "6"
+    },
+    {
+      "repo": "ievlevpn/zotero-latex-suite",
+      "targetZoteroVersion": "13"
+    },
+    {
+      "repo": "ievlevpn/zotero-latex-suite",
+      "targetZoteroVersion": "12"
+    },
+    {
+      "repo": "ievlevpn/zotero-latex-suite",
+      "targetZoteroVersion": "6"
+    },
+    {
+      "repo": "chen7447/word-translator-zotero",
+      "targetZoteroVersion": "13"
+    },
+    {
+      "repo": "chen7447/word-translator-zotero",
+      "targetZoteroVersion": "12"
+    },
+    {
+      "repo": "SRT117/LitMTrans-Zotero",
+      "targetZoteroVersion": "13"
+    },
+    {
+      "repo": "SRT117/LitMTrans-Zotero",
+      "targetZoteroVersion": "12"
+    },
+    {
+      "repo": "Littview/zotero-openalex-pdf",
+      "targetZoteroVersion": "13"
+    },
+    {
+      "repo": "Littview/zotero-openalex-pdf",
+      "targetZoteroVersion": "12"
+    },
+    {
+      "repo": "anfang886/zotero-doi-column",
+      "targetZoteroVersion": "13"
+    },
+    {
+      "repo": "anfang886/zotero-doi-column",
+      "targetZoteroVersion": "12"
+    },
+    {
+      "repo": "tiberavonltd/estravon-plugin",
+      "targetZoteroVersion": "13"
+    },
+    {
+      "repo": "tiberavonltd/estravon-plugin",
+      "targetZoteroVersion": "12"
+    },
+    {
+      "repo": "yckbz/zotero-vectorize",
+      "targetZoteroVersion": "13"
+    },
+    {
+      "repo": "yckbz/zotero-vectorize",
+      "targetZoteroVersion": "12"
+    },
+    {
+      "repo": "vvvastrong/MarginMind",
+      "targetZoteroVersion": "13"
+    },
+    {
+      "repo": "vvvastrong/MarginMind",
+      "targetZoteroVersion": "12"
+    },
+    {
+      "repo": "GenePad/wps-citation",
+      "targetZoteroVersion": "13"
+    },
+    {
+      "repo": "GenePad/wps-citation",
+      "targetZoteroVersion": "12"
+    },
+    {
+      "repo": "xutaoya/paper-mind",
+      "targetZoteroVersion": "10"
+    },
+    {
+      "repo": "xutaoya/paper-mind",
+      "targetZoteroVersion": "9"
+    },
+    {
+      "repo": "xutaoya/paper-mind",
+      "targetZoteroVersion": "8"
+    },
+    {
+      "repo": "rikochyou/zotero-smart-clipboard-import",
+      "targetZoteroVersion": "13"
+    },
+    {
+      "repo": "rikochyou/zotero-smart-clipboard-import",
+      "targetZoteroVersion": "12"
+    },
+    {
+      "repo": "Masterchiefm/dsh-in-zotero",
+      "targetZoteroVersion": "13"
+    },
+    {
+      "repo": "Masterchiefm/dsh-in-zotero",
+      "targetZoteroVersion": "12"
+    },
+    {
+      "repo": "Zzq-02/zotero-vocab-builder",
+      "targetZoteroVersion": "13"
+    },
+    {
+      "repo": "Zzq-02/zotero-vocab-builder",
+      "targetZoteroVersion": "12"
+    },
+    {
+      "repo": "Dirreke/zotero-metadata-translator",
+      "targetZoteroVersion": "12"
+    },
+    {
+      "repo": "weilr/zotero-scholium",
+      "targetZoteroVersion": "13"
+    },
+    {
+      "repo": "weilr/zotero-scholium",
+      "targetZoteroVersion": "12"
+    },
+    {
+      "repo": "MCXCC303/just-enough-color",
+      "targetZoteroVersion": "13"
+    },
+    {
+      "repo": "MCXCC303/just-enough-color",
+      "targetZoteroVersion": "12"
+    },
+    {
+      "repo": "Luke-Evan/zotero-keep-window",
+      "targetZoteroVersion": "13"
+    },
+    {
+      "repo": "Luke-Evan/zotero-keep-window",
+      "targetZoteroVersion": "12"
+    },
+    {
+      "repo": "Alleyf/zotero-duplicate-cleaner",
+      "targetZoteroVersion": "13"
+    },
+    {
+      "repo": "Alleyf/zotero-duplicate-cleaner",
+      "targetZoteroVersion": "12"
+    },
+    {
+      "repo": "elsevoid/zotero-close-to-tray",
+      "targetZoteroVersion": "13"
+    },
+    {
+      "repo": "elsevoid/zotero-close-to-tray",
+      "targetZoteroVersion": "12"
+    },
+    {
+      "repo": "Awaksy/Minimize-Zotero-To-Tray-fix",
+      "targetZoteroVersion": "13"
+    },
+    {
+      "repo": "Awaksy/Minimize-Zotero-To-Tray-fix",
+      "targetZoteroVersion": "12"
+    },
+    {
+      "repo": "IrisM6/AlphaPulse",
+      "targetZoteroVersion": "13"
+    },
+    {
+      "repo": "IrisM6/AlphaPulse",
+      "targetZoteroVersion": "12"
+    },
+    {
+      "repo": "When-zh/zotero-paper-offline-zh",
+      "targetZoteroVersion": "10"
+    },
+    {
+      "repo": "When-zh/zotero-paper-offline-zh",
+      "targetZoteroVersion": "9"
+    },
+    {
+      "repo": "When-zh/zotero-paper-offline-zh",
+      "targetZoteroVersion": "8"
+    },
+    {
+      "repo": "MCXCC303/ZCTr",
+      "targetZoteroVersion": "13"
+    },
+    {
+      "repo": "MCXCC303/ZCTr",
+      "targetZoteroVersion": "12"
+    },
+    {
+      "repo": "assetfeed/zotero-assetfeed",
+      "targetZoteroVersion": "13"
+    },
+    {
+      "repo": "assetfeed/zotero-assetfeed",
+      "targetZoteroVersion": "12"
+    },
+    {
+      "repo": "informalgit/zotero-collection-nav",
+      "targetZoteroVersion": "13"
+    },
+    {
+      "repo": "informalgit/zotero-collection-nav",
+      "targetZoteroVersion": "12"
+    }
+  ],
+  "changedVersions": [
+    {
+      "repo": "windingwind/zotero-pdf-translate",
+      "targetZoteroVersion": "10",
+      "external": "2.4.8",
+      "collected": "2.5.0-beta.2"
+    },
+    {
+      "repo": "MuiseDestiny/zotero-style",
+      "targetZoteroVersion": "11",
+      "external": "6.0.99",
+      "collected": "6.1.7"
+    },
+    {
+      "repo": "MuiseDestiny/zotero-style",
+      "targetZoteroVersion": "10",
+      "external": "6.0.99",
+      "collected": "6.1.7"
+    },
+    {
+      "repo": "jlegewie/beaver-zotero",
+      "targetZoteroVersion": "11",
+      "external": "0.31.0-beta.1",
+      "collected": "0.30.0"
+    },
+    {
+      "repo": "jlegewie/beaver-zotero",
+      "targetZoteroVersion": "10",
+      "external": "0.31.0-beta.1",
+      "collected": "0.30.0"
+    },
+    {
+      "repo": "jlegewie/beaver-zotero",
+      "targetZoteroVersion": "9",
+      "external": "0.31.0-beta.1",
+      "collected": "0.30.0"
+    },
+    {
+      "repo": "jlegewie/beaver-zotero",
+      "targetZoteroVersion": "8",
+      "external": "0.31.0-beta.1",
+      "collected": "0.30.0"
+    },
+    {
+      "repo": "jlegewie/beaver-zotero",
+      "targetZoteroVersion": "7",
+      "external": "0.31.0-beta.1",
+      "collected": "0.30.0"
+    },
+    {
+      "repo": "lvyrana/litfinch-zotero",
+      "targetZoteroVersion": "10",
+      "external": "0.10.2",
+      "collected": "0.10.3"
+    },
+    {
+      "repo": "lvyrana/litfinch-zotero",
+      "targetZoteroVersion": "9",
+      "external": "0.10.2",
+      "collected": "0.10.3"
+    },
+    {
+      "repo": "lvyrana/litfinch-zotero",
+      "targetZoteroVersion": "8",
+      "external": "0.10.2",
+      "collected": "0.10.3"
+    },
+    {
+      "repo": "lvyrana/litfinch-zotero",
+      "targetZoteroVersion": "7",
+      "external": "0.10.2",
+      "collected": "0.10.3"
+    }
+  ],
+  "invalidReleases": [],
+  "identityChanges": [],
+  "compatibilityChanges": [
+    {
+      "repo": "windingwind/zotero-pdf-translate",
+      "targetZoteroVersion": "10",
+      "external": "7.9.9 - 10.9.9",
+      "collected": "10.99.99 - 11.99.99"
+    }
+  ],
+  "regressedVersions": [
+    {
+      "repo": "jlegewie/beaver-zotero",
+      "targetZoteroVersion": "11",
+      "external": "0.31.0-beta.1",
+      "collected": "0.30.0"
+    },
+    {
+      "repo": "jlegewie/beaver-zotero",
+      "targetZoteroVersion": "10",
+      "external": "0.31.0-beta.1",
+      "collected": "0.30.0"
+    },
+    {
+      "repo": "jlegewie/beaver-zotero",
+      "targetZoteroVersion": "9",
+      "external": "0.31.0-beta.1",
+      "collected": "0.30.0"
+    },
+    {
+      "repo": "jlegewie/beaver-zotero",
+      "targetZoteroVersion": "8",
+      "external": "0.31.0-beta.1",
+      "collected": "0.30.0"
+    },
+    {
+      "repo": "jlegewie/beaver-zotero",
+      "targetZoteroVersion": "7",
+      "external": "0.31.0-beta.1",
+      "collected": "0.30.0"
+    }
+  ],
+  "duplicateCollectedRepos": 0,
+  "fetchErrors": [
+    {
+      "repo": "cislunarspace/bibtex-clean",
+      "error": "Not Found - https://docs.github.com/rest"
+    },
+    {
+      "repo": "etShaw-zh/zotero-career-tracker",
+      "error": "Not Found - https://docs.github.com/rest/repos/repos#get-a-repository"
+    },
+    {
+      "repo": "occasional16/researchopia",
+      "error": "Historical release fetch failed: zotero-plugin: Not Found - https://docs.github.com/rest/releases/releases#get-a-release-by-tag-name; zotero-plugin: Not Found - https://docs.github.com/rest/releases/releases#get-a-release-by-tag-name"
+    },
+    {
+      "repo": "xutaoya/paper-mind",
+      "error": "Historical release fetch failed: V3.3.3: Not Found - https://docs.github.com/rest/releases/releases#get-a-release-by-tag-name"
+    }
+  ],
+  "pendingSources": [
+    "CHENYUZ-hub/zotero-literature-star-citation"
+  ],
+  "readyForPrimary": false
+}
