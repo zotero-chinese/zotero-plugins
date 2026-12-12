@@ -3343,6 +3343,20 @@ export const plugins: PluginInfoBase[] = [
   },
   {
     repo: 'mjthoraval/Weavero',
+    summaryZh: '连接整个 Zotero 文库：追踪参考文献与施引文献，从 PDF 引用打开被引论文，链接笔记与批注，并提供筛选、书签、大纲和标签页分组。',
+    keywords: [
+      '筛选',
+      '可点击链接',
+      '书签',
+      '大纲',
+      '标签页分组',
+      '窗口管理',
+      '参考文献',
+      '被引',
+      '施引文献',
+      'Cited by',
+      'Tab groups',
+    ],
     releases: [
       {
         targetZoteroVersion: '10',
