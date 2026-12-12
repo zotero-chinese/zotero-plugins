@@ -14,11 +14,28 @@ English: https://github.com/zotero-chinese/zotero-plugins/blob/main/README.md#so
 - 用途 / Purpose:
 - 发布／下载地址 / Release or download URL:
 - 支持的 Zotero 版本 / Supported Zotero versions:
-- 源码状态 / Source status: <!-- 三选一 / Choose one: 开源 / Open source; 源码公开但采用非开源许可或未提供许可 / Source available under a non-open-source or unspecified license; 闭源或部分闭源 / Closed or partially closed source -->
-- 许可证与源码／条款链接 / License and source/terms links:
-- 收费模式 / Pricing: <!-- 三选一 / Choose one: 免费 / Free; 付费 / Paid; 免费，含付费功能 / Free with paid features -->
-- 免费范围、付费项目及定价链接 / Free features, paid features and pricing URL: <!-- 包括额度、试用限制、买断／订阅／按量计费；没有填「无」。Include quotas, trial limits and one-time/subscription/usage-based charges; write “None” if absent. -->
-- 第三方服务费用 / Third-party service costs: <!-- 例如用户自备 AI API：是否必需、涉及功能及服务商计费链接；没有填「无」。For example, a user-provided AI API: required or optional, affected features and provider pricing URL; write “None” if absent. -->
+
+**付费形式 / Pricing** <!-- 可多选。「免费」单选。有长期免费版和付费升级时选「部分免费」及收费方式。仅限试用时选到期后的收费方式。Select all that apply. Choose Free alone, Freemium together with the paid methods, or the post-trial billing methods for trial-only access. -->
+
+- [ ] 免费 / Free
+- [ ] 部分免费 / Freemium
+- [ ] 订阅 / Subscription
+- [ ] 买断 / One-time purchase
+- [ ] 按量／点数 / Usage-based or credits
+- [ ] 其他付费形式 / Other paid model
+
+**是否开源 / Open-source status** <!-- 单选 / Choose one -->
+
+- [ ] 开源 / Open source
+- [ ] 部分开源 / Partially open source
+- [ ] 非开源 / Not open source
+
+- 许可证或条款链接 / License or terms: <!-- 部分开源请说明范围，无许可证请注明。Identify any partially open components or missing license. -->
+
+**插件付费备注 / Plugin pricing notes**
+
+<!-- 简述免费与付费功能、试用限制及第三方服务费用（必需或可选）。有收费项目请另附定价链接，供审核核对。同步更新 src/plugins.ts 条目的 disclosure。
+Summarize free and paid features, trials and any required or optional third-party fees. Include supporting pricing links for review and update the entry's disclosure in src/plugins.ts. -->
 
 ## 验证 / Validation
 
