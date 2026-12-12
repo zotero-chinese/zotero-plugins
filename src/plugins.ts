@@ -755,7 +755,10 @@ export const plugins: PluginInfoBase[] = [
   {
     repo: 'assetfeed/zotero-assetfeed',
     disclosure: {
-      pricing: ['freemium', 'subscription'],
+      pricing: [
+        'freemium',
+        'subscription',
+      ],
       openSource: 'open',
       pricingNotes: '检测需使用 AssetFeed API Key。免费方案每月提供 100 点，更多额度可订阅付费方案。',
     },
@@ -979,6 +982,26 @@ export const plugins: PluginInfoBase[] = [
   {
     repo: 'BaiRuic/BibGenie',
     releases: [
+      {
+        targetZoteroVersion: '10',
+        tagName: 'v0.11.0',
+        assetName: 'bibgenie-0.11.0.xpi',
+      },
+      {
+        targetZoteroVersion: '9',
+        tagName: 'v0.11.0',
+        assetName: 'bibgenie-0.11.0.xpi',
+      },
+      {
+        targetZoteroVersion: '8',
+        tagName: 'v0.11.0',
+        assetName: 'bibgenie-0.11.0.xpi',
+      },
+      {
+        targetZoteroVersion: '7',
+        tagName: 'v0.11.0',
+        assetName: 'bibgenie-0.11.0.xpi',
+      },
       {
         targetZoteroVersion: '10',
         tagName: 'v0.10.0',
@@ -1396,7 +1419,10 @@ export const plugins: PluginInfoBase[] = [
   {
     repo: 'colin4k/renota-zotero',
     disclosure: {
-      pricing: ['freemium', 'subscription'],
+      pricing: [
+        'freemium',
+        'subscription',
+      ],
       openSource: 'closed',
       pricingNotes: '插件基础功能免费，知识库云同步需订阅 Pro。问答和翻译需自备模型接口，费用由所选服务商另计。',
     },
@@ -2143,9 +2169,14 @@ export const plugins: PluginInfoBase[] = [
     repo: 'dvanoni/notero',
     releases: [
       {
+        targetZoteroVersion: '11',
+        tagName: 'v2.2.0',
+        assetName: 'notero-2.2.0.xpi',
+      },
+      {
         targetZoteroVersion: '10',
-        tagName: 'v2.1.0',
-        assetName: 'notero-2.1.0.xpi',
+        tagName: 'v2.2.0',
+        assetName: 'notero-2.2.0.xpi',
       },
       {
         targetZoteroVersion: '9',
@@ -2156,6 +2187,11 @@ export const plugins: PluginInfoBase[] = [
         targetZoteroVersion: '6',
         tagName: 'v0.5.17',
         assetName: 'notero-0.5.17.xpi',
+      },
+      {
+        targetZoteroVersion: '10',
+        tagName: 'v2.1.0',
+        assetName: 'notero-2.1.0.xpi',
       },
       {
         targetZoteroVersion: '6',
@@ -2326,7 +2362,9 @@ export const plugins: PluginInfoBase[] = [
   {
     repo: 'equalang/equalang-zotero-plugin',
     disclosure: {
-      pricing: ['usage-based'],
+      pricing: [
+        'usage-based',
+      ],
       openSource: 'closed',
       pricingNotes: '插件可免费安装。翻译使用意扣账号的积分，新账号获赠试用积分，用尽后需充值。',
     },
@@ -2891,6 +2929,26 @@ export const plugins: PluginInfoBase[] = [
   {
     repo: 'GroundbreakerLhy/CCF-Rank',
     releases: [
+      {
+        targetZoteroVersion: '10',
+        tagName: 'v1.9.5',
+        assetName: 'ccf-rank.xpi',
+      },
+      {
+        targetZoteroVersion: '9',
+        tagName: 'v1.9.5',
+        assetName: 'ccf-rank.xpi',
+      },
+      {
+        targetZoteroVersion: '8',
+        tagName: 'v1.9.5',
+        assetName: 'ccf-rank.xpi',
+      },
+      {
+        targetZoteroVersion: '7',
+        tagName: 'v1.9.5',
+        assetName: 'ccf-rank.xpi',
+      },
       {
         targetZoteroVersion: '10',
         tagName: 'v1.9.4',
@@ -3656,7 +3714,9 @@ export const plugins: PluginInfoBase[] = [
   {
     repo: 'iftechio/zotero-cocotranslate',
     disclosure: {
-      pricing: ['subscription'],
+      pricing: [
+        'subscription',
+      ],
       openSource: 'open',
       pricingNotes: 'PDF 翻译提供免费体验额度。用尽后需订阅椰子 Pro 或 Max 才能继续翻译。',
     },
@@ -3735,7 +3795,9 @@ export const plugins: PluginInfoBase[] = [
   {
     repo: 'immersive-translate/zotero-immersivetranslate',
     disclosure: {
-      pricing: ['subscription'],
+      pricing: [
+        'subscription',
+      ],
       openSource: 'open',
       pricingNotes: 'Zotero 内的 PDF 翻译需使用沉浸式翻译 Pro 订阅提供的 Zotero 授权码。',
     },
@@ -4072,6 +4134,21 @@ export const plugins: PluginInfoBase[] = [
     releases: [
       {
         targetZoteroVersion: '10',
+        tagName: 'v1.1.0',
+        assetName: 'jadense-in-zotero-v1.1.0.xpi',
+      },
+      {
+        targetZoteroVersion: '9',
+        tagName: 'v1.1.0',
+        assetName: 'jadense-in-zotero-v1.1.0.xpi',
+      },
+      {
+        targetZoteroVersion: '8',
+        tagName: 'v1.1.0',
+        assetName: 'jadense-in-zotero-v1.1.0.xpi',
+      },
+      {
+        targetZoteroVersion: '10',
         tagName: 'v1.0.1',
         assetName: 'jadense-in-zotero-v1.0.1.xpi',
       },
@@ -4262,6 +4339,31 @@ export const plugins: PluginInfoBase[] = [
   {
     repo: 'jlegewie/beaver-zotero',
     releases: [
+      {
+        targetZoteroVersion: '11',
+        tagName: 'v0.31.0-beta.1',
+        assetName: 'beaver.xpi',
+      },
+      {
+        targetZoteroVersion: '10',
+        tagName: 'v0.31.0-beta.1',
+        assetName: 'beaver.xpi',
+      },
+      {
+        targetZoteroVersion: '9',
+        tagName: 'v0.31.0-beta.1',
+        assetName: 'beaver.xpi',
+      },
+      {
+        targetZoteroVersion: '8',
+        tagName: 'v0.31.0-beta.1',
+        assetName: 'beaver.xpi',
+      },
+      {
+        targetZoteroVersion: '7',
+        tagName: 'v0.31.0-beta.1',
+        assetName: 'beaver.xpi',
+      },
       {
         targetZoteroVersion: '11',
         tagName: 'v0.30.0',
@@ -4867,7 +4969,9 @@ export const plugins: PluginInfoBase[] = [
   {
     repo: 'l0o0/MagicZotero',
     disclosure: {
-      pricing: ['one-time'],
+      pricing: [
+        'one-time',
+      ],
       openSource: 'closed',
       pricingNotes: '提供 7 天全功能免费试用，试用结束后需一次性买断授权。',
     },
@@ -5074,6 +5178,26 @@ export const plugins: PluginInfoBase[] = [
       'MCP',
     ],
     releases: [
+      {
+        targetZoteroVersion: '10',
+        tagName: 'v2.3.0',
+        assetName: 'zotero-prism-2.3.0.xpi',
+      },
+      {
+        targetZoteroVersion: '9',
+        tagName: 'v2.3.0',
+        assetName: 'zotero-prism-2.3.0.xpi',
+      },
+      {
+        targetZoteroVersion: '8',
+        tagName: 'v2.3.0',
+        assetName: 'zotero-prism-2.3.0.xpi',
+      },
+      {
+        targetZoteroVersion: '7',
+        tagName: 'v2.3.0',
+        assetName: 'zotero-prism-2.3.0.xpi',
+      },
       {
         targetZoteroVersion: '10',
         tagName: 'v2.2.1',
@@ -5320,6 +5444,21 @@ export const plugins: PluginInfoBase[] = [
   {
     repo: 'lisontowind/zotero-copilot',
     releases: [
+      {
+        targetZoteroVersion: '10',
+        tagName: 'v0.3.46',
+        assetName: 'zotero-copilot.xpi',
+      },
+      {
+        targetZoteroVersion: '9',
+        tagName: 'v0.3.46',
+        assetName: 'zotero-copilot.xpi',
+      },
+      {
+        targetZoteroVersion: '8',
+        tagName: 'v0.3.46',
+        assetName: 'zotero-copilot.xpi',
+      },
       {
         targetZoteroVersion: '10',
         tagName: 'v0.3.45',
@@ -5619,7 +5758,11 @@ export const plugins: PluginInfoBase[] = [
   {
     repo: 'luckilygou86/research-copilot-zotero',
     disclosure: {
-      pricing: ['freemium', 'one-time', 'other'],
+      pricing: [
+        'freemium',
+        'one-time',
+        'other',
+      ],
       openSource: 'closed',
       pricingNotes: '自备模型接口的单轮文字问答免费，模型费用另计。Pro 提供 7 天付费体验或永久买断，解锁 PDF、多文献问答和持久历史。',
     },
@@ -5720,6 +5863,26 @@ export const plugins: PluginInfoBase[] = [
   {
     repo: 'lvyrana/litfinch-zotero',
     releases: [
+      {
+        targetZoteroVersion: '10',
+        tagName: 'v0.10.2',
+        assetName: 'papermind-connector.xpi',
+      },
+      {
+        targetZoteroVersion: '9',
+        tagName: 'v0.10.2',
+        assetName: 'papermind-connector.xpi',
+      },
+      {
+        targetZoteroVersion: '8',
+        tagName: 'v0.10.2',
+        assetName: 'papermind-connector.xpi',
+      },
+      {
+        targetZoteroVersion: '7',
+        tagName: 'v0.10.2',
+        assetName: 'papermind-connector.xpi',
+      },
       {
         targetZoteroVersion: '10',
         tagName: 'v0.10.0',
@@ -6160,6 +6323,31 @@ export const plugins: PluginInfoBase[] = [
     releases: [
       {
         targetZoteroVersion: '11',
+        tagName: 'v1.3.3',
+        assetName: 'weavero.xpi',
+      },
+      {
+        targetZoteroVersion: '10',
+        tagName: 'v1.3.3',
+        assetName: 'weavero.xpi',
+      },
+      {
+        targetZoteroVersion: '9',
+        tagName: 'v1.3.3',
+        assetName: 'weavero.xpi',
+      },
+      {
+        targetZoteroVersion: '8',
+        tagName: 'v1.0.4',
+        assetName: 'weavero.xpi',
+      },
+      {
+        targetZoteroVersion: '7',
+        tagName: 'v1.0.4',
+        assetName: 'weavero.xpi',
+      },
+      {
+        targetZoteroVersion: '11',
         tagName: 'v1.3.2',
         assetName: 'weavero.xpi',
       },
@@ -6171,16 +6359,6 @@ export const plugins: PluginInfoBase[] = [
       {
         targetZoteroVersion: '9',
         tagName: 'v1.3.2',
-        assetName: 'weavero.xpi',
-      },
-      {
-        targetZoteroVersion: '8',
-        tagName: 'v1.0.4',
-        assetName: 'weavero.xpi',
-      },
-      {
-        targetZoteroVersion: '7',
-        tagName: 'v1.0.4',
         assetName: 'weavero.xpi',
       },
       {
@@ -6497,7 +6675,10 @@ export const plugins: PluginInfoBase[] = [
   {
     repo: 'MuiseDestiny/zotero-gpt',
     disclosure: {
-      pricing: ['freemium', 'one-time'],
+      pricing: [
+        'freemium',
+        'one-time',
+      ],
       openSource: 'partial',
       pricingNotes: '基础问答可免费使用。AI 大纲等 GPT Pro 功能一次买断，自备模型服务可能另收费。',
     },
@@ -6527,7 +6708,10 @@ export const plugins: PluginInfoBase[] = [
   {
     repo: 'MuiseDestiny/zotero-reference',
     disclosure: {
-      pricing: ['freemium', 'one-time'],
+      pricing: [
+        'freemium',
+        'one-time',
+      ],
       openSource: 'partial',
       pricingNotes: '参考文献解析等基础功能免费。文献关系图谱和 AI 总结等 Reference Pro 功能一次买断。',
     },
@@ -6547,7 +6731,10 @@ export const plugins: PluginInfoBase[] = [
   {
     repo: 'MuiseDestiny/zotero-style',
     disclosure: {
-      pricing: ['freemium', 'one-time'],
+      pricing: [
+        'freemium',
+        'one-time',
+      ],
       openSource: 'partial',
       pricingNotes: '阅读进度和条目画廊等基础功能免费。标签页管理及笔记与标注画廊等 Style Pro 功能一次买断。',
     },
@@ -6634,7 +6821,10 @@ export const plugins: PluginInfoBase[] = [
   {
     repo: 'Nayuta-9/zotero-geyi-translator',
     disclosure: {
-      pricing: ['subscription', 'usage-based'],
+      pricing: [
+        'subscription',
+        'usage-based',
+      ],
       openSource: 'open',
       pricingNotes: '新账号可免费试用研究级会员 1 天。试用结束后需订阅研究级或专业级会员，翻译按页数与精度扣积分。',
     },
@@ -6694,7 +6884,9 @@ export const plugins: PluginInfoBase[] = [
   {
     repo: 'Nemo4110/zotwiki-releases',
     disclosure: {
-      pricing: ['other'],
+      pricing: [
+        'other',
+      ],
       openSource: 'closed',
       pricingNotes: '购买 30 天通行证，内含模型使用额度，到期不自动续费。到期后仍可查阅已导出的本地内容。',
     },
@@ -6764,7 +6956,11 @@ export const plugins: PluginInfoBase[] = [
   {
     repo: 'NoEdgeAI/Doc2XZoteroPlugin',
     disclosure: {
-      pricing: ['freemium', 'subscription', 'usage-based'],
+      pricing: [
+        'freemium',
+        'subscription',
+        'usage-based',
+      ],
       openSource: 'closed',
       pricingNotes: '免费模型可使用签到领取的解析页数。其他模型可能消耗高级积分，同时输出双语对照和保留排版译文需开通 Pro。',
     },
@@ -6804,7 +7000,11 @@ export const plugins: PluginInfoBase[] = [
   {
     repo: 'NoEdgeAI/Doc2XZoteroPlugin9',
     disclosure: {
-      pricing: ['freemium', 'subscription', 'usage-based'],
+      pricing: [
+        'freemium',
+        'subscription',
+        'usage-based',
+      ],
       openSource: 'closed',
       pricingNotes: '免费模型可使用签到领取的解析页数。其他模型可能消耗高级积分，同时输出双语对照和保留排版译文需开通 Pro。',
     },
@@ -7157,13 +7357,37 @@ export const plugins: PluginInfoBase[] = [
   {
     repo: 'oomol-lab/zotero-pdf-craft',
     disclosure: {
-      pricing: ['subscription', 'usage-based'],
+      pricing: [
+        'subscription',
+        'usage-based',
+      ],
       openSource: 'open',
       pricingNotes: '翻译和 OCR 需要 PDF Craft 官方云端 API。新账号有试用额度，用尽后可充值点数或订阅。',
     },
     summaryZh: '保留排版翻译 PDF，并将扫描件转换为 EPUB 或 Markdown。需 PDF Craft 云端 API Key，试用额度用完后按点数计费，可充值或订阅。',
     description: 'Translate PDFs and convert scans through the PDF Craft cloud API. Requires an API key. Trial credits are followed by paid usage.',
-    releases: [],
+    releases: [
+      {
+        targetZoteroVersion: '10',
+        tagName: 'v1.0.0',
+        assetName: 'zotero-pdf-craft-1.0.0.xpi',
+      },
+      {
+        targetZoteroVersion: '9',
+        tagName: 'v1.0.0',
+        assetName: 'zotero-pdf-craft-1.0.0.xpi',
+      },
+      {
+        targetZoteroVersion: '8',
+        tagName: 'v1.0.0',
+        assetName: 'zotero-pdf-craft-1.0.0.xpi',
+      },
+      {
+        targetZoteroVersion: '7',
+        tagName: 'v1.0.0',
+        assetName: 'zotero-pdf-craft-1.0.0.xpi',
+      },
+    ],
     tags: [
       'ai',
       'attachment',
@@ -7279,7 +7503,11 @@ export const plugins: PluginInfoBase[] = [
   {
     repo: 'papersgpt/papersgpt-for-zotero',
     disclosure: {
-      pricing: ['subscription', 'one-time', 'usage-based'],
+      pricing: [
+        'subscription',
+        'one-time',
+        'usage-based',
+      ],
       openSource: 'open',
       pricingNotes: '提供限量免费试用，也可按月订阅或一次性买断。内置 AI 点数可另购，自备模型的费用由服务商另计。',
     },
@@ -7595,7 +7823,9 @@ export const plugins: PluginInfoBase[] = [
   {
     repo: 'purplelink-llc/purplelink-zotero',
     disclosure: {
-      pricing: ['usage-based'],
+      pricing: [
+        'usage-based',
+      ],
       openSource: 'open',
       pricingNotes: '每篇稿件需购买一次引文检查额度，无免费额度。检查时需将稿件 PDF 上传至 Purplelink。',
     },
@@ -7798,6 +8028,11 @@ export const plugins: PluginInfoBase[] = [
   {
     repo: 'quillamio/bilingual-reader',
     releases: [
+      {
+        targetZoteroVersion: '10',
+        tagName: 'v0.6.3',
+        assetName: 'bilingual-reader.xpi',
+      },
       {
         targetZoteroVersion: '10',
         tagName: 'v0.6.1',
@@ -8026,6 +8261,36 @@ export const plugins: PluginInfoBase[] = [
       },
       {
         targetZoteroVersion: '11',
+        tagName: 'v9.0.80',
+        assetName: 'zotero-better-bibtex-9.0.80.xpi',
+      },
+      {
+        targetZoteroVersion: '10',
+        tagName: 'v9.0.80',
+        assetName: 'zotero-better-bibtex-9.0.80.xpi',
+      },
+      {
+        targetZoteroVersion: '9',
+        tagName: 'v9.0.80',
+        assetName: 'zotero-better-bibtex-9.0.80.xpi',
+      },
+      {
+        targetZoteroVersion: '8',
+        tagName: 'v9.0.80',
+        assetName: 'zotero-better-bibtex-9.0.80.xpi',
+      },
+      {
+        targetZoteroVersion: '7',
+        tagName: 'v7.0.76',
+        assetName: 'zotero-better-bibtex-7.0.76.xpi',
+      },
+      {
+        targetZoteroVersion: '6',
+        tagName: 'v6.7.269',
+        assetName: 'zotero6-better-bibtex-6.7.269.xpi',
+      },
+      {
+        targetZoteroVersion: '11',
         tagName: 'v9.0.77',
         assetName: 'zotero-better-bibtex-9.0.77.xpi',
       },
@@ -8043,16 +8308,6 @@ export const plugins: PluginInfoBase[] = [
         targetZoteroVersion: '8',
         tagName: 'v9.0.77',
         assetName: 'zotero-better-bibtex-9.0.77.xpi',
-      },
-      {
-        targetZoteroVersion: '7',
-        tagName: 'v7.0.76',
-        assetName: 'zotero-better-bibtex-7.0.76.xpi',
-      },
-      {
-        targetZoteroVersion: '6',
-        tagName: 'v6.7.269',
-        assetName: 'zotero6-better-bibtex-6.7.269.xpi',
       },
       {
         targetZoteroVersion: '10',
@@ -9415,6 +9670,26 @@ export const plugins: PluginInfoBase[] = [
     releases: [
       {
         targetZoteroVersion: '10',
+        tagName: 'v0.14.0',
+        assetName: 'mktero-0.14.0.xpi',
+      },
+      {
+        targetZoteroVersion: '9',
+        tagName: 'v0.14.0',
+        assetName: 'mktero-0.14.0.xpi',
+      },
+      {
+        targetZoteroVersion: '8',
+        tagName: 'v0.14.0',
+        assetName: 'mktero-0.14.0.xpi',
+      },
+      {
+        targetZoteroVersion: '7',
+        tagName: 'v0.14.0',
+        assetName: 'mktero-0.14.0.xpi',
+      },
+      {
+        targetZoteroVersion: '10',
         tagName: 'v0.13.1',
         assetName: 'mktero-0.13.1.xpi',
       },
@@ -9956,9 +10231,38 @@ export const plugins: PluginInfoBase[] = [
     discoverReleases: true,
   },
   {
+    repo: 'When-zh/zotero-paper-offline-zh',
+    releases: [
+      {
+        targetZoteroVersion: '10',
+        tagName: 'v3.0.3',
+        assetName: 'paper-zh-offline-3.0.3.xpi',
+      },
+      {
+        targetZoteroVersion: '9',
+        tagName: 'v3.0.3',
+        assetName: 'paper-zh-offline-3.0.3.xpi',
+      },
+      {
+        targetZoteroVersion: '8',
+        tagName: 'v3.0.3',
+        assetName: 'paper-zh-offline-3.0.3.xpi',
+      },
+    ],
+    tags: [
+      'ai',
+      'attachment',
+    ],
+    discoverReleases: true,
+  },
+  {
     repo: 'WildDataX/suppr-zotero-plugin',
     disclosure: {
-      pricing: ['freemium', 'subscription', 'usage-based'],
+      pricing: [
+        'freemium',
+        'subscription',
+        'usage-based',
+      ],
       openSource: 'closed',
       pricingNotes: '免费账号可使用每日登录积分翻译，单个文件有大小限制。可订阅会员提高额度和文件上限，也可另购积分包。',
     },
