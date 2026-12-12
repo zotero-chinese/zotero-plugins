@@ -3655,6 +3655,11 @@ export const plugins: PluginInfoBase[] = [
   },
   {
     repo: 'iftechio/zotero-cocotranslate',
+    disclosure: {
+      pricing: ['subscription'],
+      openSource: 'open',
+      pricingNotes: 'PDF 翻译提供免费体验额度。用尽后需订阅椰子 Pro 或 Max 才能继续翻译。',
+    },
     nameZh: '椰子翻译',
     summaryZh: '通过椰子翻译在线服务生成保留版式的双语或纯译文 PDF，部分支持表格、图片翻译。',
     keywords: [
@@ -6628,6 +6633,11 @@ export const plugins: PluginInfoBase[] = [
   },
   {
     repo: 'Nayuta-9/zotero-geyi-translator',
+    disclosure: {
+      pricing: ['subscription', 'usage-based'],
+      openSource: 'open',
+      pricingNotes: '新账号可免费试用研究级会员 1 天。试用结束后需订阅研究级或专业级会员，翻译按页数与精度扣积分。',
+    },
     releases: [
       {
         targetZoteroVersion: '10',
@@ -6754,7 +6764,7 @@ export const plugins: PluginInfoBase[] = [
   {
     repo: 'NoEdgeAI/Doc2XZoteroPlugin',
     disclosure: {
-      pricing: ['freemium', 'usage-based', 'other'],
+      pricing: ['freemium', 'subscription', 'usage-based'],
       openSource: 'closed',
       pricingNotes: '免费模型可使用签到领取的解析页数。其他模型可能消耗高级积分，同时输出双语对照和保留排版译文需开通 Pro。',
     },
@@ -6794,7 +6804,7 @@ export const plugins: PluginInfoBase[] = [
   {
     repo: 'NoEdgeAI/Doc2XZoteroPlugin9',
     disclosure: {
-      pricing: ['freemium', 'usage-based', 'other'],
+      pricing: ['freemium', 'subscription', 'usage-based'],
       openSource: 'closed',
       pricingNotes: '免费模型可使用签到领取的解析页数。其他模型可能消耗高级积分，同时输出双语对照和保留排版译文需开通 Pro。',
     },
