@@ -7,6 +7,11 @@ const current: PluginInfoBase[] = [
   {
     repo: 'new/plugin',
     aliases: ['old/plugin'],
+    disclosure: {
+      pricing: ['freemium', 'subscription'],
+      openSource: 'partial',
+      pricingNotes: '基础功能免费，高级功能按月订阅。',
+    },
     releases: [
       { tagName: 'v1', assetName: 'plugin.xpi', targetZoteroVersion: '7' },
     ],
@@ -64,6 +69,7 @@ test('sync preserves aliases, verified compatibility and local-only sources whil
   const merged = mergeSourceCatalog(current, upstream, published)
   assert.equal(merged.length, 3)
   assert.deepEqual(merged.find(p => p.repo === 'new/plugin')?.aliases, ['old/plugin'])
+  assert.deepEqual(merged.find(p => p.repo === 'new/plugin')?.disclosure, current[0].disclosure)
   assert.deepEqual(merged.find(p => p.repo === 'new/plugin')?.releases, current[0].releases)
   assert.deepEqual(merged.find(p => p.repo === 'local/only'), current[1])
   assert.equal(merged.find(p => p.repo === 'upstream/new')?.discoverReleases, true)
@@ -115,7 +121,14 @@ test('shadow and collector data receive local search metadata without replacing 
     summaryZh: '中文介绍',
     keywords: ['搜索词'],
   }
-  const original = structuredClone(pluginInfo)
+  const original: PluginInfo = {
+    ...pluginInfo,
+    disclosure: {
+      pricing: ['free'],
+      openSource: 'open',
+      pricingNotes: '上游旧备注',
+    },
+  }
   const snapshot = structuredClone(original)
   for (const repo of ['OLD/plugin', 'new/plugin']) {
     const [result] = applyCatalogMetadata([
@@ -127,10 +140,14 @@ test('shadow and collector data receive local search metadata without replacing 
       nameZh: source.nameZh,
       summaryZh: source.summaryZh,
       keywords: source.keywords,
+      disclosure: source.disclosure,
     })
   }
   assert.deepEqual(original, snapshot)
-  assert.deepEqual(applyCatalogMetadata([original], []), [original])
+  assert.deepEqual(applyCatalogMetadata([original], []), [pluginInfo])
+  assert.equal(applyCatalogMetadata([original], [
+    { ...source, disclosure: undefined },
+  ])[0].disclosure, undefined)
 })
 
 test('shadow adds only explicitly reviewed sources and retains their curated metadata', () => {
@@ -199,6 +216,7 @@ test('shadow keeps every external version when a reviewed source matches an alia
         nameZh: source.nameZh,
         summaryZh: source.summaryZh,
         keywords: source.keywords,
+        disclosure: source.disclosure,
       },
     ])
   }

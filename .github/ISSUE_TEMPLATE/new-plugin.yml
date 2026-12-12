@@ -1,0 +1,78 @@
+name: 新插件收录 / New plugin
+description: 提交一个插件及其源码许可、收费信息 / Submit one plugin with licensing and pricing details.
+title: '[新插件收录] '
+body:
+  - type: input
+    id: plugin-name
+    attributes:
+      label: 插件名称 / Plugin name
+    validations:
+      required: true
+  - type: textarea
+    id: repository
+    attributes:
+      label: 仓库地址 / Repository URL
+      description: |
+        附仓库和许可证或条款链接。部分开源请说明范围，无许可证请注明。
+        Link the repository and its license or terms. Identify any partially open components or missing license.
+      placeholder: https://github.com/owner/plugin
+    validations:
+      required: true
+  - type: textarea
+    id: purpose
+    attributes:
+      label: 用途 / Purpose
+    validations:
+      required: true
+  - type: input
+    id: release
+    attributes:
+      label: 发布／下载地址 / Release or download URL
+      placeholder: https://github.com/owner/plugin/releases
+    validations:
+      required: true
+  - type: input
+    id: compatibility
+    attributes:
+      label: 支持的 Zotero 版本 / Supported Zotero versions
+    validations:
+      required: true
+  - type: dropdown
+    id: pricing
+    attributes:
+      label: 付费形式 / Pricing
+      description: |
+        插件完全免费时只选「免费」。有长期免费功能和付费升级时，选「部分免费」并勾选收费方式。仅限试用时，直接选试用后的收费方式。
+        Choose Free alone for a fully free plugin. For a lasting free tier with paid upgrades, choose Freemium and the billing methods. For a trial, select how users pay afterward.
+      multiple: true
+      options:
+        - 免费 / Free
+        - 部分免费 / Freemium
+        - 订阅 / Subscription
+        - 买断 / One-time purchase
+        - 按量／点数 / Usage-based or credits
+        - 其他付费形式 / Other paid model
+    validations:
+      required: true
+  - type: dropdown
+    id: source-status
+    attributes:
+      label: 是否开源 / Open-source status
+      options:
+        - 开源 / Open source
+        - 部分开源 / Partially open source
+        - 非开源 / Not open source
+    validations:
+      required: true
+  - type: textarea
+    id: pricing-notes
+    attributes:
+      label: 插件付费备注 / Plugin pricing notes
+      description: |
+        用一两句话说明哪些功能免费、哪些需要付费。按需注明试用限制、另付的第三方费用及是否必需。有收费项目请另附定价链接，供审核核对。
+        Briefly describe free and paid features, trial limits and any required or optional third-party fees. Include pricing links for review where applicable.
+      placeholder: |
+        本地搜索免费，云同步需按年订阅。
+        Local search is free. Cloud sync requires an annual subscription.
+    validations:
+      required: true

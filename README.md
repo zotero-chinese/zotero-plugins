@@ -4,14 +4,48 @@ This repository maintains a local Zotero plugin catalog and independently collec
 
 ## New plugins and plugin updates
 
-We are accepting new plugin submissions and updates to existing plugin information again. Contributions are welcome through an [issue](https://github.com/zotero-chinese/zotero-plugins/issues/new) or pull request.
+We are accepting new plugin submissions and updates to existing plugin information again. Contributions are welcome through an [issue](https://github.com/zotero-chinese/zotero-plugins/issues/new/choose) or pull request.
 
 [Submission guide and listing badge instructions](https://github.com/zotero-chinese/zotero-plugins/issues/374)
 
-- For a new plugin, include the repository URL, a brief description, a release/download link and the supported Zotero versions. For a pull request, add an entry to `src/plugins.ts` in repository-name order, with `repo`, `tags`, `releases` and `discoverReleases: true`. An empty `releases` array enables discovery of the latest stable release.
-- Plugin updates: describe the correction, such as a repository transfer, category, download URL or historical compatibility range, and include supporting links.
+- For a new plugin, include the repository URL, a brief description, a release/download link, the supported Zotero versions, and the source/license and pricing disclosures below. For a pull request, add an entry to `src/plugins.ts` in repository-name order, with `repo`, `tags`, `releases` and `discoverReleases: true`. An empty `releases` array enables discovery of the latest stable release.
+- Plugin updates: describe the correction, such as a repository transfer, category, download URL, historical compatibility range, license or pricing model, and include supporting links. Submit an update when licensing, free features or pricing changes.
 
 The collector checks the latest stable release, so ordinary version releases generally require no manual catalog edit. Historical release selectors still need maintenance for older Zotero versions. Reviewed submissions enter the local catalog after merging; store availability depends on publication builds and the website's configured data source.
+
+### Source, license and pricing disclosures
+
+Every new plugin submission must include these three items in its PR or issue body. Submit one plugin per issue form; describe each plugin separately in a batch PR. Open source and free of charge are independent: an open-source plugin may charge for access or features.
+
+| Information | Required disclosure |
+| --- | --- |
+| Payment forms | Select all that apply: **Free**, **Freemium**, **Subscription**, **One-time purchase**, **Usage-based or credits**, **Other paid model**. Select “Free” on its own. |
+| Open-source status | Select **Open source**, **Partially open source** or **Not open source** for the plugin itself. Choose “Not open source” for public code without an open-source license. Link the license or terms in the submission and identify any partially open components or missing license. |
+| Plugin pricing notes | Briefly describe free and paid features, trial limits and separate third-party fees. “All features are free” is sufficient for a fully free plugin. |
+
+Payment selection rules:
+
+- **Free**: the plugin and its own features are free of charge. Optional donations do not count as charges; features unlocked by a donation count as paid features.
+- **Freemium**: ongoing non-trial free features or recurring free quotas are available alongside paid offerings. Also select the applicable billing models.
+- For trial-only access, select the billing models that apply after the trial; do not select “Free” or “Freemium”.
+
+For example, select “Free” for a free plugin whose translation feature requires a paid API key. The pricing note can read “Translation requires your own API key. The provider bills usage separately.” Include official pricing links in the submission for review when charges apply.
+
+For an issue, just fill in the form. For a PR, also add the three fields to the entry’s `disclosure` in `src/plugins.ts`. In table order, the values for `pricing` are `free`, `freemium`, `subscription`, `one-time`, `usage-based` and `other`. The values for `openSource` are `open`, `partial` and `closed`.
+
+```ts
+const plugin = {
+  repo: 'owner/plugin',
+  disclosure: {
+    pricing: ['freemium', 'subscription'],
+    openSource: 'open',
+    pricingNotes: 'Local search is free. Cloud sync requires an annual subscription.',
+  },
+  releases: [],
+  tags: ['reader'],
+  discoverReleases: true,
+}
+```
 
 ## Listed badge
 
