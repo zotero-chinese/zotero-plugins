@@ -754,6 +754,11 @@ export const plugins: PluginInfoBase[] = [
   },
   {
     repo: 'assetfeed/zotero-assetfeed',
+    disclosure: {
+      pricing: ['freemium', 'subscription'],
+      openSource: 'open',
+      pricingNotes: '检测需使用 AssetFeed API Key。免费方案每月提供 100 点，更多额度可订阅付费方案。',
+    },
     summaryZh: '将选定摘要或笔记发送至 AssetFeed 估计 AI 生成比例。需 API Key 和服务额度，密钥在本机配置中明文保存。',
     releases: [
       {
@@ -1390,6 +1395,11 @@ export const plugins: PluginInfoBase[] = [
   },
   {
     repo: 'colin4k/renota-zotero',
+    disclosure: {
+      pricing: ['freemium', 'subscription'],
+      openSource: 'closed',
+      pricingNotes: '插件基础功能免费，知识库云同步需订阅 Pro。问答和翻译需自备模型接口，费用由所选服务商另计。',
+    },
     summaryZh: '在 PDF、EPUB 和网页快照中结合阅读位置进行问答、翻译与知识检索，需自备模型 API Key；云同步为可选付费功能。',
     keywords: [
       '阅读助手',
@@ -2315,6 +2325,11 @@ export const plugins: PluginInfoBase[] = [
   },
   {
     repo: 'equalang/equalang-zotero-plugin',
+    disclosure: {
+      pricing: ['usage-based'],
+      openSource: 'closed',
+      pricingNotes: '插件可免费安装。翻译使用意扣账号的积分，新账号获赠试用积分，用尽后需充值。',
+    },
     releases: [
       {
         targetZoteroVersion: '10',
@@ -3640,6 +3655,11 @@ export const plugins: PluginInfoBase[] = [
   },
   {
     repo: 'iftechio/zotero-cocotranslate',
+    disclosure: {
+      pricing: ['subscription'],
+      openSource: 'open',
+      pricingNotes: 'PDF 翻译提供免费体验额度。用尽后需订阅椰子 Pro 或 Max 才能继续翻译。',
+    },
     nameZh: '椰子翻译',
     summaryZh: '通过椰子翻译在线服务生成保留版式的双语或纯译文 PDF，部分支持表格、图片翻译。',
     keywords: [
@@ -3714,6 +3734,11 @@ export const plugins: PluginInfoBase[] = [
   },
   {
     repo: 'immersive-translate/zotero-immersivetranslate',
+    disclosure: {
+      pricing: ['subscription'],
+      openSource: 'open',
+      pricingNotes: 'Zotero 内的 PDF 翻译需使用沉浸式翻译 Pro 订阅提供的 Zotero 授权码。',
+    },
     releases: [
       {
         targetZoteroVersion: '10',
@@ -4841,6 +4866,11 @@ export const plugins: PluginInfoBase[] = [
   },
   {
     repo: 'l0o0/MagicZotero',
+    disclosure: {
+      pricing: ['one-time'],
+      openSource: 'closed',
+      pricingNotes: '提供 7 天全功能免费试用，试用结束后需一次性买断授权。',
+    },
     releases: [
       {
         targetZoteroVersion: '10',
@@ -5588,6 +5618,11 @@ export const plugins: PluginInfoBase[] = [
   },
   {
     repo: 'luckilygou86/research-copilot-zotero',
+    disclosure: {
+      pricing: ['freemium', 'one-time', 'other'],
+      openSource: 'closed',
+      pricingNotes: '自备模型接口的单轮文字问答免费，模型费用另计。Pro 提供 7 天付费体验或永久买断，解锁 PDF、多文献问答和持久历史。',
+    },
     summaryZh: '闭源 AI 研究侧栏。文字单轮问答免费，PDF、多文献问答和会话历史需 Pro。所有模型调用均需自备 API 或本地模型。',
     description: 'Closed-source research assistant. Single-turn text chat is free. PDF and multi-paper context and persistent history require Pro. Bring your own API or local model.',
     releases: [],
@@ -6461,6 +6496,11 @@ export const plugins: PluginInfoBase[] = [
   },
   {
     repo: 'MuiseDestiny/zotero-gpt',
+    disclosure: {
+      pricing: ['freemium', 'one-time'],
+      openSource: 'partial',
+      pricingNotes: '基础问答可免费使用。AI 大纲等 GPT Pro 功能一次买断，自备模型服务可能另收费。',
+    },
     releases: [
       {
         targetZoteroVersion: '11',
@@ -6486,6 +6526,11 @@ export const plugins: PluginInfoBase[] = [
   },
   {
     repo: 'MuiseDestiny/zotero-reference',
+    disclosure: {
+      pricing: ['freemium', 'one-time'],
+      openSource: 'partial',
+      pricingNotes: '参考文献解析等基础功能免费。文献关系图谱和 AI 总结等 Reference Pro 功能一次买断。',
+    },
     releases: [
       {
         targetZoteroVersion: '10',
@@ -6501,6 +6546,11 @@ export const plugins: PluginInfoBase[] = [
   },
   {
     repo: 'MuiseDestiny/zotero-style',
+    disclosure: {
+      pricing: ['freemium', 'one-time'],
+      openSource: 'partial',
+      pricingNotes: '阅读进度和条目画廊等基础功能免费。标签页管理及笔记与标注画廊等 Style Pro 功能一次买断。',
+    },
     aliases: [
       'MuiseDestiny/ZoteroStyle',
     ],
@@ -6583,6 +6633,11 @@ export const plugins: PluginInfoBase[] = [
   },
   {
     repo: 'Nayuta-9/zotero-geyi-translator',
+    disclosure: {
+      pricing: ['subscription', 'usage-based'],
+      openSource: 'open',
+      pricingNotes: '新账号可免费试用研究级会员 1 天。试用结束后需订阅研究级或专业级会员，翻译按页数与精度扣积分。',
+    },
     releases: [
       {
         targetZoteroVersion: '10',
@@ -6638,6 +6693,11 @@ export const plugins: PluginInfoBase[] = [
   },
   {
     repo: 'Nemo4110/zotwiki-releases',
+    disclosure: {
+      pricing: ['other'],
+      openSource: 'closed',
+      pricingNotes: '购买 30 天通行证，内含模型使用额度，到期不自动续费。到期后仍可查阅已导出的本地内容。',
+    },
     summaryZh: '在 Zotero 侧栏精读 PDF 并生成 Markdown 知识页。闭源，需购买 30 天通行证，模型费用包含在额度内，当前版本需手动更新。',
     description: 'Closed-source PDF reading and Markdown knowledge workspace. Requires a paid 30-day pass with included model credits. This version requires manual updates.',
     releases: [],
@@ -6703,6 +6763,11 @@ export const plugins: PluginInfoBase[] = [
   },
   {
     repo: 'NoEdgeAI/Doc2XZoteroPlugin',
+    disclosure: {
+      pricing: ['freemium', 'subscription', 'usage-based'],
+      openSource: 'closed',
+      pricingNotes: '免费模型可使用签到领取的解析页数。其他模型可能消耗高级积分，同时输出双语对照和保留排版译文需开通 Pro。',
+    },
     releases: [
       {
         targetZoteroVersion: '8',
@@ -6738,6 +6803,11 @@ export const plugins: PluginInfoBase[] = [
   },
   {
     repo: 'NoEdgeAI/Doc2XZoteroPlugin9',
+    disclosure: {
+      pricing: ['freemium', 'subscription', 'usage-based'],
+      openSource: 'closed',
+      pricingNotes: '免费模型可使用签到领取的解析页数。其他模型可能消耗高级积分，同时输出双语对照和保留排版译文需开通 Pro。',
+    },
     releases: [
       {
         targetZoteroVersion: '11',
@@ -7086,6 +7156,11 @@ export const plugins: PluginInfoBase[] = [
   },
   {
     repo: 'oomol-lab/zotero-pdf-craft',
+    disclosure: {
+      pricing: ['subscription', 'usage-based'],
+      openSource: 'open',
+      pricingNotes: '翻译和 OCR 需要 PDF Craft 官方云端 API。新账号有试用额度，用尽后可充值点数或订阅。',
+    },
     summaryZh: '保留排版翻译 PDF，并将扫描件转换为 EPUB 或 Markdown。需 PDF Craft 云端 API Key，试用额度用完后按点数计费，可充值或订阅。',
     description: 'Translate PDFs and convert scans through the PDF Craft cloud API. Requires an API key. Trial credits are followed by paid usage.',
     releases: [],
@@ -7203,6 +7278,11 @@ export const plugins: PluginInfoBase[] = [
   },
   {
     repo: 'papersgpt/papersgpt-for-zotero',
+    disclosure: {
+      pricing: ['subscription', 'one-time', 'usage-based'],
+      openSource: 'open',
+      pricingNotes: '提供限量免费试用，也可按月订阅或一次性买断。内置 AI 点数可另购，自备模型的费用由服务商另计。',
+    },
     releases: [
       {
         targetZoteroVersion: '11',
@@ -7514,6 +7594,11 @@ export const plugins: PluginInfoBase[] = [
   },
   {
     repo: 'purplelink-llc/purplelink-zotero',
+    disclosure: {
+      pricing: ['usage-based'],
+      openSource: 'open',
+      pricingNotes: '每篇稿件需购买一次引文检查额度，无免费额度。检查时需将稿件 PDF 上传至 Purplelink。',
+    },
     summaryZh: '上传稿件 PDF 至 Purplelink 检查可能遗漏的引文，报告保存为子笔记。每篇需购买一次检查额度，无免费额度。',
     description: 'Uploads the manuscript PDF to Purplelink and saves citation suggestions in a child note. Each scan requires a paid credit, with no free quota.',
     releases: [],
@@ -9872,6 +9957,11 @@ export const plugins: PluginInfoBase[] = [
   },
   {
     repo: 'WildDataX/suppr-zotero-plugin',
+    disclosure: {
+      pricing: ['freemium', 'subscription', 'usage-based'],
+      openSource: 'closed',
+      pricingNotes: '免费账号可使用每日登录积分翻译，单个文件有大小限制。可订阅会员提高额度和文件上限，也可另购积分包。',
+    },
     releases: [
       {
         targetZoteroVersion: '10',
