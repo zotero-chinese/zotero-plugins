@@ -984,6 +984,11 @@ export const plugins: PluginInfoBase[] = [
   },
   {
     repo: 'dcy456/kokoro-reader',
+    disclosure: {
+      pricing: ['free'],
+      openSource: 'open',
+      pricingNotes: 'PDF 朗读免费，无用量限制。下载语音模型后即可离线使用。',
+    },
     summaryZh: '基于 Kokoro TTS 的离线 PDF 朗读，支持朗读单词。',
     keywords: ['朗读', '语音', 'TTS'],
     releases: [],
@@ -2431,6 +2436,11 @@ export const plugins: PluginInfoBase[] = [
   },
   {
     repo: 'JUDESTRAHM/reader-mouse-nav',
+    disclosure: {
+      pricing: ['free'],
+      openSource: 'open',
+      pricingNotes: '阅读器的鼠标侧键导航功能免费。',
+    },
     summaryZh: '使用鼠标侧键在 PDF、EPUB 和快照阅读器的浏览历史中前进或后退。',
     releases: [],
     tags: ['reader'],
@@ -3890,6 +3900,11 @@ export const plugins: PluginInfoBase[] = [
   },
   {
     repo: 'onlyls/DocBoxTrans',
+    disclosure: {
+      pricing: ['free'],
+      openSource: 'open',
+      pricingNotes: '插件免费。使用大模型或有道等翻译服务需自备密钥，服务商可能另行收费。',
+    },
     summaryZh: 'PDF 划词翻译、历史管理与跨页选区拼接，支持会话上下文增强及多种翻译服务，部分服务需自行配置密钥。',
     releases: [
       {
@@ -6268,6 +6283,11 @@ export const plugins: PluginInfoBase[] = [
   },
   {
     repo: 'yiyangbyts/twintext-document-engine',
+    disclosure: {
+      pricing: ['freemium', 'one-time', 'subscription'],
+      openSource: 'partial',
+      pricingNotes: '基础版免费。Pro 为一次性买断，使用自备翻译接口。Pro+ 按 30 天付费，含官方翻译额度。',
+    },
     nameZh: 'TwinText 双语对照翻译',
     summaryZh: '在 PDF 阅读器中对照翻译并导出笔记或文件；基础版免费，Pro/Pro+ 付费，翻译依赖所选服务。安装包来自官网，GitHub 仅公开文档引擎。',
     description: 'TwinText PDF bilingual translation and export. Free basic edition with paid Pro/Pro+ features; text is sent to the selected translation service. The plugin package is supplied by twintext.tech; this GitHub repository contains the document engine only.',

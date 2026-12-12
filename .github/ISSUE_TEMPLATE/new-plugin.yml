@@ -8,10 +8,13 @@ body:
       label: 插件名称 / Plugin name
     validations:
       required: true
-  - type: input
+  - type: textarea
     id: repository
     attributes:
       label: 仓库地址 / Repository URL
+      description: |
+        附仓库和许可证或条款链接。部分开源请说明范围，无许可证请注明。
+        Link the repository and its license or terms. Identify any partially open components or missing license.
       placeholder: https://github.com/owner/plugin
     validations:
       required: true
@@ -62,14 +65,14 @@ body:
     validations:
       required: true
   - type: textarea
-    id: plugin-notes
+    id: pricing-notes
     attributes:
-      label: 插件备注 / Plugin notes
+      label: 插件付费备注 / Plugin pricing notes
       description: |
-        附许可证或条款链接。部分开源请写明开放范围，未提供许可请注明。涉及收费时，说明免费额度、付费功能及试用限制，并附定价链接。第三方服务另收费时，请注明涉及的功能、是否必需及计费链接。
-        Link the license or terms, or state if none are provided. For a partially open-source plugin, identify the open components. Where applicable, describe free limits, paid features and trial terms with a pricing link. For separate third-party fees, name the feature, whether the service is required and link its rates.
+        用一两句话说明哪些功能免费、哪些需要付费。按需注明试用限制、另付的第三方费用及是否必需。有收费项目请另附定价链接，供审核核对。
+        Briefly describe free and paid features, trial limits and any required or optional third-party fees. Include pricing links for review where applicable.
       placeholder: |
-        MIT（许可证链接）。本地搜索免费，云同步按年订阅（定价链接）。
-        MIT (license link). Local search is free. Cloud sync requires an annual subscription (pricing link).
+        本地搜索免费，云同步需按年订阅。
+        Local search is free. Cloud sync requires an annual subscription.
     validations:
       required: true
