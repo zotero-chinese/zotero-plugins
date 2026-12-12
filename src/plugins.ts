@@ -408,6 +408,22 @@ export const plugins: PluginInfoBase[] = [
     publishInShadow: true,
   },
   {
+    repo: 'assetfeed/zotero-assetfeed',
+    summaryZh: '将选定摘要或笔记发送至 AssetFeed 估计 AI 生成比例。需 API Key 和服务额度，密钥在本机配置中明文保存。',
+    releases: [],
+    tags: ['ai'],
+    discoverReleases: true,
+    publishInShadow: true,
+  },
+  {
+    repo: 'Asstrole/zotero-taxonomy-notetaker',
+    summaryZh: '为 Zotero 笔记添加文字配色、高亮快捷键和悬浮色板。可选 Obsidian 桥接需 ZotFlow 和已同步的条目。',
+    releases: [],
+    tags: ['notes', 'integration'],
+    discoverReleases: true,
+    publishInShadow: true,
+  },
+  {
     repo: 'astro-koko/deepseek-copilot-for-zotero',
     releases: [
       {
@@ -435,6 +451,14 @@ export const plugins: PluginInfoBase[] = [
       'interface',
     ],
     discoverReleases: true,
+  },
+  {
+    repo: 'Awaksy/Minimize-Zotero-To-Tray-fix',
+    summaryZh: '将 Zotero 最小化到 Windows 托盘，支持重启、退出和全局热键。包含原生托盘助手，依赖 .NET Framework 4.x。',
+    releases: [],
+    tags: ['interface', 'utility'],
+    discoverReleases: true,
+    publishInShadow: true,
   },
   {
     repo: 'B3000Kcn/daily-folder-for-zotero',
@@ -960,6 +984,11 @@ export const plugins: PluginInfoBase[] = [
   },
   {
     repo: 'dcy456/kokoro-reader',
+    disclosure: {
+      pricing: ['free'],
+      openSource: 'open',
+      pricingNotes: 'PDF 朗读免费，无用量限制。下载语音模型后即可离线使用。',
+    },
     summaryZh: '基于 Kokoro TTS 的离线 PDF 朗读，支持朗读单词。',
     keywords: ['朗读', '语音', 'TTS'],
     releases: [],
@@ -1017,6 +1046,14 @@ export const plugins: PluginInfoBase[] = [
     discoverReleases: true,
   },
   {
+    repo: 'DjebbKhaled/ZoPreview',
+    summaryZh: '按所选参考文献样式预览当前条目的引文。为 Zotero Preview 的兼容性分支。',
+    releases: [],
+    tags: ['metadata', 'interface'],
+    discoverReleases: true,
+    publishInShadow: true,
+  },
+  {
     repo: 'Dominic-DallOsto/zotero-annotations-count',
     releases: [
       {
@@ -1064,6 +1101,14 @@ export const plugins: PluginInfoBase[] = [
     discoverReleases: true,
   },
   {
+    repo: 'DoraZemon/Co-Reader',
+    summaryZh: '在 PDF 侧栏进行文本和截图问答、定位引文并导出笔记。插件免费，需自备模型 API 或配置本地模型。',
+    releases: [],
+    tags: ['ai', 'reader'],
+    discoverReleases: true,
+    publishInShadow: true,
+  },
+  {
     repo: 'dralkh/seerai',
     releases: [
       {
@@ -1094,7 +1139,7 @@ export const plugins: PluginInfoBase[] = [
   },
   {
     repo: 'DreamPerday/PaperLens-Zotero',
-    summaryZh: '提供论文概览、段落注解、选文与图片问答、翻译和证据核对，支持出版信息及等级写回；JCR 与中科院分区查询需配置 EasyScholar Key。',
+    summaryZh: '在 Zotero PDF 侧栏提供结构化概览、全文逐段注解、结合原文的选文与图片问答、翻译及证据核对，并可在导入论文时自动补全出版信息与等级、按需选择 EasyScholar 等级数据集、将分区和等级写入条目标签以便在文献库筛选（查询 JCR 和中科院分区需配置 EasyScholar Key）。',
     keywords: [
       '论文问答',
       '精读',
@@ -1108,12 +1153,22 @@ export const plugins: PluginInfoBase[] = [
       '中科院分区',
       'CCF',
       'CORE',
+      '等级筛选',
+      'EasyScholar',
     ],
     releases: [],
     tags: [
       'ai',
       'reader',
     ],
+    discoverReleases: true,
+    publishInShadow: true,
+  },
+  {
+    repo: 'Drew131382/zotero-paper-questions',
+    summaryZh: '在侧栏生成论文概览、图解并按页码回看原文。AI 功能需自备 API、本地模型或已登录的本机 CLI。',
+    releases: [],
+    tags: ['ai', 'reader', 'visualization'],
     discoverReleases: true,
     publishInShadow: true,
   },
@@ -2215,6 +2270,14 @@ export const plugins: PluginInfoBase[] = [
     discoverReleases: true,
   },
   {
+    repo: 'Jajaho/zotero-citation-graph',
+    summaryZh: '构建并浏览文库引文图谱，基本功能离线，可选启用 OpenAlex 联网检索。',
+    releases: [],
+    tags: ['metadata', 'interface'],
+    discoverReleases: true,
+    publishInShadow: true,
+  },
+  {
     repo: 'janbaykara/zotero-syllabus',
     releases: [
       {
@@ -2302,6 +2365,14 @@ export const plugins: PluginInfoBase[] = [
     discoverReleases: true,
   },
   {
+    repo: 'jianglinghan/Zotero-copy-attachment-url',
+    summaryZh: '通过工具栏或右键菜单复制附件的本地文件 URL。',
+    releases: [],
+    tags: ['attachment', 'utility'],
+    discoverReleases: true,
+    publishInShadow: true,
+  },
+  {
     repo: 'jlegewie/beaver-zotero',
     releases: [
       {
@@ -2367,6 +2438,11 @@ export const plugins: PluginInfoBase[] = [
   },
   {
     repo: 'JUDESTRAHM/reader-mouse-nav',
+    disclosure: {
+      pricing: ['free'],
+      openSource: 'open',
+      pricingNotes: '阅读器的鼠标侧键导航功能免费。',
+    },
     summaryZh: '使用鼠标侧键在 PDF、EPUB 和快照阅读器的浏览历史中前进或后退。',
     releases: [],
     tags: ['reader'],
@@ -3036,6 +3112,15 @@ export const plugins: PluginInfoBase[] = [
     discoverReleases: true,
   },
   {
+    repo: 'luckilygou86/research-copilot-zotero',
+    summaryZh: '闭源 AI 研究侧栏。文字单轮问答免费，PDF、多文献问答和会话历史需 Pro。所有模型调用均需自备 API 或本地模型。',
+    description: 'Closed-source research assistant. Single-turn text chat is free. PDF and multi-paper context and persistent history require Pro. Bring your own API or local model.',
+    releases: [],
+    tags: ['ai', 'reader', 'notes'],
+    discoverReleases: true,
+    publishInShadow: true,
+  },
+  {
     repo: 'LuckYang1/PDF-to-md',
     releases: [
       {
@@ -3093,6 +3178,14 @@ export const plugins: PluginInfoBase[] = [
       'utility',
     ],
     discoverReleases: true,
+  },
+  {
+    repo: 'magicx09/zotero-mac-tray',
+    summaryZh: '在 macOS 11 及以上关闭主窗口后驻留菜单栏，保留 Word 和 Connector 后台服务。内置 Swift 助手。',
+    releases: [],
+    tags: ['interface', 'utility'],
+    discoverReleases: true,
+    publishInShadow: true,
   },
   {
     repo: 'MaiZiPiaoPiao/InkBridge',
@@ -3250,6 +3343,20 @@ export const plugins: PluginInfoBase[] = [
   },
   {
     repo: 'mjthoraval/Weavero',
+    summaryZh: '连接整个 Zotero 文库：追踪参考文献与施引文献，从 PDF 引用打开被引论文，链接笔记与批注，并提供筛选、书签、大纲和标签页分组。',
+    keywords: [
+      '筛选',
+      '可点击链接',
+      '书签',
+      '大纲',
+      '标签页分组',
+      '窗口管理',
+      '参考文献',
+      '被引',
+      '施引文献',
+      'Cited by',
+      'Tab groups',
+    ],
     releases: [
       {
         targetZoteroVersion: '10',
@@ -3334,6 +3441,14 @@ export const plugins: PluginInfoBase[] = [
       'interface',
     ],
     discoverReleases: true,
+  },
+  {
+    repo: 'Mrxixixixi/XiTags',
+    summaryZh: '在条目列表显示彩色标签列，点击即可添加、移除标签或修改颜色。',
+    releases: [],
+    tags: ['interface', 'metadata'],
+    discoverReleases: true,
+    publishInShadow: true,
   },
   {
     repo: 'Muanyan-mjq/zotero-interlinear',
@@ -3522,6 +3637,20 @@ export const plugins: PluginInfoBase[] = [
       'interface',
     ],
     discoverReleases: true,
+  },
+  {
+    repo: 'Nemo4110/zotwiki-releases',
+    summaryZh: '在 Zotero 侧栏精读 PDF 并生成 Markdown 知识页。闭源，需购买 30 天通行证，模型费用包含在额度内，当前版本需手动更新。',
+    description: 'Closed-source PDF reading and Markdown knowledge workspace. Requires a paid 30-day pass with included model credits. This version requires manual updates.',
+    releases: [],
+    tags: [
+      'ai',
+      'notes',
+      'integration',
+      'metadata',
+    ],
+    discoverReleases: true,
+    publishInShadow: true,
   },
   {
     repo: 'nian1147/-61-',
@@ -3787,6 +3916,11 @@ export const plugins: PluginInfoBase[] = [
   },
   {
     repo: 'onlyls/DocBoxTrans',
+    disclosure: {
+      pricing: ['free'],
+      openSource: 'open',
+      pricingNotes: '插件免费。使用大模型或有道等翻译服务需自备密钥，服务商可能另行收费。',
+    },
     summaryZh: 'PDF 划词翻译、历史管理与跨页选区拼接，支持会话上下文增强及多种翻译服务，部分服务需自行配置密钥。',
     releases: [
       {
@@ -3799,6 +3933,15 @@ export const plugins: PluginInfoBase[] = [
       'ai',
       'reader',
     ],
+    discoverReleases: true,
+    publishInShadow: true,
+  },
+  {
+    repo: 'oomol-lab/zotero-pdf-craft',
+    summaryZh: '保留排版翻译 PDF，并将扫描件转换为 EPUB 或 Markdown。需 PDF Craft 云端 API Key，试用额度用完后按点数计费，可充值或订阅。',
+    description: 'Translate PDFs and convert scans through the PDF Craft cloud API. Requires an API key. Trial credits are followed by paid usage.',
+    releases: [],
+    tags: ['ai', 'attachment'],
     discoverReleases: true,
     publishInShadow: true,
   },
@@ -4054,6 +4197,15 @@ export const plugins: PluginInfoBase[] = [
       'integration',
     ],
     discoverReleases: true,
+  },
+  {
+    repo: 'purplelink-llc/purplelink-zotero',
+    summaryZh: '上传稿件 PDF 至 Purplelink 检查可能遗漏的引文，报告保存为子笔记。每篇需购买一次检查额度，无免费额度。',
+    description: 'Uploads the manuscript PDF to Purplelink and saves citation suggestions in a child note. Each scan requires a paid credit, with no free quota.',
+    releases: [],
+    tags: ['writing', 'integration'],
+    discoverReleases: true,
+    publishInShadow: true,
   },
   {
     repo: 'qingpy/zotero-pdf2md',
@@ -4688,6 +4840,15 @@ export const plugins: PluginInfoBase[] = [
       'metadata',
     ],
     discoverReleases: true,
+  },
+  {
+    repo: 'ShAn3003/ellipse-study-releases',
+    summaryZh: '阅读工作区预览版，含垂直标签、阅读主题、翻译与可选 AI 问答。当前免费、闭源。可选同步会以可读记录同步普通 API 密钥和保存的会话。',
+    description: 'Free closed-source reading workspace preview. Optional sync includes regular API keys and saved conversations in readable Zotero sync records.',
+    releases: [],
+    tags: ['interface', 'reader', 'ai'],
+    discoverReleases: true,
+    publishInShadow: true,
   },
   {
     repo: 'SHANGKAIJIE/zotero-dual-title',
@@ -6148,6 +6309,11 @@ export const plugins: PluginInfoBase[] = [
   },
   {
     repo: 'yiyangbyts/twintext-document-engine',
+    disclosure: {
+      pricing: ['freemium', 'one-time', 'subscription'],
+      openSource: 'partial',
+      pricingNotes: '基础版免费。Pro 为一次性买断，使用自备翻译接口。Pro+ 按 30 天付费，含官方翻译额度。',
+    },
     nameZh: 'TwinText 双语对照翻译',
     summaryZh: '在 PDF 阅读器中对照翻译并导出笔记或文件；基础版免费，Pro/Pro+ 付费，翻译依赖所选服务。安装包来自官网，GitHub 仅公开文档引擎。',
     description: 'TwinText PDF bilingual translation and export. Free basic edition with paid Pro/Pro+ features; text is sent to the selected translation service. The plugin package is supplied by twintext.tech; this GitHub repository contains the document engine only.',
@@ -6227,6 +6393,14 @@ export const plugins: PluginInfoBase[] = [
       'notes',
       'utility',
     ],
+    discoverReleases: true,
+    publishInShadow: true,
+  },
+  {
+    repo: 'yuwenfu9/zotero-huawei-drive',
+    summaryZh: '以本机 WebDAV 同步附件到自己的华为云盘。插件免费，需华为云盘账号及会员，会员费用另付。',
+    releases: [],
+    tags: ['attachment'],
     discoverReleases: true,
     publishInShadow: true,
   },

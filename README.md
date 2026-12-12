@@ -15,23 +15,37 @@ The collector checks the latest stable release, so ordinary version releases gen
 
 ### Source, license and pricing disclosures
 
-Every new plugin submission must include the following in its PR or issue body. Submit one plugin per issue form; describe each plugin separately in a batch PR. Open source and free of charge are independent: an open-source plugin may charge for access or features.
+Every new plugin submission must include these three items in its PR or issue body. Submit one plugin per issue form; describe each plugin separately in a batch PR. Open source and free of charge are independent: an open-source plugin may charge for access or features.
 
 | Information | Required disclosure |
 | --- | --- |
-| Plugin source status | Choose **open source**, **source available under a non-open-source or unspecified license**, or **closed or partially closed source**. |
-| License and evidence | Link to the source and LICENSE for open-source plugins. Otherwise explain source availability and license terms, explicitly noting any unspecified license. Specify the scope of mixed licensing or partially closed source. This concerns the plugin itself; disclose external services separately. |
-| Plugin pricing | Choose one of the three models below. |
-| Free and paid features | Explain free features/quotas, paid features, one-time/subscription/usage-based charges, and link to official pricing or documentation. Write “None” if there are no paid features. |
-| Third-party service costs | State whether API, model or cloud services incur separate fees, which features use them, whether they are required, and link to provider pricing. Write “None” if there are no such costs. |
+| Payment forms | Select all that apply: **Free**, **Freemium**, **Subscription**, **One-time purchase**, **Usage-based or credits**, **Other paid model**. Select “Free” on its own. |
+| Open-source status | Select **Open source**, **Partially open source** or **Not open source** for the plugin itself. Choose “Not open source” for public code without an open-source license. Link the license or terms in the submission and identify any partially open components or missing license. |
+| Plugin pricing notes | Briefly describe free and paid features, trial limits and separate third-party fees. “All features are free” is sufficient for a fully free plugin. |
 
-Pricing models:
+Payment selection rules:
 
-- **Free**: the plugin and its own features are free of charge. Optional donations do not count as paid features.
-- **Paid**: use requires a purchase, subscription or usage-based payment. A limited-time or limited-use free trial also belongs here; explain its limits.
-- **Free with paid features**: non-trial free features or recurring free quotas are available, with additional paid features, subscriptions or services, similar to an app store’s “in-app purchases” disclosure.
+- **Free**: the plugin and its own features are free of charge. Optional donations do not count as charges; features unlocked by a donation count as paid features.
+- **Freemium**: ongoing non-trial free features or recurring free quotas are available alongside paid offerings. Also select the applicable billing models.
+- For trial-only access, select the billing models that apply after the trial; do not select “Free” or “Freemium”.
 
-A free plugin that requires the user’s own paid AI API should be marked “Free”, with those costs disclosed separately. If the plugin author also sells features, subscriptions or credits, choose “Paid” or “Free with paid features” as applicable. Put these disclosures in the submission body; do not add undefined fields to `src/plugins.ts`.
+For example, select “Free” for a free plugin whose translation feature requires a paid API key. The pricing note can read “Translation requires your own API key. The provider bills usage separately.” Include official pricing links in the submission for review when charges apply.
+
+For an issue, just fill in the form. For a PR, also add the three fields to the entry’s `disclosure` in `src/plugins.ts`. In table order, the values for `pricing` are `free`, `freemium`, `subscription`, `one-time`, `usage-based` and `other`. The values for `openSource` are `open`, `partial` and `closed`.
+
+```ts
+const plugin = {
+  repo: 'owner/plugin',
+  disclosure: {
+    pricing: ['freemium', 'subscription'],
+    openSource: 'open',
+    pricingNotes: 'Local search is free. Cloud sync requires an annual subscription.',
+  },
+  releases: [],
+  tags: ['reader'],
+  discoverReleases: true,
+}
+```
 
 ## Listed badge
 
