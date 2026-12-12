@@ -9957,6 +9957,11 @@ export const plugins: PluginInfoBase[] = [
   },
   {
     repo: 'WildDataX/suppr-zotero-plugin',
+    disclosure: {
+      pricing: ['freemium', 'subscription', 'usage-based'],
+      openSource: 'closed',
+      pricingNotes: '免费账号可使用每日登录积分翻译，单个文件有大小限制。可订阅会员提高额度和文件上限，也可另购积分包。',
+    },
     releases: [
       {
         targetZoteroVersion: '10',
