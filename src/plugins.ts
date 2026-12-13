@@ -668,6 +668,33 @@ export const plugins: PluginInfoBase[] = [
     publishInShadow: true,
   },
   {
+    repo: 'ashenp/palingo-zotero',
+    disclosure: {
+      pricing: [
+        'freemium',
+        'subscription',
+        'usage-based',
+      ],
+      openSource: 'open',
+      pricingNotes: '需登录 Palingo 账号使用云端翻译。免费版每月含 300 万积分额度（单篇上限 100 页）；更多额度或超过 100 页长文档可订阅会员或按需购买积分包。',
+    },
+    summaryZh: '右键将论文 PDF 翻译为保留公式、双栏排版与图表的双语对照或单语译文 PDF 附件，无需本地配置 Python 或自备 API Key。',
+    keywords: [
+      'Palingo',
+      'PDF 翻译',
+      '双语对照',
+      '全文翻译',
+      '学术翻译',
+    ],
+    releases: [],
+    tags: [
+      'reader',
+      'ai',
+      'attachment',
+    ],
+    discoverReleases: true,
+  },
+  {
     repo: 'Asianfleet/mineru-for-zotero',
     releases: [
       {
