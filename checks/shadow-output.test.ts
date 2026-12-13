@@ -54,13 +54,26 @@ const collected = [
     ],
   },
 ]
+const agentRepo = '54yyyu/zotero-mcp'
+const agentRollback = {
+  ...release, id: 'chat@zotero-mcp', tagName: 'v0.18.0', xpiVersion: '0.18.0',
+  xpiDownloadUrl: { github: 'https://example.org/releases/download/v0.18.0/zotero-agent.xpi' },
+}
+if (scenario === 'withdrawn-release') {
+  external.push({ repo: agentRepo, releases: [
+    { ...agentRollback, tagName: 'latest', xpiVersion: '0.18.1' },
+    { ...agentRollback, tagName: 'custom', xpiDownloadUrl: { github: 'https://example.org/releases/download/v0.18.2/zotero-agent.xpi' } },
+  ] })
+  sources.push({ repo: agentRepo, releases: [], tags: [], publishInShadow: true })
+  collected.push({ repo: agentRepo, releases: [agentRollback] })
+}
 const original = structuredClone(external)
 const outputs = new Map()
 const requests = []
 mock.module('./src/plugins.ts', { namedExports: { plugins: sources } })
 mock.module('./src/deprecated.ts', { namedExports: { deprecatedPlugins: [] } })
 mock.module('node:child_process', { namedExports: { execFileSync() {
-  if (!['supplement', 'empty-releases'].includes(scenario))
+  if (!['supplement', 'empty-releases', 'withdrawn-release'].includes(scenario))
     throw new Error('Collector unavailable')
   outputs.set('dist/collector/plugins.json', collected)
   outputs.set('dist/collector/fetch-report.json', {
@@ -94,7 +107,7 @@ if (scenario === 'gitee-failure' || missingSupplement) {
 } else {
   await import('./scripts/build.ts')
   const published = outputs.get('dist/plugins.json')
-  assert.equal(published.length, scenario === 'supplement' ? 3 : 2)
+  assert.equal(published.length, ['supplement', 'withdrawn-release'].includes(scenario) ? 3 : 2)
   const expectedReleases = original[0].releases.map(r => ({ ...r, releaseDate: '2026-10-10T05:57:44.000Z' }))
   assert.deepEqual(published[0].releases, expectedReleases)
   assert.deepEqual(published[1].releases, original[1].releases)
@@ -106,6 +119,10 @@ if (scenario === 'gitee-failure' || missingSupplement) {
     assert.deepEqual(published[2].releases, collected[1].releases)
     assert.equal(published[2].summaryZh, approved.summaryZh)
     assert.ok(!published.some(p => p.repo === 'unreviewed/local'))
+  }
+  if (scenario === 'withdrawn-release') {
+    assert.ok(!outputs.get('dist/external-plugins.json').some(p => p.repo === agentRepo))
+    assert.deepEqual(published.find(p => p.repo === agentRepo).releases, [agentRollback])
   }
   assert.deepEqual(outputs.get('dist/dist/plugins.json'), published)
   assert.equal(outputs.get('dist/shields.json').mode, 'shadow')
@@ -119,6 +136,7 @@ const scenarios = [
   ['supplement', 'shadow adds only approved missing plugins and keeps external versions'],
   ['missing', 'shadow publication stops when an approved missing plugin cannot be collected'],
   ['empty-releases', 'shadow publication stops when an approved missing plugin has no collected release'],
+  ['withdrawn-release', 'shadow withdraws affected Zotero Agent releases and publishes the reviewed fallback'],
 ]
 
 for (const [scenario, title] of scenarios) {

@@ -8,7 +8,7 @@ import { deprecatedPlugins } from '../src/deprecated.js'
 import { canPromote, compareCatalog } from '../src/handler/comparison.js'
 import { refreshGiteeReleaseDates } from '../src/handler/custom-release-date.js'
 import { mergeShadowCatalog } from '../src/handler/source-catalog.js'
-import { filterStorePlugins } from '../src/handler/store-policy.js'
+import { filterStorePlugins, isWithdrawnStoreRelease } from '../src/handler/store-policy.js'
 import { plugins } from '../src/plugins.js'
 
 const mode = env.COLLECTOR_MODE || 'shadow'
@@ -17,13 +17,23 @@ if (!['shadow', 'primary'].includes(mode))
 if (env.COLLECTOR_REPOS || env.NODE_ENV === 'development')
   throw new Error('Build requires the full production catalog')
 
-const external = await ofetch('https://github.com/syt2/zotero-addons-scraper/releases/latest/download/addon_infos.json', {
+const upstream = await ofetch<PluginInfo[]>('https://github.com/syt2/zotero-addons-scraper/releases/latest/download/addon_infos.json', {
   responseType: 'json',
   timeout: 60000,
   retry: 3,
 })
-if (!Array.isArray(external) || !external.length || external.some(p => !p.repo || !Array.isArray(p.releases)))
+if (!Array.isArray(upstream) || !upstream.length || upstream.some(p => !p.repo || !Array.isArray(p.releases)))
   throw new Error('Invalid external plugin data')
+const external = upstream.flatMap((plugin) => {
+  const releases = plugin.releases.filter(release => !isWithdrawnStoreRelease(plugin, release))
+  if (releases.length === plugin.releases.length)
+    return [plugin]
+  return releases.length
+    ? [
+        { ...plugin, releases },
+      ]
+    : []
+})
 fs.outputJSONSync('dist/external-plugins.json', external)
 // Candidate files from a previous run must never be treated as fresh output.
 fs.removeSync('dist/collector')

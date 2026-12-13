@@ -1,4 +1,5 @@
 import type { PluginInfo, PluginInfoBase, ReleaseInfo, ReleaseInfoBase } from '../types.js'
+import type { RepositoryIdentity } from './store-policy.js'
 import { createHash } from 'node:crypto'
 import { env } from 'node:process'
 import { consola } from 'consola'
@@ -9,7 +10,7 @@ import { getRelease, octokit } from '../utils/github.js'
 import { compareVersions, supportsVersion } from '../utils/version.js'
 import { getCustomReleaseDate } from './custom-release-date.js'
 import { applyCatalogMetadata } from './source-catalog.js'
-import { filterStorePlugins } from './store-policy.js'
+import { filterStorePlugins, isWithdrawnStoreRelease } from './store-policy.js'
 import { parseXPI } from './xpi.js'
 
 export interface FetchReport {
@@ -63,17 +64,24 @@ async function fetchPlugin(base: PluginInfoBase): Promise<PluginInfo | undefined
   const [sourceOwner, sourceRepo] = base.repo.split('/')
   const metadata = (await octokit.rest.repos.get({ owner: sourceOwner, repo: sourceRepo })).data
   const [owner, repo] = metadata.full_name.split('/')
+  const identity = {
+    repo: metadata.full_name,
+    aliases: [
+      base.repo,
+      ...(base.aliases ?? []),
+    ],
+  }
   const author = (await octokit.rest.users.getByUsername({ username: owner })).data
   const recent = base.discoverReleases
-    ? (await octokit.rest.repos.listReleases({ owner, repo, per_page: 10 })).data.filter(r => !r.draft && !r.prerelease)
+    ? (await octokit.rest.repos.listReleases({ owner, repo, per_page: 10 })).data.filter(r => !r.draft && !r.prerelease && !isWithdrawnStoreRelease(identity, { tagName: r.tag_name }))
     : []
-  if (!base.releases.length && !recent.length)
+  const selectors = base.releases.filter(r => !isWithdrawnStoreRelease(identity, r))
+  if (!selectors.length && !recent.length)
     return undefined
   const candidates: ReleaseInfo[] = []
   const seen = new Set<string>()
   const failures: string[] = []
   // Historical selectors keep older Zotero versions; recent releases discover new versions.
-  const selectors: ReleaseInfoBase[] = [...base.releases]
   for (const release of recent.slice(0, 1)) {
     if (!selectors.some(s => s.tagName === release.tag_name))
       selectors.push({ tagName: release.tag_name, targetZoteroVersion: '', assetName: base.releases.find(r => r.assetName)?.assetName })
@@ -84,7 +92,9 @@ async function fetchPlugin(base: PluginInfoBase): Promise<PluginInfo | undefined
       continue
     seen.add(key)
     try {
-      candidates.push(await parseRelease(owner, repo, selector, recent))
+      const candidate = await parseRelease(owner, repo, selector, recent, identity)
+      if (candidate && !isWithdrawnStoreRelease(identity, candidate))
+        candidates.push(candidate)
     }
     catch (error) {
       failures.push(`${selector.tagName}: ${error instanceof Error
@@ -122,7 +132,13 @@ async function fetchPlugin(base: PluginInfoBase): Promise<PluginInfo | undefined
   }
 }
 
-async function parseRelease(owner: string, repo: string, selector: ReleaseInfoBase, recent: Awaited<ReturnType<typeof octokit.rest.repos.listReleases>>['data']): Promise<ReleaseInfo> {
+async function parseRelease(
+  owner: string,
+  repo: string,
+  selector: ReleaseInfoBase,
+  recent: Awaited<ReturnType<typeof octokit.rest.repos.listReleases>>['data'],
+  identity: RepositoryIdentity,
+): Promise<ReleaseInfo | undefined> {
   let url: string
   let assetId: string | number
   let releaseDate: string
@@ -151,6 +167,8 @@ async function parseRelease(owner: string, repo: string, selector: ReleaseInfoBa
     if (!asset)
       throw new Error('Release has no XPI/ZIP asset')
     url = asset.browser_download_url
+    if (isWithdrawnStoreRelease(identity, { tagName: release.tag_name, customLink: url }))
+      return undefined
     assetId = asset.id
     releaseDate = asset.updated_at
     tagName = release.tag_name
