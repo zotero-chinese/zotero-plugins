@@ -9982,6 +9982,22 @@ export const plugins: PluginInfoBase[] = [
     discoverReleases: true,
   },
   {
+    repo: 'When-zh/zotero-paper-offline-zh',
+    nameZh: '论文离线译',
+    summaryZh: '在 Windows 上将英文 PDF 和其他文档离线译为简体中文并另存附件，首次使用需下载约 1.35 GB 的本地模型。',
+    description: 'Translate English PDFs and other documents into Simplified Chinese on Windows and save the translation as a separate attachment. The initial local model download is about 1.35 GB.',
+    keywords: ['离线翻译', 'PDF 翻译', 'Windows', '本地模型'],
+    releases: [],
+    tags: ['reader', 'attachment'],
+    discoverReleases: true,
+    publishInShadow: true,
+    disclosure: {
+      pricing: ['free'],
+      openSource: 'open',
+      pricingNotes: '当前版本公开免费下载，首次下载模型后在本机翻译，无需账号或付费 API。',
+    },
+  },
+  {
     repo: 'WildDataX/suppr-zotero-plugin',
     disclosure: {
       pricing: ['freemium', 'subscription', 'usage-based'],
