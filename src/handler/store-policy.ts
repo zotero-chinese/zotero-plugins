@@ -1,9 +1,33 @@
 import type { BlacklistEntry } from '../blacklist.js'
 import { pluginBlacklist } from '../blacklist.js'
 
-interface RepositoryIdentity {
+export interface RepositoryIdentity {
   repo: string
   aliases?: string[]
+}
+
+interface ReleaseIdentity {
+  tagName?: string
+  xpiVersion?: string
+  customLink?: string
+  xpiDownloadUrl?: Record<string, string>
+}
+
+// Withdraw the releases associated with the incident in 54yyyu/zotero-mcp#955.
+export function isWithdrawnStoreRelease(plugin: RepositoryIdentity, release: ReleaseIdentity): boolean {
+  const names = [
+    plugin.repo,
+    ...(plugin.aliases ?? []),
+  ]
+  if (!names.some(name => name.toLowerCase() === '54yyyu/zotero-mcp'))
+    return false
+  const version = /^v?0\.18\.[12]$/i
+  return version.test(release.tagName ?? '') || version.test(release.xpiVersion ?? '')
+    || [
+      release.customLink ?? '',
+      ...Object.values(release.xpiDownloadUrl ?? {}),
+    ]
+      .some(url => /\/v?0\.18\.[12](?:[/?#]|$)/i.test(url))
 }
 
 export function filterStorePlugins<T extends RepositoryIdentity>(plugins: T[], identities: RepositoryIdentity[] = plugins, blacklist: BlacklistEntry[] = pluginBlacklist): T[] {

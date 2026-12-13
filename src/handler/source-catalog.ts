@@ -1,4 +1,5 @@
 import type { PluginInfo, PluginInfoBase, ReleaseInfoBase, TagType } from '../types.js'
+import { isWithdrawnStoreRelease } from './store-policy.js'
 
 export interface UpstreamSource {
   repo: string
@@ -8,7 +9,7 @@ export interface UpstreamSource {
 
 export interface PublishedSource {
   repo: string
-  releases: { targetZoteroVersion: string, tagName: string, xpiDownloadUrl?: Record<string, string> }[]
+  releases: { targetZoteroVersion: string, tagName: string, xpiVersion?: string, xpiDownloadUrl?: Record<string, string> }[]
 }
 
 function sameSelector(a: ReleaseInfoBase, b: ReleaseInfoBase): boolean {
@@ -83,30 +84,33 @@ export function mergeSourceCatalog(current: PluginInfoBase[], upstream: Upstream
   ] as const)))
   const imported = upstream.map((source): PluginInfoBase => {
     const previous = existing.get(source.repo.toLowerCase())
-    const releases: ReleaseInfoBase[] = (outputs.get(source.repo.toLowerCase())?.releases ?? []).map((release) => {
-      const url = release.xpiDownloadUrl?.github
-      const prefix = `https://github.com/${source.repo}/releases/`
-      const github = url?.startsWith(`${prefix}download/`)
-      const latest = url?.startsWith(`${prefix}latest/download/`)
-      const downloadTag = github
-        ? decodeURIComponent(url!.split('/releases/download/')[1].split('/')[0])
-        : undefined
-      return {
-        targetZoteroVersion: release.targetZoteroVersion,
-        tagName: github
-          ? downloadTag!
-          : latest || !url
-            ? release.tagName
-            : 'custom',
-        ...(github || latest
-          ? {
-              assetName: url?.split('/').pop(),
-            }
-          : url
-            ? { customLink: url }
-            : {}),
-      }
-    })
+    const identity = previous ?? source
+    const releases: ReleaseInfoBase[] = (outputs.get(source.repo.toLowerCase())?.releases ?? [])
+      .filter(release => !isWithdrawnStoreRelease(identity, release))
+      .map((release) => {
+        const url = release.xpiDownloadUrl?.github
+        const prefix = `https://github.com/${source.repo}/releases/`
+        const github = url?.startsWith(`${prefix}download/`)
+        const latest = url?.startsWith(`${prefix}latest/download/`)
+        const downloadTag = github
+          ? decodeURIComponent(url!.split('/releases/download/')[1].split('/')[0])
+          : undefined
+        return {
+          targetZoteroVersion: release.targetZoteroVersion,
+          tagName: github
+            ? downloadTag!
+            : latest || !url
+              ? release.tagName
+              : 'custom',
+          ...(github || latest
+            ? {
+                assetName: url?.split('/').pop(),
+              }
+            : url
+              ? { customLink: url }
+              : {}),
+        }
+      })
     // Keep locally verified compatibility labels and historical selectors.
     const incoming = releases.map((release) => {
       const matches = previous?.releases.filter(old => sameSelector(old, release)) ?? []
@@ -130,5 +134,10 @@ export function mergeSourceCatalog(current: PluginInfoBase[], upstream: Upstream
     if (!imported.some(p => p.repo.toLowerCase() === entry.repo.toLowerCase()))
       imported.push(entry)
   }
-  return imported.sort((a, b) => a.repo.toLowerCase().localeCompare(b.repo.toLowerCase()))
+  return imported.map((plugin) => {
+    const releases = plugin.releases.filter(release => !isWithdrawnStoreRelease(plugin, release))
+    return releases.length === plugin.releases.length
+      ? plugin
+      : { ...plugin, releases }
+  }).sort((a, b) => a.repo.toLowerCase().localeCompare(b.repo.toLowerCase()))
 }

@@ -4,7 +4,7 @@ import test from 'node:test'
 import { pluginBlacklist } from '../src/blacklist.js'
 import { canPromote, compareCatalog } from '../src/handler/comparison.js'
 import { mergeSourceCatalog } from '../src/handler/source-catalog.js'
-import { filterStorePlugins } from '../src/handler/store-policy.js'
+import { filterStorePlugins, isWithdrawnStoreRelease } from '../src/handler/store-policy.js'
 import { plugins } from '../src/plugins.js'
 
 const blacklist: BlacklistEntry[] = [
@@ -95,4 +95,41 @@ test('AI4Paper stays removed when upstream sync or published data includes it', 
   assert.ok(!plugins.some(p => p.repo.toLowerCase() === 'wdcpclover/ai4paper'))
   assert.deepEqual(filterStorePlugins(merged).map(p => p.repo), ['allowed/plugin'])
   assert.deepEqual(filterStorePlugins(external).map(p => p.repo), ['allowed/plugin'])
+})
+
+test('withdrawn Zotero Agent releases do not return through upstream sync', () => {
+  const repo = '54YYyu/Zotero-MCP'
+  const rollback = { targetZoteroVersion: '10', tagName: 'v0.18.0' }
+  const withdrawn = { targetZoteroVersion: '7', tagName: 'v0.18.2' }
+  const [source] = mergeSourceCatalog(
+    [
+      {
+        repo,
+        tags: [],
+        releases: [rollback, withdrawn],
+      },
+    ],
+    [
+      { repo, tags: [] },
+    ],
+    [
+      {
+        repo,
+        releases: [
+          { targetZoteroVersion: '8', tagName: 'latest', xpiVersion: '0.18.1' },
+          {
+            targetZoteroVersion: '9',
+            tagName: 'custom',
+            xpiDownloadUrl: { github: 'https://example.org/plugin/v0.18.2/agent.xpi' },
+          },
+        ],
+      },
+    ],
+  )
+  assert.deepEqual(source.releases, [rollback])
+  assert.equal(isWithdrawnStoreRelease({ repo: 'someone/other-plugin' }, withdrawn), false)
+  assert.equal(isWithdrawnStoreRelease({
+    repo: 'someone/moved-plugin',
+    aliases: [repo],
+  }, withdrawn), true)
 })

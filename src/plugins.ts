@@ -276,6 +276,7 @@ export const plugins: PluginInfoBase[] = [
       'integration',
     ],
     discoverReleases: true,
+    publishInShadow: true,
   },
   {
     repo: '6forwater29/citation-dialogue',
