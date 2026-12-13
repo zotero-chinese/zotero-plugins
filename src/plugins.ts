@@ -3175,6 +3175,32 @@ export const plugins: PluginInfoBase[] = [
     discoverReleases: true,
   },
   {
+    repo: 'hsiaotung-tan/zotero-inplace-restore',
+    summaryZh: '从开放来源补回缺失的 PDF，保留原附件条目和批注。',
+    releases: [],
+    tags: ['attachment', 'utility'],
+    discoverReleases: true,
+    publishInShadow: true,
+    disclosure: {
+      pricing: ['free'],
+      openSource: 'open',
+      pricingNotes: '所有功能免费。',
+    },
+  },
+  {
+    repo: 'hsiaotung-tan/zotero-native-proxy',
+    summaryZh: '在 Zotero 设置中配置 HTTP、HTTPS 和 SOCKS5 代理。',
+    releases: [],
+    tags: ['interface', 'utility'],
+    discoverReleases: true,
+    publishInShadow: true,
+    disclosure: {
+      pricing: ['free'],
+      openSource: 'open',
+      pricingNotes: '所有功能免费。',
+    },
+  },
+  {
     repo: 'huachuanchuan/ZoteroFastRead',
     releases: [
       {
