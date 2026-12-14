@@ -668,6 +668,34 @@ export const plugins: PluginInfoBase[] = [
     publishInShadow: true,
   },
   {
+    repo: 'ashenp/palingo-zotero',
+    disclosure: {
+      pricing: [
+        'freemium',
+        'subscription',
+        'usage-based',
+      ],
+      openSource: 'open',
+      pricingNotes: '需登录 Palingo 账号。免费版每 30 天有 300 万积分，单篇最多 100 页；可订阅提高额度及页数上限，或另购积分补充额度。',
+    },
+    summaryZh: '将所选论文 PDF 上传至 Palingo 云端翻译，生成保留公式和排版的双语或单语 PDF 附件。',
+    keywords: [
+      'Palingo',
+      'PDF 翻译',
+      '双语对照',
+      '全文翻译',
+      '学术翻译',
+    ],
+    releases: [],
+    tags: [
+      'reader',
+      'ai',
+      'attachment',
+    ],
+    discoverReleases: true,
+    publishInShadow: true,
+  },
+  {
     repo: 'Asianfleet/mineru-for-zotero',
     releases: [
       {
@@ -10452,6 +10480,21 @@ export const plugins: PluginInfoBase[] = [
       'notes',
       'productivity',
     ],
+    discoverReleases: true,
+    publishInShadow: true,
+  },
+  {
+    repo: 'wwwzj26/zotero-locallink',
+    nameZh: 'Zotero LocalLink · 本地文献关联助手',
+    summaryZh: '在本地解析 PDF 参考文献并关联库内条目，支持引文高亮跳转和正反向引文查询。',
+    disclosure: {
+      pricing: ['free'],
+      openSource: 'closed',
+      pricingNotes: '所有功能免费，无需账号或第三方付费服务。源码公开，当前未声明许可证。',
+    },
+    keywords: ['LocalLink', '参考文献', '引文关联', '引文网络'],
+    releases: [],
+    tags: ['interface', 'reader'],
     discoverReleases: true,
     publishInShadow: true,
   },
