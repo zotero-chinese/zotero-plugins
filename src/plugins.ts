@@ -4260,6 +4260,20 @@ export const plugins: PluginInfoBase[] = [
     publishInShadow: true,
   },
   {
+    repo: 'jeremyliew7/Excalidraw-for-Zotero',
+    summaryZh: '在 Zotero 阅读器中并排打开 PDF 和 Excalidraw 画布，拖入批注后可从画布跳回原文。作者已在 Windows 验证。',
+    disclosure: {
+      pricing: ['free'],
+      openSource: 'closed',
+      pricingNotes: '插件功能免费，阅读、绘图和批注回跳无需外部 API。可选第三方 AI 工具由其服务商另行计费。',
+    },
+    keywords: ['Excalidraw', '绘图', '画布', 'PDF 批注'],
+    releases: [],
+    tags: ['reader', 'notes', 'visualization'],
+    discoverReleases: true,
+    publishInShadow: true,
+  },
+  {
     repo: 'jetxa/zotero-ai-assistant',
     releases: [
       {
