@@ -1172,6 +1172,28 @@ export const plugins: PluginInfoBase[] = [
     discoverReleases: true,
   },
   {
+    repo: 'burakadeveci/zotero-column-filters',
+    disclosure: {
+      pricing: ['free'],
+      openSource: 'open',
+      pricingNotes: 'All features are free.',
+    },
+    releases: [],
+    tags: ['interface'],
+    discoverReleases: true,
+  },
+  {
+    repo: 'burakadeveci/zotero-tags-column',
+    disclosure: {
+      pricing: ['free'],
+      openSource: 'open',
+      pricingNotes: 'All features are free.',
+    },
+    releases: [],
+    tags: ['interface'],
+    discoverReleases: true,
+  },
+  {
     repo: 'bwiernik/zotero-shortdoi',
     releases: [
       {
