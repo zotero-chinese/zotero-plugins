@@ -2478,9 +2478,7 @@ export const plugins: PluginInfoBase[] = [
     ],
     tags: [
       'reader',
-      'visualization',
       'notes',
-      'ai',
     ],
     discoverReleases: true,
   },
