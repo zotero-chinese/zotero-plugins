@@ -1736,6 +1736,21 @@ export const plugins: PluginInfoBase[] = [
     discoverReleases: true,
   },
   {
+    repo: 'DavidZilbert/zotero-quote-card',
+    nameZh: '书摘卡片',
+    summaryZh: '将 Zotero 阅读器中的 PDF 选区和高亮排版为摘录卡片，在本地导出为 PNG。',
+    disclosure: {
+      pricing: ['free'],
+      openSource: 'open',
+      pricingNotes: '插件免费，卡片在本地生成和导出。可选的摘录翻译使用 Translate for Zotero 的翻译服务，费用取决于所选服务。',
+    },
+    keywords: ['Quote Card', '书摘卡片', 'PDF 批注', 'PNG'],
+    releases: [],
+    tags: ['reader', 'notes'],
+    discoverReleases: true,
+    publishInShadow: true,
+  },
+  {
     repo: 'dawaltconley/zotero-center-pdf',
     releases: [
       {
@@ -8881,6 +8896,26 @@ export const plugins: PluginInfoBase[] = [
       'utility',
     ],
     discoverReleases: true,
+  },
+  {
+    repo: 'sonia1maslova/3D-brain',
+    nameZh: '三维脑图谱助手',
+    summaryZh: '在 Zotero 阅读器中选中脑区名称或坐标，在侧栏三维图谱中定位，并保存带原文页码链接的笔记。',
+    disclosure: {
+      pricing: ['free'],
+      openSource: 'open',
+      pricingNotes: '所有插件功能免费，无需订阅或购买第三方服务。',
+    },
+    keywords: ['3D_brain', '脑图谱', 'MNI', 'fMRI'],
+    releases: [
+      {
+        targetZoteroVersion: '11',
+        tagName: 'custom',
+        customLink: 'https://raw.githubusercontent.com/sonia1maslova/3D-brain/main/docs/downloads/3d-brain-zotero.xpi',
+      },
+    ],
+    tags: ['reader', 'visualization'],
+    publishInShadow: true,
   },
   {
     repo: 'soyami/zotero-pick2anki',
