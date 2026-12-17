@@ -2438,6 +2438,22 @@ export const plugins: PluginInfoBase[] = [
   },
   {
     repo: 'etShaw-zh/zotracer',
+    description: 'An open-source Zotero plugin that tracks your reading, annotations and notes, helps you review your progress with a dashboard, and jumps back to any highlighted passage. Reading history stays on your device.',
+    summaryZh: '自动记录 Zotero 中的阅读、批注和笔记，用活动热力图、趋势报告和里程碑回顾研究进展，并可从侧栏浏览批注、跳回原文。阅读记录保存在本地；AI 短标题、简评和洞察为可选功能，需自配模型 API 或本地模型。',
+    keywords: [
+      'ZoTracer',
+      '阅读历史',
+      '阅读统计',
+      '阅读记录',
+      '批注导航',
+      '热力图',
+      'Flomo',
+    ],
+    disclosure: {
+      pricing: ['free'],
+      openSource: 'open',
+      pricingNotes: '插件及全部功能免费，源码以 AGPL-3.0-or-later 发布。AI 功能可选，使用云端模型时由服务商另行计费，也可配置本地模型。',
+    },
     releases: [
       {
         targetZoteroVersion: '10',
@@ -2459,14 +2475,10 @@ export const plugins: PluginInfoBase[] = [
         tagName: 'v2.1.0',
         assetName: 'zo-tracer.xpi',
       },
-      {
-        targetZoteroVersion: '7',
-        tagName: 'v1.0.6',
-        assetName: 'zo-tracer.xpi',
-      },
     ],
     tags: [
-      'integration',
+      'reader',
+      'notes',
     ],
     discoverReleases: true,
   },
