@@ -1173,25 +1173,29 @@ export const plugins: PluginInfoBase[] = [
   },
   {
     repo: 'burakadeveci/zotero-column-filters',
+    summaryZh: '为文献列表的列标题添加筛选器，可按文本值或日期范围筛选。',
     disclosure: {
       pricing: ['free'],
       openSource: 'open',
-      pricingNotes: 'All features are free.',
+      pricingNotes: '所有功能免费。',
     },
     releases: [],
     tags: ['interface'],
     discoverReleases: true,
+    publishInShadow: true,
   },
   {
     repo: 'burakadeveci/zotero-tags-column',
+    summaryZh: '在文献列表中添加可排序的标签列。',
     disclosure: {
       pricing: ['free'],
       openSource: 'open',
-      pricingNotes: 'All features are free.',
+      pricingNotes: '所有功能免费。',
     },
     releases: [],
     tags: ['interface'],
     discoverReleases: true,
+    publishInShadow: true,
   },
   {
     repo: 'bwiernik/zotero-shortdoi',
@@ -7997,6 +8001,21 @@ export const plugins: PluginInfoBase[] = [
     discoverReleases: true,
   },
   {
+    repo: 'Recatcher27/zotero-dsh-translate',
+    nameZh: '译页',
+    summaryZh: '在 Windows 10/11 x64 上通过 DeepSeek Harness 翻译 PDF，并由本地排版服务生成译文附件。需安装 DSH 桌面版、配套插件和排版服务。',
+    disclosure: {
+      pricing: ['free'],
+      openSource: 'open',
+      pricingNotes: '插件和本地排版服务免费。待译文字会通过 DSH 发给用户选定的模型提供方，费用由该服务商决定。',
+    },
+    keywords: ['译页', 'DSH', 'PDF 翻译'],
+    releases: [],
+    tags: ['reader', 'attachment', 'ai'],
+    discoverReleases: true,
+    publishInShadow: true,
+  },
+  {
     repo: 'RedkieZhang717/vocabu_text',
     releases: [
       {
@@ -8531,6 +8550,20 @@ export const plugins: PluginInfoBase[] = [
       'ai',
       'reader',
     ],
+    discoverReleases: true,
+    publishInShadow: true,
+  },
+  {
+    repo: 'Running-Turtle1/zotero-pdf-text-style',
+    summaryZh: '记忆 PDF 阅读器文字批注工具的颜色和字号，可跨文献、跨会话保留，也可设定固定默认样式。',
+    disclosure: {
+      pricing: ['free'],
+      openSource: 'open',
+      pricingNotes: '所有功能免费，无第三方付费依赖。',
+    },
+    keywords: ['PDF Text Style', '文字批注', '字号', '颜色'],
+    releases: [],
+    tags: ['reader', 'interface'],
     discoverReleases: true,
     publishInShadow: true,
   },
@@ -9818,6 +9851,20 @@ export const plugins: PluginInfoBase[] = [
       'utility',
     ],
     discoverReleases: true,
+  },
+  {
+    repo: 'understandlxy/zotero-themes',
+    summaryZh: '替换 Zotero 插件管理器、设置侧栏、工具栏和右键菜单中的常用插件图标，可预览和切换。',
+    disclosure: {
+      pricing: ['free'],
+      openSource: 'open',
+      pricingNotes: '主题全部功能免费，无需第三方付费服务。',
+    },
+    keywords: ['Zotero Themes', '主题', '插件图标'],
+    releases: [],
+    tags: ['interface'],
+    discoverReleases: true,
+    publishInShadow: true,
   },
   {
     repo: 'Veiluna/babeldoc-for-zotero',
@@ -11404,6 +11451,25 @@ export const plugins: PluginInfoBase[] = [
     tags: [
       'attachment',
     ],
+    discoverReleases: true,
+    publishInShadow: true,
+  },
+  {
+    repo: 'ZakeryZhu/Agent-for-Research',
+    summaryZh: '针对单篇或多篇文献提问、比较研究结果，并从引用跳回 PDF 原文。支持 Windows x64 和 macOS 15+ 的 Apple 芯片 Mac，首次启动需下载配套本地组件。',
+    disclosure: {
+      pricing: ['free'],
+      openSource: 'open',
+      pricingNotes: '插件免费。模型服务及可选的联网检索和云端 OCR 费用取决于所选服务。',
+    },
+    keywords: [
+      'Agent for Research',
+      '文献问答',
+      '文献综述',
+      '引用回跳',
+    ],
+    releases: [],
+    tags: ['ai', 'reader', 'integration'],
     discoverReleases: true,
     publishInShadow: true,
   },
