@@ -5255,6 +5255,27 @@ export const plugins: PluginInfoBase[] = [
     discoverReleases: true,
   },
   {
+    repo: 'lescribeaudio/zotero-lescribeaudio-srt-fr',
+    disclosure: {
+      pricing: [
+        'free',
+      ],
+      openSource: 'open',
+      pricingNotes: 'All features are free and run 100% offline inside Zotero (MIT license).',
+    },
+    releases: [
+      {
+        targetZoteroVersion: '7',
+        tagName: 'v1.0.0',
+        assetName: 'zotero-lescribeaudio-srt-fr-1.0.0.xpi',
+      },
+    ],
+    tags: [
+      'notes',
+    ],
+    discoverReleases: true,
+  },
+  {
     repo: 'lianghx123/zoteroknowledgemcp',
     summaryZh: '开发预览版，将 PDF 转为可检索、可编辑的知识库并提供本地 MCP 读写授权，解析、模型和语义检索依赖所配置的第三方服务。',
     releases: [
