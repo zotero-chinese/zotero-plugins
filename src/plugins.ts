@@ -11430,7 +11430,7 @@ export const plugins: PluginInfoBase[] = [
       {
         targetZoteroVersion: '10',
         tagName: 'custom',
-        customLink: 'https://twintext.tech/downloads/2.3.32/twintext.xpi',
+        customLink: 'https://twintext.tech/downloads/2.3.47/twintext.xpi',
       },
     ],
     tags: [
