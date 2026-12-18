@@ -5710,6 +5710,21 @@ export const plugins: PluginInfoBase[] = [
     discoverReleases: true,
   },
   {
+    repo: 'loveychen/zotero-interactive-html-viewer',
+    nameZh: '交互式 HTML 阅读器',
+    summaryZh: '在 Zotero 标签页内完整启用 JavaScript 阅读本地 HTML 附件，支持双击默认打开、热重载、页内搜索、缩放与一键回切原生阅读器批注。',
+    disclosure: {
+      pricing: ['free'],
+      openSource: 'open',
+      pricingNotes: '所有功能完全免费且开源（MIT），纯本地运行，无需账号或任何外部服务。',
+    },
+    keywords: ['Interactive HTML Viewer', 'HTML', 'JavaScript', '交互式阅读', '快照'],
+    releases: [],
+    tags: ['reader', 'attachment'],
+    discoverReleases: true,
+    publishInShadow: true,
+  },
+  {
     repo: 'lss3765/Zotero-Bilingual-Reader',
     aliases: [
       'lss3765/Zotero-Bilingual-Reader-Public',
