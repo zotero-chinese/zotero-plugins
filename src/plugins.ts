@@ -2725,6 +2725,21 @@ export const plugins: PluginInfoBase[] = [
     publishInShadow: true,
   },
   {
+    repo: 'Francis-Zxp/zotero-reading-card',
+    nameZh: '读论文提问卡',
+    summaryZh: '按三遍读法组织论文阅读、计时和笔记，可生成收获卡，也可导入外部 AI 的核对结果并生成批注。',
+    disclosure: {
+      pricing: ['free'],
+      openSource: 'open',
+      pricingNotes: '所有功能免费，无需账号。交给 AI 的文本由插件复制到剪贴板，外部服务由用户选择。',
+    },
+    keywords: ['Reading Card', '三遍读法', '读论文'],
+    releases: [],
+    tags: ['reader', 'notes'],
+    discoverReleases: true,
+    publishInShadow: true,
+  },
+  {
     repo: 'franzbischoff/zotero-pdf-metadata',
     releases: [
       {
@@ -2854,6 +2869,21 @@ export const plugins: PluginInfoBase[] = [
       'utility',
     ],
     discoverReleases: true,
+  },
+  {
+    repo: 'Geezer565/zotero-paperdesk',
+    nameZh: '研读',
+    summaryZh: '在 PDF 侧栏对选文或全文提问并跳回原文，可将摘录保存到 Obsidian，或离线制作带原文链接的可编辑 PPTX。',
+    disclosure: {
+      pricing: ['free'],
+      openSource: 'open',
+      pricingNotes: '插件免费。AI 问答可用本机 Ollama 或自备模型服务，费用由所选服务商决定。',
+    },
+    keywords: ['PaperDesk', '研读', '论文问答', 'PPTX'],
+    releases: [],
+    tags: ['reader', 'notes', 'ai'],
+    discoverReleases: true,
+    publishInShadow: true,
   },
   {
     repo: 'GenePad/wps-citation',
@@ -5256,12 +5286,13 @@ export const plugins: PluginInfoBase[] = [
   },
   {
     repo: 'lescribeaudio/zotero-lescribeaudio-srt-fr',
+    summaryZh: '离线将 SRT、VTT 和 TXT 访谈转录转成法语排版的 Zotero 子笔记，支持定性分析工具和 IRaMuTeQ 语料格式。',
     disclosure: {
       pricing: [
         'free',
       ],
       openSource: 'open',
-      pricingNotes: 'All features are free and run 100% offline inside Zotero (MIT license).',
+      pricingNotes: '所有功能免费，在 Zotero 中离线运行，无外部 API 或付费依赖。',
     },
     releases: [
       {
@@ -5274,6 +5305,7 @@ export const plugins: PluginInfoBase[] = [
       'notes',
     ],
     discoverReleases: true,
+    publishInShadow: true,
   },
   {
     repo: 'lianghx123/zoteroknowledgemcp',
@@ -7486,6 +7518,20 @@ export const plugins: PluginInfoBase[] = [
     publishInShadow: true,
   },
   {
+    repo: 'pasiooooo/zotero-suppl',
+    summaryZh: '连续阅读正文和补充 PDF，分类管理附件，并按引用键导出材料。作者建议与 ZotAssets 切换时先停用 ZotAssets。',
+    disclosure: {
+      pricing: ['free'],
+      openSource: 'open',
+      pricingNotes: '插件免费，采用 AGPL-3.0-or-later 许可。',
+    },
+    keywords: ['Zotero Suppl', '补充材料', '连续阅读'],
+    releases: [],
+    tags: ['attachment', 'reader'],
+    discoverReleases: true,
+    publishInShadow: true,
+  },
+  {
     repo: 'paulMrG2/zotero-highlight-descriptions',
     releases: [
       {
@@ -8551,6 +8597,20 @@ export const plugins: PluginInfoBase[] = [
       'interface',
     ],
     discoverReleases: true,
+  },
+  {
+    repo: 'RTLiang/zotero-codex',
+    summaryZh: '在 Zotero PDF 侧栏调用本机 Codex CLI 对文献提问或比较分析，并在 Codex 应用中继续对话。需安装并登录 Codex CLI。',
+    disclosure: {
+      pricing: ['free'],
+      openSource: 'open',
+      pricingNotes: '插件免费。Codex 的订阅或 API 费用按所用账号和服务规则结算。',
+    },
+    keywords: ['Codex for Zotero', 'Codex CLI', '文献问答'],
+    releases: [],
+    tags: ['reader', 'ai', 'integration'],
+    discoverReleases: true,
+    publishInShadow: true,
   },
   {
     repo: 'Rsuiyi/Zotero_PaperLoom',
