@@ -5710,6 +5710,27 @@ export const plugins: PluginInfoBase[] = [
     discoverReleases: true,
   },
   {
+    repo: 'loveychen/zotero-interactive-html-viewer',
+    nameZh: '交互式 HTML 阅读器',
+    summaryZh: '在 Zotero 标签页内完整启用 JavaScript 阅读本地 HTML 附件，支持双击默认打开、热重载、页内搜索、缩放与一键回切原生阅读器批注。',
+    disclosure: {
+      pricing: ['free'],
+      openSource: 'open',
+      pricingNotes: '所有功能完全免费且开源（MIT），纯本地运行，无需账号或任何外部服务。',
+    },
+    keywords: [
+      'Interactive HTML Viewer',
+      'HTML',
+      'JavaScript',
+      '交互式阅读',
+      '快照',
+    ],
+    releases: [],
+    tags: ['reader', 'attachment'],
+    discoverReleases: true,
+    publishInShadow: true,
+  },
+  {
     repo: 'lss3765/Zotero-Bilingual-Reader',
     aliases: [
       'lss3765/Zotero-Bilingual-Reader-Public',
@@ -5986,6 +6007,20 @@ export const plugins: PluginInfoBase[] = [
       'utility',
     ],
     discoverReleases: true,
+    publishInShadow: true,
+  },
+  {
+    repo: 'mahdi-shafiei/zotero-preflight',
+    summaryZh: '检查文献库中的重复条目、缺失元数据、已发表的预印本及标签和引用键问题，支持预览、选择应用和撤销修改。',
+    disclosure: {
+      pricing: ['free'],
+      openSource: 'open',
+      pricingNotes: '插件所有功能免费，可选配置 OpenAlex 或 USPTO API Key。',
+    },
+    keywords: ['Preflight', '元数据检查', '查重', '预印本'],
+    releases: [],
+    discoverReleases: true,
+    tags: ['metadata', 'utility'],
     publishInShadow: true,
   },
   {
@@ -6805,6 +6840,21 @@ export const plugins: PluginInfoBase[] = [
       'reader',
     ],
     discoverReleases: true,
+  },
+  {
+    repo: 'MuxiZhaoyang/zotero-colorful-tags',
+    nameZh: '多彩标签',
+    summaryZh: '为 Zotero 标签自定义 HEX 或 RGB 颜色，支持标签分组、共用颜色和数字快捷键。',
+    disclosure: {
+      pricing: ['free'],
+      openSource: 'open',
+      pricingNotes: '所有功能免费。',
+    },
+    keywords: ['Colorful Tags', '标签配色', '标签分组'],
+    releases: [],
+    discoverReleases: true,
+    tags: ['interface'],
+    publishInShadow: true,
   },
   {
     repo: 'Nayuta-9/zotero-geyi-translator',
@@ -9323,6 +9373,20 @@ export const plugins: PluginInfoBase[] = [
       'attachment',
     ],
     discoverReleases: true,
+  },
+  {
+    repo: 'Sufjan0/Zoteroread1.3',
+    summaryZh: '在阅读器侧栏提供划词翻译、图片解读、期刊影响因子和阅读进度。填充文献列表的影响因子列需安装 Ethereal Style。',
+    disclosure: {
+      pricing: ['free'],
+      openSource: 'open',
+      pricingNotes: '插件免费。划词翻译和图片解读需自备 DeepSeek API Key，由服务商按用量计费。',
+    },
+    keywords: ['Zoteroread', '划词翻译', '图片解读', '阅读进度'],
+    releases: [],
+    discoverReleases: true,
+    tags: ['ai', 'reader', 'metadata'],
+    publishInShadow: true,
   },
   {
     repo: 'Sum-su/yaobian-zotero',
