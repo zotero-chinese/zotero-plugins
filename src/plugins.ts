@@ -10012,6 +10012,20 @@ export const plugins: PluginInfoBase[] = [
     publishInShadow: true,
   },
   {
+    repo: 'UtkuBilenDemir/zhessty',
+    summaryZh: '把 PDF 或 EPUB 中的国际象棋图转为可操作棋盘，支持本地 Stockfish 分析、棋谱分支和 PGN 导出。',
+    disclosure: {
+      pricing: ['free'],
+      openSource: 'open',
+      pricingNotes: '全部功能免费，无需账号，无第三方费用。',
+    },
+    keywords: ['Zhessty', '国际象棋', 'Stockfish', 'PGN'],
+    releases: [],
+    tags: ['reader', 'notes'],
+    discoverReleases: true,
+    publishInShadow: true,
+  },
+  {
     repo: 'Veiluna/babeldoc-for-zotero',
     releases: [
       {
@@ -11213,6 +11227,20 @@ export const plugins: PluginInfoBase[] = [
     tags: [
       'interface',
     ],
+    discoverReleases: true,
+  },
+  {
+    repo: 'Yann10369/zotero-toc-preview',
+    nameZh: '书页 · 目录识别',
+    summaryZh: '在 Windows 上离线识别扫描版 PDF 的目录页，校对后生成多级书签。需另装 Python 3.12、项目依赖和 Windows OCR 语言组件。',
+    disclosure: {
+      pricing: ['free'],
+      openSource: 'open',
+      pricingNotes: '全部功能免费，无需订阅或付费 API。',
+    },
+    keywords: ['目录识别', 'PDF 书签', 'OCR', 'Windows'],
+    releases: [],
+    tags: ['reader', 'attachment'],
     discoverReleases: true,
   },
   {
