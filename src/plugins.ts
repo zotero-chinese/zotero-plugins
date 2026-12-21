@@ -9438,6 +9438,20 @@ export const plugins: PluginInfoBase[] = [
     discoverReleases: true,
   },
   {
+    repo: 'SunflowerFusion/zotero-ai-paperpath',
+    summaryZh: '在本机离线为中英文文献自动归类，仅支持 Windows x64。',
+    disclosure: {
+      pricing: ['free'],
+      openSource: 'open',
+      pricingNotes: '插件免费，分类模型在本机运行，无需 API Key 或付费服务。',
+    },
+    keywords: ['AI PaperPath', '文献归类', '离线分类'],
+    releases: [],
+    tags: ['ai', 'utility'],
+    discoverReleases: true,
+    publishInShadow: true,
+  },
+  {
     repo: 'Suzuka24/paper-chat-for-zotero',
     releases: [
       {
@@ -11228,6 +11242,20 @@ export const plugins: PluginInfoBase[] = [
       'interface',
     ],
     discoverReleases: true,
+  },
+  {
+    repo: 'yangkaiHandsome/zotero_thinklens',
+    summaryZh: '在阅读器内逐页对照翻译、划词解释并同步知识卡片和批注。翻译会发送选文或单页 PDF、文字及文件指纹，发送到网页端精读时可能上传整篇论文。',
+    disclosure: {
+      pricing: ['freemium', 'subscription'],
+      openSource: 'open',
+      pricingNotes: '插件可免费安装。在线功能需 ThinkLens 账号，提供免费额度及付费会员，额度和页数上限以官网及账号页面为准。',
+    },
+    keywords: ['ThinkLens', '双语对照', 'PDF 翻译', '知识卡片'],
+    releases: [],
+    tags: ['ai', 'reader'],
+    discoverReleases: true,
+    publishInShadow: true,
   },
   {
     repo: 'Yann10369/zotero-toc-preview',
