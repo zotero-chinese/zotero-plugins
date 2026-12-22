@@ -3079,6 +3079,53 @@ export const plugins: PluginInfoBase[] = [
     discoverReleases: true,
   },
   {
+    repo: 'haitaibaobaobao-sketch/zotero-checkup',
+    nameZh: 'Zotero 体检',
+    summaryZh: '一键检查 Zotero 的 Word / WPS 加载项、GB/T 7714 国标样式和数据目录，缺什么一键补齐。',
+    keywords: [
+      '体检',
+      'WPS',
+      'Word',
+      '加载项',
+      'Zotero.dotm',
+    ],
+    disclosure: {
+      pricing: [
+        'free',
+      ],
+      openSource: 'open',
+      pricingNotes: '所有功能免费',
+    },
+    releases: [
+      {
+        targetZoteroVersion: '10',
+        tagName: 'v1.0.0',
+        assetName: 'zotero-checkup-1.0.0.xpi',
+      },
+      {
+        targetZoteroVersion: '9',
+        tagName: 'v1.0.0',
+        assetName: 'zotero-checkup-1.0.0.xpi',
+      },
+      {
+        targetZoteroVersion: '8',
+        tagName: 'v1.0.0',
+        assetName: 'zotero-checkup-1.0.0.xpi',
+      },
+      {
+        targetZoteroVersion: '7',
+        tagName: 'v1.0.0',
+        assetName: 'zotero-checkup-1.0.0.xpi',
+      },
+    ],
+    tags: [
+      'writing',
+      'utility',
+    ],
+    discoverReleases: true,
+    publishInShadow: true,
+  },
+  {
     repo: 'haohaomin/zotero-codex',
     aliases: [
       'renhao12356578/zotero-codex',
