@@ -3126,6 +3126,99 @@ export const plugins: PluginInfoBase[] = [
     publishInShadow: true,
   },
   {
+    repo: 'haitaibaobaobao-sketch/zotero-doi-batch',
+    nameZh: 'DOI 批量导入',
+    summaryZh: '粘贴一列 DOI 或论文标题，从 Crossref 批量抓取文献信息，一次建成 Zotero 条目。',
+    keywords: [
+      'DOI',
+      '批量导入',
+      'Crossref',
+      '文献导入',
+    ],
+    disclosure: {
+      pricing: [
+        'free',
+      ],
+      openSource: 'open',
+      pricingNotes: '所有功能免费',
+    },
+    releases: [
+      {
+        targetZoteroVersion: '10',
+        tagName: 'v1.0.1',
+        assetName: 'zotero-doi-batch-1.0.1.xpi',
+      },
+      {
+        targetZoteroVersion: '9',
+        tagName: 'v1.0.1',
+        assetName: 'zotero-doi-batch-1.0.1.xpi',
+      },
+      {
+        targetZoteroVersion: '8',
+        tagName: 'v1.0.1',
+        assetName: 'zotero-doi-batch-1.0.1.xpi',
+      },
+      {
+        targetZoteroVersion: '7',
+        tagName: 'v1.0.1',
+        assetName: 'zotero-doi-batch-1.0.1.xpi',
+      },
+    ],
+    tags: [
+      'productivity',
+      'utility',
+    ],
+    discoverReleases: true,
+    publishInShadow: true,
+  },
+  {
+    repo: 'haitaibaobaobao-sketch/zotero-migrate-helper',
+    nameZh: '文献迁移助手',
+    summaryZh: '把 EndNote、小绿鲸、NoteExpress、Mendeley 等导出的文献文件批量导入 Zotero，自动识别格式。',
+    keywords: [
+      'EndNote',
+      '文献迁移',
+      'RIS',
+      'BibTeX',
+      '文献导入',
+    ],
+    disclosure: {
+      pricing: [
+        'free',
+      ],
+      openSource: 'open',
+      pricingNotes: '所有功能免费',
+    },
+    releases: [
+      {
+        targetZoteroVersion: '10',
+        tagName: 'v1.0.0',
+        assetName: 'zotero-migrate-helper-1.0.0.xpi',
+      },
+      {
+        targetZoteroVersion: '9',
+        tagName: 'v1.0.0',
+        assetName: 'zotero-migrate-helper-1.0.0.xpi',
+      },
+      {
+        targetZoteroVersion: '8',
+        tagName: 'v1.0.0',
+        assetName: 'zotero-migrate-helper-1.0.0.xpi',
+      },
+      {
+        targetZoteroVersion: '7',
+        tagName: 'v1.0.0',
+        assetName: 'zotero-migrate-helper-1.0.0.xpi',
+      },
+    ],
+    tags: [
+      'integration',
+      'productivity',
+    ],
+    discoverReleases: true,
+    publishInShadow: true,
+  },
+  {
     repo: 'haohaomin/zotero-codex',
     aliases: [
       'renhao12356578/zotero-codex',
