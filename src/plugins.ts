@@ -8980,6 +8980,20 @@ export const plugins: PluginInfoBase[] = [
     discoverReleases: true,
   },
   {
+    repo: 'shengf314/FacetTags',
+    summaryZh: '从文献题名、摘要和已有标签生成离线标签建议，支持交集筛选、同义词合并及标签显示排序。',
+    disclosure: {
+      pricing: ['free'],
+      openSource: 'open',
+      pricingNotes: '插件及内置功能免费。离线建议、筛选和标签合并无需 API，可选模型服务由服务商另行计费。',
+    },
+    keywords: ['FacetTags', '离线标签', '交集筛选', '标签合并'],
+    releases: [],
+    tags: ['metadata', 'interface'],
+    discoverReleases: true,
+    publishInShadow: true,
+  },
+  {
     repo: 'sheny-bio/marginalia',
     releases: [
       {
@@ -9794,6 +9808,25 @@ export const plugins: PluginInfoBase[] = [
       'attachment',
     ],
     discoverReleases: true,
+  },
+  {
+    repo: 'tgcsjk/zotero-md-translate',
+    summaryZh: '将 PDF 翻译为 Markdown 附件，支持分屏对照和双向定位。可用内置 PDF.js 或云端 MinerU 解析，并通过本地 HTTP 接口与 CLI 联动。',
+    disclosure: {
+      pricing: ['free'],
+      openSource: 'open',
+      pricingNotes: '插件免费。可用内置 PDF.js 和本机 Ollama，选用云端 MinerU 或翻译模型时，文档或待译内容会发给对应服务，费用由服务商决定。',
+    },
+    keywords: [
+      'MD Translate',
+      'Markdown 译文',
+      'PDF 翻译',
+      '分屏对照',
+    ],
+    releases: [],
+    tags: ['reader', 'attachment', 'ai'],
+    discoverReleases: true,
+    publishInShadow: true,
   },
   {
     repo: 'Theigrams/zotero-pdf-custom-rename',
@@ -11245,13 +11278,22 @@ export const plugins: PluginInfoBase[] = [
   },
   {
     repo: 'yangkaiHandsome/zotero_thinklens',
-    summaryZh: '在阅读器内逐页对照翻译、划词解释并同步知识卡片和批注。翻译会发送选文或单页 PDF、文字及文件指纹，发送到网页端精读时可能上传整篇论文。',
+    summaryZh: '在 Zotero 中逐页对照阅读 PDF 原文与中文译文，支持原版式翻译、划词翻译、AI 解释和知识卡片与批注同步。翻译会发送选文及上下文、单页 PDF 或文字和文件指纹。发送到网页端精读时可能上传整篇论文。',
     disclosure: {
       pricing: ['freemium', 'subscription'],
       openSource: 'open',
-      pricingNotes: '插件可免费安装。在线功能需 ThinkLens 账号，提供免费额度及付费会员，额度和页数上限以官网及账号页面为准。',
+      pricingNotes: '插件可免费安装。1.0.2 起可免登录试译 3 页。登录后可使用免费额度或付费会员，具体额度和页数上限以官网及账号页面为准。',
     },
-    keywords: ['ThinkLens', '双语对照', 'PDF 翻译', '知识卡片'],
+    keywords: [
+      'ThinkLens',
+      '双语对照',
+      'PDF 翻译',
+      '论文翻译',
+      '划词翻译',
+      '原版式翻译',
+      '知识卡片',
+      '批注同步',
+    ],
     releases: [],
     tags: ['ai', 'reader'],
     discoverReleases: true,
