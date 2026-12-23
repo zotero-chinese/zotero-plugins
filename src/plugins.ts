@@ -11278,7 +11278,7 @@ export const plugins: PluginInfoBase[] = [
   },
   {
     repo: 'yangkaiHandsome/zotero_thinklens',
-    summaryZh: '在 Zotero 中逐页对照阅读 PDF 原文与中文译文，支持原版式翻译、划词翻译、AI 解释和知识卡片与批注同步。翻译会发送选文及上下文、单页 PDF 或文字和文件指纹。发送到网页端精读时可能上传整篇论文。',
+    summaryZh: '在 Zotero 中逐页翻译 PDF 论文，保留排版，双语对照阅读原文与译文。支持划词翻译、AI 解释及知识卡片与批注同步。免登录试译 3 页。翻译会发送选文及上下文、单页 PDF 或文字和文件指纹。发送到网页端精读时可能上传整篇论文。',
     disclosure: {
       pricing: ['freemium', 'subscription'],
       openSource: 'open',
@@ -11286,11 +11286,17 @@ export const plugins: PluginInfoBase[] = [
     },
     keywords: [
       'ThinkLens',
-      '双语对照',
       'PDF 翻译',
+      'PDF翻译',
       '论文翻译',
+      '文献翻译',
+      '双语对照',
+      '双语翻译',
+      '对照翻译',
+      '整页翻译',
       '划词翻译',
       '原版式翻译',
+      '保留排版',
       '知识卡片',
       '批注同步',
     ],
