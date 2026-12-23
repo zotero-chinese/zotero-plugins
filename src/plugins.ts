@@ -2725,6 +2725,20 @@ export const plugins: PluginInfoBase[] = [
     publishInShadow: true,
   },
   {
+    repo: 'founden-bot/zotero-fwci',
+    summaryZh: '在文献列表显示领域加权引用影响力（FWCI）、引用百分位和被引次数，并提供撤稿提示、他引统计和 CSV 导出。',
+    disclosure: {
+      pricing: ['free'],
+      openSource: 'open',
+      pricingNotes: '全部功能免费。通过 OpenAlex 查询 DOI、arXiv 编号或 PubMed ID，受免费额度限制，可选填自己的 OpenAlex API Key。',
+    },
+    keywords: ['FWCI', 'OpenAlex', '引用影响力', '引用百分位'],
+    releases: [],
+    tags: ['metadata', 'visualization'],
+    discoverReleases: true,
+    publishInShadow: true,
+  },
+  {
     repo: 'Francis-Zxp/zotero-reading-card',
     nameZh: '读论文提问卡',
     summaryZh: '按三遍读法组织论文阅读、计时和笔记，可生成收获卡，也可导入外部 AI 的核对结果并生成批注。',
@@ -3081,7 +3095,7 @@ export const plugins: PluginInfoBase[] = [
   {
     repo: 'haitaibaobaobao-sketch/zotero-checkup',
     nameZh: 'Zotero 体检',
-    summaryZh: '一键检查 Zotero 的 Word / WPS 加载项、GB/T 7714 国标样式和数据目录，缺什么一键补齐。',
+    summaryZh: '在 Windows 上检查 Zotero 的 Word / WPS 加载项、GB/T 7714 国标样式和数据目录，可从 Zotero 安装目录恢复缺失的 Word / WPS 模板。',
     keywords: [
       '体检',
       'WPS',
