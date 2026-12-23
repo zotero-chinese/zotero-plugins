@@ -12319,6 +12319,23 @@ export const plugins: PluginInfoBase[] = [
     ],
     discoverReleases: true,
   },
+    {
+    repo: 'vezzes/Zotero_Wordbook',
+    releases: [
+      {
+        targetZoteroVersion: '7',
+        tagName: 'v1.1.1',
+        assetName: 'zotero-wordbook-1.1.1.xpi',
+      },
+    ],
+    tags: [
+      'reader',
+      'translate',
+      'integration',
+    ],
+    discoverReleases: true,
+    publishInShadow: true,
+  },
 ]
 
 /** Small development sample. */
