@@ -5885,6 +5885,26 @@ export const plugins: PluginInfoBase[] = [
     publishInShadow: true,
   },
   {
+    repo: 'loveychen/zotero-smart-collections',
+    summaryZh: '两阶段智能分组插件：支持维护 Collection 档案与准入/排除规则，结合本地中英双语双通道 BM25 召回与 OpenAI 兼容 LLM 精准判定实现自动推荐与归档，并通过 Zotero 原生 Note 多机同步。',
+    disclosure: {
+      pricing: ['free'],
+      openSource: 'open',
+      pricingNotes: '插件本体完全免费且开源（MIT）；本地 BM25 召回与离线推荐可完全免费使用，启用 LLM 精准判定与 AI 冷启动需用户自备 OpenAI 兼容 API Key（费用由用户所选第三方模型服务商收取）。',
+    },
+    keywords: [
+      'Smart Collections',
+      '智能分组',
+      '自动归档',
+      'BM25',
+      'LLM',
+      '目录整理',
+    ],
+    releases: [],
+    tags: ['ai', 'productivity'],
+    discoverReleases: true,
+  },
+  {
     repo: 'lss3765/Zotero-Bilingual-Reader',
     aliases: [
       'lss3765/Zotero-Bilingual-Reader-Public',
