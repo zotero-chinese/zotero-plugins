@@ -2725,6 +2725,20 @@ export const plugins: PluginInfoBase[] = [
     publishInShadow: true,
   },
   {
+    repo: 'founden-bot/zotero-fwci',
+    summaryZh: '在文献列表显示领域加权引用影响力（FWCI）、引用百分位和被引次数，并提供撤稿提示、他引统计和 CSV 导出。',
+    disclosure: {
+      pricing: ['free'],
+      openSource: 'open',
+      pricingNotes: '全部功能免费。通过 OpenAlex 查询 DOI、arXiv 编号或 PubMed ID，受免费额度限制，可选填自己的 OpenAlex API Key。',
+    },
+    keywords: ['FWCI', 'OpenAlex', '引用影响力', '引用百分位'],
+    releases: [],
+    tags: ['metadata', 'visualization'],
+    discoverReleases: true,
+    publishInShadow: true,
+  },
+  {
     repo: 'Francis-Zxp/zotero-reading-card',
     nameZh: '读论文提问卡',
     summaryZh: '按三遍读法组织论文阅读、计时和笔记，可生成收获卡，也可导入外部 AI 的核对结果并生成批注。',
@@ -3077,6 +3091,146 @@ export const plugins: PluginInfoBase[] = [
       'reader',
     ],
     discoverReleases: true,
+  },
+  {
+    repo: 'haitaibaobaobao-sketch/zotero-checkup',
+    nameZh: 'Zotero 体检',
+    summaryZh: '在 Windows 上检查 Zotero 的 Word / WPS 加载项、GB/T 7714 国标样式和数据目录，可从 Zotero 安装目录恢复缺失的 Word / WPS 模板。',
+    keywords: [
+      '体检',
+      'WPS',
+      'Word',
+      '加载项',
+      'Zotero.dotm',
+    ],
+    disclosure: {
+      pricing: [
+        'free',
+      ],
+      openSource: 'open',
+      pricingNotes: '所有功能免费',
+    },
+    releases: [
+      {
+        targetZoteroVersion: '10',
+        tagName: 'v1.0.0',
+        assetName: 'zotero-checkup-1.0.0.xpi',
+      },
+      {
+        targetZoteroVersion: '9',
+        tagName: 'v1.0.0',
+        assetName: 'zotero-checkup-1.0.0.xpi',
+      },
+      {
+        targetZoteroVersion: '8',
+        tagName: 'v1.0.0',
+        assetName: 'zotero-checkup-1.0.0.xpi',
+      },
+      {
+        targetZoteroVersion: '7',
+        tagName: 'v1.0.0',
+        assetName: 'zotero-checkup-1.0.0.xpi',
+      },
+    ],
+    tags: [
+      'writing',
+      'utility',
+    ],
+    discoverReleases: true,
+    publishInShadow: true,
+  },
+  {
+    repo: 'haitaibaobaobao-sketch/zotero-doi-batch',
+    nameZh: 'DOI 批量导入',
+    summaryZh: '粘贴一列 DOI 或论文标题，从 Crossref 批量抓取文献信息，一次建成 Zotero 条目。',
+    keywords: [
+      'DOI',
+      '批量导入',
+      'Crossref',
+      '文献导入',
+    ],
+    disclosure: {
+      pricing: [
+        'free',
+      ],
+      openSource: 'open',
+      pricingNotes: '所有功能免费',
+    },
+    releases: [
+      {
+        targetZoteroVersion: '10',
+        tagName: 'v1.0.1',
+        assetName: 'zotero-doi-batch-1.0.1.xpi',
+      },
+      {
+        targetZoteroVersion: '9',
+        tagName: 'v1.0.1',
+        assetName: 'zotero-doi-batch-1.0.1.xpi',
+      },
+      {
+        targetZoteroVersion: '8',
+        tagName: 'v1.0.1',
+        assetName: 'zotero-doi-batch-1.0.1.xpi',
+      },
+      {
+        targetZoteroVersion: '7',
+        tagName: 'v1.0.1',
+        assetName: 'zotero-doi-batch-1.0.1.xpi',
+      },
+    ],
+    tags: [
+      'productivity',
+      'utility',
+    ],
+    discoverReleases: true,
+    publishInShadow: true,
+  },
+  {
+    repo: 'haitaibaobaobao-sketch/zotero-migrate-helper',
+    nameZh: '文献迁移助手',
+    summaryZh: '把 EndNote、小绿鲸、NoteExpress、Mendeley 等导出的文献文件批量导入 Zotero，自动识别格式。',
+    keywords: [
+      'EndNote',
+      '文献迁移',
+      'RIS',
+      'BibTeX',
+      '文献导入',
+    ],
+    disclosure: {
+      pricing: [
+        'free',
+      ],
+      openSource: 'open',
+      pricingNotes: '所有功能免费',
+    },
+    releases: [
+      {
+        targetZoteroVersion: '10',
+        tagName: 'v1.0.0',
+        assetName: 'zotero-migrate-helper-1.0.0.xpi',
+      },
+      {
+        targetZoteroVersion: '9',
+        tagName: 'v1.0.0',
+        assetName: 'zotero-migrate-helper-1.0.0.xpi',
+      },
+      {
+        targetZoteroVersion: '8',
+        tagName: 'v1.0.0',
+        assetName: 'zotero-migrate-helper-1.0.0.xpi',
+      },
+      {
+        targetZoteroVersion: '7',
+        tagName: 'v1.0.0',
+        assetName: 'zotero-migrate-helper-1.0.0.xpi',
+      },
+    ],
+    tags: [
+      'integration',
+      'productivity',
+    ],
+    discoverReleases: true,
+    publishInShadow: true,
   },
   {
     repo: 'haohaomin/zotero-codex',
@@ -11705,7 +11859,7 @@ export const plugins: PluginInfoBase[] = [
   },
   {
     repo: 'ZakeryZhu/Agent-for-Research',
-    summaryZh: '针对单篇或多篇文献提问、比较研究结果，并从引用跳回 PDF 原文。支持 Windows x64 和 macOS 15+ 的 Apple 芯片 Mac，首次启动需下载配套本地组件。',
+    summaryZh: '在 Zotero 8–11 中直连 Codex、Claude Code、DeepSeek Harness 或 Antigravity，也可自备 API Key，跨篇对比后点引用回查 PDF 原页（支持 Windows x64、macOS 15+ 的 Apple 芯片 Mac，实验性支持 Linux x86-64，首次使用需下载本地组件）。',
     disclosure: {
       pricing: ['free'],
       openSource: 'open',
@@ -11716,6 +11870,16 @@ export const plugins: PluginInfoBase[] = [
       '文献问答',
       '文献综述',
       '引用回跳',
+      'Codex',
+      'Claude Code',
+      'DeepSeek Harness',
+      'Antigravity',
+      'MCP',
+      'AI科研助手',
+      'PDF阅读',
+      'OCR',
+      '文献检索',
+      '多文献对比',
     ],
     releases: [],
     tags: ['ai', 'reader', 'integration'],
