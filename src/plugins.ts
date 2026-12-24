@@ -3112,24 +3112,29 @@ export const plugins: PluginInfoBase[] = [
     },
     releases: [
       {
+        targetZoteroVersion: '11',
+        tagName: 'v1.0.2',
+        assetName: 'zotero-checkup-1.0.2.xpi',
+      },
+      {
         targetZoteroVersion: '10',
-        tagName: 'v1.0.1',
-        assetName: 'zotero-checkup-1.0.1.xpi',
+        tagName: 'v1.0.2',
+        assetName: 'zotero-checkup-1.0.2.xpi',
       },
       {
         targetZoteroVersion: '9',
-        tagName: 'v1.0.1',
-        assetName: 'zotero-checkup-1.0.1.xpi',
+        tagName: 'v1.0.2',
+        assetName: 'zotero-checkup-1.0.2.xpi',
       },
       {
         targetZoteroVersion: '8',
-        tagName: 'v1.0.1',
-        assetName: 'zotero-checkup-1.0.1.xpi',
+        tagName: 'v1.0.2',
+        assetName: 'zotero-checkup-1.0.2.xpi',
       },
       {
         targetZoteroVersion: '7',
-        tagName: 'v1.0.1',
-        assetName: 'zotero-checkup-1.0.1.xpi',
+        tagName: 'v1.0.2',
+        assetName: 'zotero-checkup-1.0.2.xpi',
       },
     ],
     tags: [
@@ -3158,24 +3163,29 @@ export const plugins: PluginInfoBase[] = [
     },
     releases: [
       {
+        targetZoteroVersion: '11',
+        tagName: 'v1.0.3',
+        assetName: 'zotero-doi-batch-1.0.3.xpi',
+      },
+      {
         targetZoteroVersion: '10',
-        tagName: 'v1.0.2',
-        assetName: 'zotero-doi-batch-1.0.2.xpi',
+        tagName: 'v1.0.3',
+        assetName: 'zotero-doi-batch-1.0.3.xpi',
       },
       {
         targetZoteroVersion: '9',
-        tagName: 'v1.0.2',
-        assetName: 'zotero-doi-batch-1.0.2.xpi',
+        tagName: 'v1.0.3',
+        assetName: 'zotero-doi-batch-1.0.3.xpi',
       },
       {
         targetZoteroVersion: '8',
-        tagName: 'v1.0.2',
-        assetName: 'zotero-doi-batch-1.0.2.xpi',
+        tagName: 'v1.0.3',
+        assetName: 'zotero-doi-batch-1.0.3.xpi',
       },
       {
         targetZoteroVersion: '7',
-        tagName: 'v1.0.2',
-        assetName: 'zotero-doi-batch-1.0.2.xpi',
+        tagName: 'v1.0.3',
+        assetName: 'zotero-doi-batch-1.0.3.xpi',
       },
     ],
     tags: [
@@ -3205,24 +3215,29 @@ export const plugins: PluginInfoBase[] = [
     },
     releases: [
       {
+        targetZoteroVersion: '11',
+        tagName: 'v1.0.2',
+        assetName: 'zotero-migrate-helper-1.0.2.xpi',
+      },
+      {
         targetZoteroVersion: '10',
-        tagName: 'v1.0.1',
-        assetName: 'zotero-migrate-helper-1.0.1.xpi',
+        tagName: 'v1.0.2',
+        assetName: 'zotero-migrate-helper-1.0.2.xpi',
       },
       {
         targetZoteroVersion: '9',
-        tagName: 'v1.0.1',
-        assetName: 'zotero-migrate-helper-1.0.1.xpi',
+        tagName: 'v1.0.2',
+        assetName: 'zotero-migrate-helper-1.0.2.xpi',
       },
       {
         targetZoteroVersion: '8',
-        tagName: 'v1.0.1',
-        assetName: 'zotero-migrate-helper-1.0.1.xpi',
+        tagName: 'v1.0.2',
+        assetName: 'zotero-migrate-helper-1.0.2.xpi',
       },
       {
         targetZoteroVersion: '7',
-        tagName: 'v1.0.1',
-        assetName: 'zotero-migrate-helper-1.0.1.xpi',
+        tagName: 'v1.0.2',
+        assetName: 'zotero-migrate-helper-1.0.2.xpi',
       },
     ],
     tags: [
