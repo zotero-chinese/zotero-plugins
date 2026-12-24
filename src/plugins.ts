@@ -5903,6 +5903,7 @@ export const plugins: PluginInfoBase[] = [
     releases: [],
     tags: ['ai', 'productivity'],
     discoverReleases: true,
+    publishInShadow: true,
   },
   {
     repo: 'lss3765/Zotero-Bilingual-Reader',
@@ -6495,6 +6496,20 @@ export const plugins: PluginInfoBase[] = [
       'ai',
     ],
     discoverReleases: true,
+  },
+  {
+    repo: 'Michael-Jinrong-Luo/ZoteroGroupTab',
+    summaryZh: '为 PDF、笔记和文库标签页分组、配色和折叠，支持保存和恢复工作区、标签预览及阅读队列。',
+    disclosure: {
+      pricing: ['free'],
+      openSource: 'open',
+      pricingNotes: '全部功能免费。',
+    },
+    keywords: ['GroupTab', '标签分组', '工作区'],
+    releases: [],
+    discoverReleases: true,
+    tags: ['interface', 'productivity'],
+    publishInShadow: true,
   },
   {
     repo: 'milekpl/zotero-ner',
@@ -7872,6 +7887,11 @@ export const plugins: PluginInfoBase[] = [
   {
     repo: 'phoenix8701-ctrl/readin-yidu',
     nameZh: 'ReadIN 译读',
+    disclosure: {
+      pricing: ['freemium', 'subscription', 'usage-based'],
+      openSource: 'open',
+      pricingNotes: '插件免费。ReadIN 阅读器提供长期免费版，翻译和 AI 超出额度可开通会员或充值。大陆版按作者公告自 12 月 26 日开始收费，国际版仍在内测。',
+    },
     summaryZh: '从 Zotero 打开 ReadIN，可整页中英对照翻译、查看带页码的 AI 速读、选中提问，并将高亮和笔记回写 Zotero。需本机 Chrome 或 Edge，无需自备 API 密钥。插件免费。ReadIN 有免费版，用得多可以升级。',
     keywords: [
       'ReadIN',
@@ -9125,6 +9145,22 @@ export const plugins: PluginInfoBase[] = [
     publishInShadow: true,
   },
   {
+    repo: 'shanbay/shanbay-translate',
+    nameZh: '扇贝翻译',
+    summaryZh: '在 Windows 和 macOS 的 PDF 阅读器中查词、划词翻译和分析长难句，可将全文译文另存为 PDF 附件。',
+    disclosure: {
+      pricing: ['freemium', 'subscription'],
+      openSource: 'closed',
+      pricingNotes: '需登录扇贝账号。免费版和会员均有每日积分，全文翻译每份 PDF 分别最多 10 页与 200 页。月卡和年卡到期不自动续费。',
+    },
+    keywords: ['扇贝翻译', 'PDF 翻译', '划词翻译'],
+    releases: [
+      { targetZoteroVersion: '10', tagName: 'custom', customLink: 'https://media-zip1.baydn.com/storage_media_zip/ytfhww/c3c1a402851cf150f859f631bea10543.4295fc624d4fffb7b383a994b9c40eb9.zip' },
+    ],
+    tags: ['reader', 'ai'],
+    publishInShadow: true,
+  },
+  {
     repo: 'SHANGKAIJIE/zotero-dual-title',
     releases: [
       {
@@ -10275,6 +10311,20 @@ export const plugins: PluginInfoBase[] = [
       'reader',
     ],
     discoverReleases: true,
+  },
+  {
+    repo: 'vezzes/Zotero_Wordbook',
+    summaryZh: '在 PDF 阅读器中查词和保存生词，可在文库中高亮已保存词汇，并通过 AnkiConnect 导出。在线翻译会发送选文和上下文。',
+    disclosure: {
+      pricing: ['free'],
+      openSource: 'open',
+      pricingNotes: '插件免费，支持离线词典。选用需要 API Key 的在线翻译服务时，费用由所选服务商决定。',
+    },
+    keywords: ['Wordbook', '生词本', 'Anki'],
+    releases: [],
+    discoverReleases: true,
+    tags: ['reader', 'integration'],
+    publishInShadow: true,
   },
   {
     repo: 'Visterainer/aidea-zotero',
@@ -12338,23 +12388,6 @@ export const plugins: PluginInfoBase[] = [
       'notes',
     ],
     discoverReleases: true,
-  },
-    {
-    repo: 'vezzes/Zotero_Wordbook',
-    releases: [
-      {
-        targetZoteroVersion: '7',
-        tagName: 'v1.1.1',
-        assetName: 'zotero-wordbook-1.1.1.xpi',
-      },
-    ],
-    tags: [
-      'reader',
-      'translate',
-      'integration',
-    ],
-    discoverReleases: true,
-    publishInShadow: true,
   },
 ]
 
