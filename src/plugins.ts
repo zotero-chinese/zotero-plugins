@@ -1227,13 +1227,20 @@ export const plugins: PluginInfoBase[] = [
   },
   {
     repo: 'ca1773130n/hypepaper-zotero',
-    summaryZh: '在条目面板显示 arXiv 论文的英文摘要、代码链接和完整分析链接。启用后会把所选论文的 arXiv 编号发送给 HypePaper。',
+    summaryZh: '选中 arXiv 论文时，在条目面板显示论文摘要、代码链接和完整解析链接。解析已译成中文的论文显示中文摘要，其余显示英文摘要。启用后会把所选论文的 arXiv 编号和界面语言代码发送给 HypePaper。',
     disclosure: {
       pricing: ['free'],
       openSource: 'open',
       pricingNotes: '插件功能免费，无需注册。HypePaper 网站另有可选付费订阅。',
     },
-    keywords: ['HypePaper', 'arXiv', '论文摘要'],
+    keywords: [
+      'HypePaper',
+      'arXiv',
+      '论文摘要',
+      '中文摘要',
+      '论文解读',
+      '论文代码',
+    ],
     releases: [],
     tags: ['reader', 'integration'],
     discoverReleases: true,
