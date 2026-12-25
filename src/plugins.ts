@@ -11944,7 +11944,7 @@ export const plugins: PluginInfoBase[] = [
   },
   {
     repo: 'ZakeryZhu/Agent-for-Research',
-    summaryZh: '在 Zotero 8–11 中直连 Codex、Claude Code、DeepSeek Harness 或 Antigravity，也可自备 API Key，跨篇对比后点引用回查 PDF 原页（支持 Windows x64、macOS 15+ 的 Apple 芯片 Mac，实验性支持 Linux x86-64，首次使用需下载本地组件）。',
+    summaryZh: '集成在 Zotero 8–11 中的开源 AI 科研助手，支持库内检索、PDF 精读、文献综述和引文核查。自备模型 API Key 并安装浏览器扩展后，可联网检索学术数据库。也可直连 Codex、Claude Code、DeepSeek Harness 或 Antigravity。支持 Windows x64 和 macOS 15+ 的 Apple 芯片 Mac，实验性支持 Linux x86-64，首次使用需下载本地组件。',
     disclosure: {
       pricing: ['free'],
       openSource: 'open',
@@ -11965,6 +11965,11 @@ export const plugins: PluginInfoBase[] = [
       'OCR',
       '文献检索',
       '多文献对比',
+      '联网检索',
+      'PDF精读',
+      '科研Agent',
+      '科研智能体',
+      'AI智能体',
     ],
     releases: [],
     tags: ['ai', 'reader', 'integration'],
