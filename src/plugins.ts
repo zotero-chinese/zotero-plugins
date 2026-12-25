@@ -2753,6 +2753,57 @@ export const plugins: PluginInfoBase[] = [
     publishInShadow: true,
   },
   {
+    repo: 'founden-bot/yap-zotero',
+    nameZh: 'Yap 离线语音听写',
+    summaryZh: '基于本地 Whisper WebAssembly 的离线语音听写与音频转录插件，可直接向选中条目生成子笔记并加载论文标题与作者词库，核心听写免费，可选 Yap Pro 解锁更长音频与词库上限。',
+    description: 'Offline voice dictation and local audio file transcription for Zotero notes using on-device Whisper WebAssembly, with paper-aware vocabulary and zero cloud audio uploads.',
+    keywords: [
+      'voice dictation',
+      'whisper',
+      'speech to text',
+      'offline',
+      'audio transcription',
+      '语音听写',
+      '语音转文字',
+      '离线语音',
+    ],
+    disclosure: {
+      pricing: [
+        'freemium',
+      ],
+      openSource: 'open',
+      pricingNotes: 'MIT open source. Unlimited live local dictation, paper vocabulary, and 10-minute audio files are free without an account; optional Yap Pro unlocks 240-minute local audio files, 1,000 custom words, and desktop/mobile apps.',
+    },
+    releases: [
+      {
+        targetZoteroVersion: '10',
+        tagName: 'v1.0.0',
+        assetName: 'yap-zotero-1.0.0.xpi',
+      },
+      {
+        targetZoteroVersion: '9',
+        tagName: 'v1.0.0',
+        assetName: 'yap-zotero-1.0.0.xpi',
+      },
+      {
+        targetZoteroVersion: '8',
+        tagName: 'v1.0.0',
+        assetName: 'yap-zotero-1.0.0.xpi',
+      },
+      {
+        targetZoteroVersion: '7',
+        tagName: 'v1.0.0',
+        assetName: 'yap-zotero-1.0.0.xpi',
+      },
+    ],
+    tags: [
+      'notes',
+      'writing',
+      'productivity',
+    ],
+    discoverReleases: true,
+  },
+  {
     repo: 'founden-bot/zotero-fwci',
     summaryZh: '在文献列表显示领域加权引用影响力（FWCI）、引用百分位和被引次数，并提供撤稿提示、他引统计和 CSV 导出。',
     disclosure: {
