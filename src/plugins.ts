@@ -1226,6 +1226,20 @@ export const plugins: PluginInfoBase[] = [
     discoverReleases: true,
   },
   {
+    repo: 'ca1773130n/hypepaper-zotero',
+    summaryZh: '在条目面板显示 arXiv 论文的英文摘要、代码链接和完整分析链接。启用后会把所选论文的 arXiv 编号发送给 HypePaper。',
+    disclosure: {
+      pricing: ['free'],
+      openSource: 'open',
+      pricingNotes: '插件功能免费，无需注册。HypePaper 网站另有可选付费订阅。',
+    },
+    keywords: ['HypePaper', 'arXiv', '论文摘要'],
+    releases: [],
+    tags: ['reader', 'integration'],
+    discoverReleases: true,
+    publishInShadow: true,
+  },
+  {
     repo: 'Cabdoge/pdf2notelink',
     releases: [
       {
@@ -1488,6 +1502,20 @@ export const plugins: PluginInfoBase[] = [
       'ai',
       'reader',
     ],
+    discoverReleases: true,
+    publishInShadow: true,
+  },
+  {
+    repo: 'ckern-cn/zotero-wps-bridge',
+    summaryZh: '在 WPS 文字中插入、编辑和刷新 Zotero 引文及参考文献，支持安装或修复 WPS 加载项。',
+    disclosure: {
+      pricing: ['free'],
+      openSource: 'open',
+      pricingNotes: '所有功能免费，在本机运行。',
+    },
+    keywords: ['WPS Bridge', 'WPS', '引文', '参考文献'],
+    releases: [],
+    tags: ['writing', 'integration'],
     discoverReleases: true,
     publishInShadow: true,
   },
@@ -7706,6 +7734,20 @@ export const plugins: PluginInfoBase[] = [
     discoverReleases: true,
   },
   {
+    repo: 'paperlize/paperlize-zotero',
+    summaryZh: '在 Zotero 阅读器内对论文提问，点击回答里的页码可回查 PDF 原文。提问会将问题、相关文献片段和必要上下文发往云端。',
+    disclosure: {
+      pricing: ['freemium', 'usage-based'],
+      openSource: 'closed',
+      pricingNotes: '需微信扫码登录，无需自备 API Key。提供每日免费点数，高阶模型或额外额度可购买点数包，具体以官网定价为准。',
+    },
+    keywords: ['Paperlize', '文献问答', '页码回跳'],
+    releases: [],
+    tags: ['ai', 'reader'],
+    discoverReleases: true,
+    publishInShadow: true,
+  },
+  {
     repo: 'papersgpt/papersgpt-for-zotero',
     disclosure: {
       pricing: ['subscription', 'one-time', 'usage-based'],
@@ -10109,6 +10151,21 @@ export const plugins: PluginInfoBase[] = [
       'attachment',
     ],
     discoverReleases: true,
+  },
+  {
+    repo: 'thuoutmancoder/zotero-bilingual-pdf',
+    nameZh: 'Zotero 双语全文翻译',
+    summaryZh: '翻译科研 PDF，将译文或双语对照版另存为新附件，支持本地 CPU 版面分析、OCR 和公式识别。',
+    disclosure: {
+      pricing: ['free'],
+      openSource: 'closed',
+      pricingNotes: '插件和本地识别包免费。支持自配本地模型，选用付费翻译或校订服务时由服务商另行计费。',
+    },
+    keywords: ['Bilingual PDF', 'PDF 翻译', '双语对照'],
+    releases: [],
+    tags: ['reader', 'attachment', 'ai'],
+    discoverReleases: true,
+    publishInShadow: true,
   },
   {
     repo: 'tianlrz/zotero-reading-bilingual',
