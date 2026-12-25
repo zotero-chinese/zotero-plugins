@@ -2777,23 +2777,23 @@ export const plugins: PluginInfoBase[] = [
     releases: [
       {
         targetZoteroVersion: '10',
-        tagName: 'v1.0.0',
-        assetName: 'yap-zotero-1.0.0.xpi',
+        tagName: 'v1.0.1',
+        assetName: 'yap-zotero-1.0.1.xpi',
       },
       {
         targetZoteroVersion: '9',
-        tagName: 'v1.0.0',
-        assetName: 'yap-zotero-1.0.0.xpi',
+        tagName: 'v1.0.1',
+        assetName: 'yap-zotero-1.0.1.xpi',
       },
       {
         targetZoteroVersion: '8',
-        tagName: 'v1.0.0',
-        assetName: 'yap-zotero-1.0.0.xpi',
+        tagName: 'v1.0.1',
+        assetName: 'yap-zotero-1.0.1.xpi',
       },
       {
         targetZoteroVersion: '7',
-        tagName: 'v1.0.0',
-        assetName: 'yap-zotero-1.0.0.xpi',
+        tagName: 'v1.0.1',
+        assetName: 'yap-zotero-1.0.1.xpi',
       },
     ],
     tags: [
