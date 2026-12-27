@@ -846,6 +846,74 @@ export const plugins: PluginInfoBase[] = [
     publishInShadow: true,
   },
   {
+    repo: 'Asstrole/zotero-atelier-organon',
+    disclosure: {
+      pricing: [
+        'free',
+      ],
+      openSource: 'open',
+      pricingNotes: 'All plugin features, Blueprint Studio, and local Ollama / LM Studio / CLI agent routing are free. Optional cloud LLM providers use your own API key and bill usage separately.',
+    },
+    releases: [],
+    tags: [
+      'ai',
+      'notes',
+      'integration',
+    ],
+    discoverReleases: true,
+  },
+  {
+    repo: 'Asstrole/zotero-citation-provenance',
+    disclosure: {
+      pricing: [
+        'free',
+      ],
+      openSource: 'open',
+      pricingNotes: 'All features are free, including local verbatim quote and page-locator verification and opt-in public Crossref / OpenAlex retraction checks.',
+    },
+    releases: [],
+    tags: [
+      'writing',
+      'reader',
+      'productivity',
+    ],
+    discoverReleases: true,
+  },
+  {
+    repo: 'Asstrole/zotero-library-sentinel',
+    disclosure: {
+      pricing: [
+        'free',
+      ],
+      openSource: 'open',
+      pricingNotes: 'All features are free.',
+    },
+    releases: [],
+    tags: [
+      'metadata',
+      'attachment',
+      'productivity',
+    ],
+    discoverReleases: true,
+  },
+  {
+    repo: 'Asstrole/zotero-taxonomy-constellation',
+    disclosure: {
+      pricing: [
+        'free',
+      ],
+      openSource: 'open',
+      pricingNotes: 'All offline epistemic synthesis, Swanson A-B-C bridge detection, Reviewer #2 diagnostics, and SVG/PDF murals are free. Optional AI synthesis uses local Ollama or your own API key (provider bills usage separately).',
+    },
+    releases: [],
+    tags: [
+      'visualization',
+      'notes',
+      'integration',
+    ],
+    discoverReleases: true,
+  },
+  {
     repo: 'Asstrole/zotero-taxonomy-notetaker',
     summaryZh: '为 Zotero 笔记添加文字配色、高亮快捷键和悬浮色板。可选 Obsidian 桥接需 ZotFlow 和已同步的条目。',
     releases: [],
@@ -855,6 +923,24 @@ export const plugins: PluginInfoBase[] = [
     ],
     discoverReleases: true,
     publishInShadow: true,
+  },
+  {
+    repo: 'Asstrole/zotero-taxonomy-triage',
+    disclosure: {
+      pricing: [
+        'free',
+      ],
+      openSource: 'open',
+      pricingNotes: 'Offline annotation-driven Visual Books, Research Objectives, and Research Radar are free. Optional AI first-pass highlighting uses local Ollama / LM Studio or your own API key (provider bills usage separately).',
+    },
+    releases: [],
+    tags: [
+      'reader',
+      'ai',
+      'notes',
+      'integration',
+    ],
+    discoverReleases: true,
   },
   {
     repo: 'astro-koko/deepseek-copilot-for-zotero',
