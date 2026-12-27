@@ -297,6 +297,19 @@ export const plugins: PluginInfoBase[] = [
     publishInShadow: true,
   },
   {
+    repo: 'ahulax/reference-pack',
+    summaryZh: '从含 Zotero 引文的 DOCX、分类或所选条目整理和导出参考文献 PDF，并检查撤稿、重复引用和缺失信息。',
+    disclosure: {
+      pricing: ['freemium', 'one-time'],
+      openSource: 'open',
+      pricingNotes: '缺失 PDF 清单、编号副本和 CSV 免费，引文检查免费显示前 5 项。完整报告、合并 PDF 和索引等可一次性购买许可证解锁。',
+    },
+    keywords: ['Reference Pack', '参考文献合集', '引文检查'],
+    releases: [],
+    tags: ['attachment', 'utility'],
+    discoverReleases: true,
+  },
+  {
     repo: 'aidecameron/zotero-annotation-color-customizer',
     releases: [
       {
@@ -2777,9 +2790,11 @@ export const plugins: PluginInfoBase[] = [
     disclosure: {
       pricing: [
         'freemium',
+        'subscription',
+        'one-time',
       ],
       openSource: 'open',
-      pricingNotes: 'MIT open source. Unlimited live local dictation, paper vocabulary, and 10-minute audio files are free without an account; optional Yap Pro unlocks 240-minute local audio files, 1,000 custom words, and desktop/mobile apps.',
+      pricingNotes: '实时本地听写、论文词库和不超过 10 分钟的音频转录免费。更长转录、自定义词库等功能可订阅或一次性购买 Yap Pro。',
     },
     releases: [
       {
@@ -2809,6 +2824,7 @@ export const plugins: PluginInfoBase[] = [
       'productivity',
     ],
     discoverReleases: true,
+    publishInShadow: true,
   },
   {
     repo: 'founden-bot/zotero-fwci',
@@ -3332,6 +3348,25 @@ export const plugins: PluginInfoBase[] = [
     ],
     discoverReleases: true,
     publishInShadow: true,
+  },
+  {
+    repo: 'Haizhou-Xu/PaperRove',
+    aliases: ['Haizhou-Xu/paper-lens'],
+    summaryZh: '在 PDF 侧栏精读、追问和回查引文，可收藏回答与选文、整理笔记并查看本地阅读统计。',
+    disclosure: {
+      pricing: ['free'],
+      openSource: 'closed',
+      pricingNotes: '插件免费，原创源码公开但未授予开源许可。AI 功能需自配本地模型或第三方服务，费用由所选服务商决定。',
+    },
+    keywords: [
+      'PaperRove',
+      'Paper Lens',
+      '文献精读',
+      '阅读统计',
+    ],
+    releases: [],
+    tags: ['ai', 'reader'],
+    discoverReleases: true,
   },
   {
     repo: 'haohaomin/zotero-codex',
@@ -7855,6 +7890,20 @@ export const plugins: PluginInfoBase[] = [
     discoverReleases: true,
   },
   {
+    repo: 'pasiooooo/zotero-echoRead',
+    summaryZh: '朗读 PDF、翻译选区并分析句子结构，可同步高亮。启用外部服务时可能发送原文和相关上下文。',
+    disclosure: {
+      pricing: ['free'],
+      openSource: 'open',
+      pricingNotes: '本地词典无需账号或 API Key。选用外部朗读、翻译或分析服务时，费用取决于服务商。',
+    },
+    keywords: ['EchoRead', 'PDF 朗读', '划词翻译'],
+    releases: [],
+    tags: ['reader', 'ai'],
+    discoverReleases: true,
+    publishInShadow: true,
+  },
+  {
     repo: 'pasiooooo/zotero-quickSwitcher',
     summaryZh: '通过键盘面板检索文献、切换阅读标签、跳转目录与大纲或运行命令，需 Zotero 10.0.7 或更新的 10.x。',
     releases: [
@@ -8154,6 +8203,21 @@ export const plugins: PluginInfoBase[] = [
       'writing',
       'integration',
     ],
+    discoverReleases: true,
+    publishInShadow: true,
+  },
+  {
+    repo: 'Qihoo360/zotero-yunpan-sync',
+    nameZh: '360AI 云盘',
+    summaryZh: '通过浏览器授权 360AI 云盘账号并配置 WebDAV，由 Zotero 将 PDF 等附件同步至云盘。',
+    disclosure: {
+      pricing: ['free'],
+      openSource: 'open',
+      pricingNotes: '免费账号可用 WebDAV，注册有 1 GB 空间，上传和下载流量不限。单文件上限目前约 50–300 MB，随服务策略调整。付费会员主要增加可用空间。',
+    },
+    keywords: ['360AI 云盘', '360 云盘', 'WebDAV', '附件同步'],
+    releases: [],
+    tags: ['attachment', 'integration'],
     discoverReleases: true,
     publishInShadow: true,
   },
@@ -9004,6 +9068,21 @@ export const plugins: PluginInfoBase[] = [
     keywords: ['PDF Text Style', '文字批注', '字号', '颜色'],
     releases: [],
     tags: ['reader', 'interface'],
+    discoverReleases: true,
+    publishInShadow: true,
+  },
+  {
+    repo: 'RzZ123/Better-Reading-for-Zotero',
+    nameZh: '研笺 · Paperleaf',
+    summaryZh: '对照多篇论文提问并点击页码回查 PDF，可在本机保存对话和双语笔记。使用云端模型会发送问题和选取的原文，上传完整 PDF 需另行确认。',
+    disclosure: {
+      pricing: ['free'],
+      openSource: 'open',
+      pricingNotes: '全部插件功能免费，可用本机 Ollama。自选第三方模型或翻译服务可能另行收费。',
+    },
+    keywords: ['Paperleaf', '研笺', '多篇问答', '划词翻译'],
+    releases: [],
+    tags: ['ai', 'reader'],
     discoverReleases: true,
     publishInShadow: true,
   },
@@ -11672,6 +11751,7 @@ export const plugins: PluginInfoBase[] = [
     releases: [],
     tags: ['reader', 'interface'],
     discoverReleases: true,
+    publishInShadow: true,
   },
   {
     repo: 'Yann10369/zotero-pdf-focus',
@@ -11686,6 +11766,7 @@ export const plugins: PluginInfoBase[] = [
     releases: [],
     tags: ['reader', 'interface'],
     discoverReleases: true,
+    publishInShadow: true,
   },
   {
     repo: 'Yann10369/zotero-toc-preview',
@@ -11714,6 +11795,7 @@ export const plugins: PluginInfoBase[] = [
     releases: [],
     tags: ['attachment', 'utility'],
     discoverReleases: true,
+    publishInShadow: true,
   },
   {
     repo: 'YanSH258/zotero-dailypaper',
@@ -11796,6 +11878,19 @@ export const plugins: PluginInfoBase[] = [
       'integration',
       'utility',
     ],
+    discoverReleases: true,
+  },
+  {
+    repo: 'ygpdzd/zotero-mindmap-next',
+    summaryZh: '在侧栏或独立窗口创建导图，把 PDF 批注拖为节点并回跳原文，支持跨文献引用、模板和可选 AI 编辑。',
+    disclosure: {
+      pricing: ['free'],
+      openSource: 'open',
+      pricingNotes: '全部功能免费。可选 AI 需自配模型，第三方服务商可能另行计费。',
+    },
+    keywords: ['Mindmap Next', '思维导图', '批注节点'],
+    releases: [],
+    tags: ['reader', 'notes'],
     discoverReleases: true,
   },
   {
