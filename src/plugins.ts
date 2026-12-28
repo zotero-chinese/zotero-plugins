@@ -847,6 +847,7 @@ export const plugins: PluginInfoBase[] = [
   },
   {
     repo: 'Asstrole/zotero-atelier-organon',
+    summaryZh: '科研 AI 工作台，可连接本地模型、云端模型和 CLI 助手，支持原文页码跳转和笔记回写。',
     disclosure: {
       pricing: [
         'free',
@@ -861,9 +862,11 @@ export const plugins: PluginInfoBase[] = [
       'integration',
     ],
     discoverReleases: true,
+    publishInShadow: true,
   },
   {
     repo: 'Asstrole/zotero-citation-provenance',
+    summaryZh: '核查引文原句、印刷页码及撤稿状态，可选用 Crossref 和 OpenAlex，并导出核查结果。',
     disclosure: {
       pricing: [
         'free',
@@ -878,9 +881,11 @@ export const plugins: PluginInfoBase[] = [
       'productivity',
     ],
     discoverReleases: true,
+    publishInShadow: true,
   },
   {
     repo: 'Asstrole/zotero-library-sentinel',
+    summaryZh: '检查标题大小写、标签冲突、PDF 文件名、重复条目和缺失附件。',
     disclosure: {
       pricing: [
         'free',
@@ -895,9 +900,11 @@ export const plugins: PluginInfoBase[] = [
       'productivity',
     ],
     discoverReleases: true,
+    publishInShadow: true,
   },
   {
     repo: 'Asstrole/zotero-taxonomy-constellation',
+    summaryZh: '以可交互画布梳理跨文献关系，支持离线线索发现和 SVG 或 PDF 导出。',
     disclosure: {
       pricing: [
         'free',
@@ -912,6 +919,7 @@ export const plugins: PluginInfoBase[] = [
       'integration',
     ],
     discoverReleases: true,
+    publishInShadow: true,
   },
   {
     repo: 'Asstrole/zotero-taxonomy-notetaker',
@@ -926,6 +934,7 @@ export const plugins: PluginInfoBase[] = [
   },
   {
     repo: 'Asstrole/zotero-taxonomy-triage',
+    summaryZh: '整理 PDF 与笔记批注、生成摘要和可视化导出，支持可选 AI 辅助高亮。',
     disclosure: {
       pricing: [
         'free',
@@ -941,6 +950,7 @@ export const plugins: PluginInfoBase[] = [
       'integration',
     ],
     discoverReleases: true,
+    publishInShadow: true,
   },
   {
     repo: 'astro-koko/deepseek-copilot-for-zotero',
@@ -2677,6 +2687,21 @@ export const plugins: PluginInfoBase[] = [
     discoverReleases: true,
   },
   {
+    repo: 'FanlicyCMRX/zotero-side-notes',
+    nameZh: '伴读笔记',
+    summaryZh: '在 PDF 阅读器左侧打开 Zotero 原生笔记，支持双笔记分屏、悬浮窗和原文回跳。',
+    disclosure: {
+      pricing: ['free'],
+      openSource: 'open',
+      pricingNotes: '全部功能免费，无需购买第三方服务。',
+    },
+    keywords: ['Side Notes', '伴读笔记', '双笔记分屏'],
+    releases: [],
+    tags: ['notes', 'reader'],
+    discoverReleases: true,
+    publishInShadow: true,
+  },
+  {
     repo: 'federicotorrielli/zotero-metadata-hunter',
     releases: [
       {
@@ -3663,6 +3688,20 @@ export const plugins: PluginInfoBase[] = [
     discoverReleases: true,
   },
   {
+    repo: 'hesperos-lab/zotero-assistant',
+    summaryZh: '提供期刊指标、划词翻译、引文核查和文献初筛。作者列出 Zotero 7–8，需 Windows x64 或 Apple 芯片 Mac 上的桌面协同服务。',
+    disclosure: {
+      pricing: ['freemium', 'subscription'],
+      openSource: 'closed',
+      pricingNotes: '期刊指标、划词翻译和生词本免费免登录。引文核查、初筛、精读和同步等功能试用 14 天后需订阅 Pro，第三方模型费用由服务商另计。',
+    },
+    keywords: ['Zotero Assistant', '引文核查', '期刊分区'],
+    releases: [],
+    tags: ['ai', 'reader', 'metadata'],
+    discoverReleases: true,
+    publishInShadow: true,
+  },
+  {
     repo: 'hsiaotung-tan/zotero-inplace-restore',
     summaryZh: '从开放来源补回缺失的 PDF，保留原附件条目和批注。',
     releases: [],
@@ -3781,6 +3820,21 @@ export const plugins: PluginInfoBase[] = [
       'attachment',
     ],
     discoverReleases: true,
+  },
+  {
+    repo: 'HuNeedHelp/zotero-tex-lens',
+    nameZh: 'TeX Lens · 笔记公式预览',
+    summaryZh: '在 Zotero 笔记正文和表格中离线预览 LaTeX 行内及独立公式，点击即可编辑源码。',
+    disclosure: {
+      pricing: ['free'],
+      openSource: 'closed',
+      pricingNotes: '全部功能免费，无需账号或外部服务。源码公开，当前未声明开源许可证。',
+    },
+    keywords: ['TeX Lens', 'LaTeX', '公式预览'],
+    releases: [],
+    tags: ['notes'],
+    discoverReleases: true,
+    publishInShadow: true,
   },
   {
     repo: 'Huoyuuu/zotero-ai-latex',
@@ -9562,6 +9616,20 @@ export const plugins: PluginInfoBase[] = [
     tags: [
       'metadata',
     ],
+    discoverReleases: true,
+    publishInShadow: true,
+  },
+  {
+    repo: 'soheilsa-dev/research-atlas',
+    summaryZh: '查询 OpenAlex、Crossref、PubMed 等数据库的关联论文，以关系图和排序列表展示结果。',
+    disclosure: {
+      pricing: ['free'],
+      openSource: 'open',
+      pricingNotes: '全部功能免费，无需账号或 API Key。OpenAlex 查询受网络每日免费额度限制。',
+    },
+    keywords: ['Research Atlas', '关联论文', '文献关系图'],
+    releases: [],
+    tags: ['visualization'],
     discoverReleases: true,
     publishInShadow: true,
   },
