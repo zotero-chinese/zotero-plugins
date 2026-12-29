@@ -273,3 +273,31 @@ test('default description overrides apply to collector and shadow data and survi
   const [shadow] = mergeShadowCatalog([pluginInfo], [], [source])
   assert.equal(shadow.description, source.description)
 })
+
+test('reviewed release selection survives sync and replaces mismatched upstream packages in shadow', () => {
+  const source = { ...current[0], useReviewedReleases: true }
+  const [synced] = mergeSourceCatalog([source], [upstream[0]], [
+    {
+      ...published[0],
+      releases: [
+        {
+          ...published[0].releases[0],
+          xpiDownloadUrl: { github: 'https://github.com/old/plugin/releases/download/other/other.xpi' },
+        },
+      ],
+    },
+  ])
+  assert.deepEqual(synced.releases, source.releases)
+  const collected = { ...pluginInfo, repo: source.repo }
+  const external = {
+    ...pluginInfo,
+    releases: [
+      { ...pluginInfo.releases[0], id: 'other@local' },
+    ],
+  }
+  const shadow = mergeShadowCatalog([external], [collected], [synced])
+  assert.deepEqual(shadow.map(plugin => [plugin.repo, plugin.releases[0].id]), [
+    [source.repo, 'test@local'],
+  ])
+  assert.throws(() => mergeShadowCatalog([external], [], [synced]), /Missing reviewed plugin/)
+})

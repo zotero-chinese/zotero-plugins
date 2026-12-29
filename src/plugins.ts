@@ -3716,9 +3716,30 @@ export const plugins: PluginInfoBase[] = [
       '科研智能体',
     ],
     releases: [],
-    tags: ['ai', 'reader', 'metadata', 'integration'],
+    tags: [
+      'ai',
+      'reader',
+      'metadata',
+      'integration',
+    ],
     discoverReleases: true,
     publishInShadow: true,
+  },
+  {
+    repo: 'holamochi/ReaderKit',
+    nameZh: '阅读工具箱',
+    summaryZh: '在 PDF 中逐段对照翻译、向论文提问并跳转到引用页，也可整理阅读进度并保存 Zotero 笔记。触发翻译或问答时，相关文本会发送给所选服务。',
+    disclosure: {
+      pricing: ['free'],
+      openSource: 'open',
+      pricingNotes: '插件功能免费，默认 Google 翻译无需密钥。问答可接本机工具或自备模型 API，第三方服务按自身规则计费。',
+    },
+    keywords: ['Reader Kit', '阅读工具箱', '对照翻译', '论文问答'],
+    releases: [
+      { targetZoteroVersion: '11', tagName: 'reader-kit-v0.4.0', assetName: 'reader-kit.xpi' },
+    ],
+    tags: ['reader', 'ai', 'notes'],
+    useReviewedReleases: true,
   },
   {
     repo: 'hsiaotung-tan/zotero-inplace-restore',
@@ -6141,6 +6162,22 @@ export const plugins: PluginInfoBase[] = [
       'metadata',
       'writing',
     ],
+    discoverReleases: true,
+    publishInShadow: true,
+  },
+  {
+    repo: 'Loooookk/zotero-deepseek',
+    summaryZh: '在 Zotero 中对 PDF 提问并查看引用，比较多篇文献、跟踪研究主题，支持配置本地或第三方模型。',
+    disclosure: {
+      pricing: ['free'],
+      openSource: 'open',
+      pricingNotes: '插件免费。使用第三方模型需自备服务配置，费用由模型服务商决定；也可使用本地模型。',
+    },
+    keywords: ['DeepSeek', '文献问答', '文献对比', '文献监测'],
+    releases: [
+      { targetZoteroVersion: '11', tagName: 'v2.11.0', assetName: 'zotero-deepseek-2.11.0.xpi' },
+    ],
+    tags: ['reader', 'ai'],
     discoverReleases: true,
     publishInShadow: true,
   },
@@ -9500,7 +9537,7 @@ export const plugins: PluginInfoBase[] = [
   {
     repo: 'shanbay/shanbay-translate',
     nameZh: '扇贝翻译',
-    summaryZh: '在 Windows 和 macOS 的 PDF 阅读器中查词、划词翻译和分析长难句，可将全文译文另存为 PDF 附件。',
+    summaryZh: '在 Windows 和 macOS 的 PDF 阅读器中查词、划词翻译和分析长难句。全文翻译会上传整份 PDF，译文可另存为 PDF 附件。',
     disclosure: {
       pricing: ['freemium', 'subscription'],
       openSource: 'closed',
@@ -9508,7 +9545,7 @@ export const plugins: PluginInfoBase[] = [
     },
     keywords: ['扇贝翻译', 'PDF 翻译', '划词翻译'],
     releases: [
-      { targetZoteroVersion: '10', tagName: 'custom', customLink: 'https://media-zip1.baydn.com/storage_media_zip/ytfhww/c3c1a402851cf150f859f631bea10543.4295fc624d4fffb7b383a994b9c40eb9.zip' },
+      { targetZoteroVersion: '10', tagName: 'custom', customLink: 'https://media-zip1.baydn.com/admin-uploads/ytfhww/ff584ba5_bay-translate-zotero-0.1.14.zip' },
     ],
     tags: ['reader', 'ai'],
     publishInShadow: true,
