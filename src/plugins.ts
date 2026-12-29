@@ -297,6 +297,27 @@ export const plugins: PluginInfoBase[] = [
     publishInShadow: true,
   },
   {
+    repo: '9tzicoo/zotero-true-color',
+    nameZh: 'PDF 原色框选',
+    summaryZh: '在 PDF 深色模式下框选图表，恢复选区原色，正文保持深色。选区仅在本次阅读中保留，不修改文件或批注。',
+    disclosure: {
+      pricing: ['free'],
+      openSource: 'open',
+      pricingNotes: '所有功能免费，无需注册或购买第三方服务。',
+    },
+    keywords: [
+      'True Color',
+      '原色框选',
+      '深色模式',
+      '暗色模式',
+      '图表配色',
+    ],
+    releases: [],
+    tags: ['reader'],
+    discoverReleases: true,
+    publishInShadow: true,
+  },
+  {
     repo: 'ahulax/reference-pack',
     summaryZh: '从含 Zotero 引文的 DOCX、分类或所选条目整理和导出参考文献 PDF，并检查撤稿、重复引用和缺失信息。',
     disclosure: {
@@ -5963,82 +5984,6 @@ export const plugins: PluginInfoBase[] = [
     discoverReleases: true,
   },
   {
-    repo: 'lisontowind/zotero-copilot',
-    releases: [
-      {
-        targetZoteroVersion: '10',
-        tagName: 'v0.3.45',
-        assetName: 'zotero-copilot.xpi',
-      },
-      {
-        targetZoteroVersion: '9',
-        tagName: 'v0.3.45',
-        assetName: 'zotero-copilot.xpi',
-      },
-      {
-        targetZoteroVersion: '8',
-        tagName: 'v0.3.45',
-        assetName: 'zotero-copilot.xpi',
-      },
-      {
-        targetZoteroVersion: '9',
-        tagName: 'v0.3.30',
-        assetName: 'zotero-copilot.xpi',
-      },
-    ],
-    tags: [
-      'ai',
-    ],
-    discoverReleases: true,
-  },
-  {
-    repo: 'lisontowind/zotero-mineru',
-    releases: [
-      {
-        targetZoteroVersion: '10',
-        tagName: 'v0.1.88',
-        assetName: 'zotero-mineru.xpi',
-      },
-      {
-        targetZoteroVersion: '9',
-        tagName: 'v0.1.88',
-        assetName: 'zotero-mineru.xpi',
-      },
-      {
-        targetZoteroVersion: '8',
-        tagName: 'v0.1.88',
-        assetName: 'zotero-mineru.xpi',
-      },
-      {
-        targetZoteroVersion: '10',
-        tagName: 'v0.1.70',
-        assetName: 'zotero-mineru.xpi',
-      },
-    ],
-    tags: [
-      'ai',
-      'attachment',
-    ],
-    discoverReleases: true,
-  },
-  {
-    repo: 'lisontowind/zotero-tray',
-    summaryZh: '在 Windows 上关闭 Zotero 主窗口时隐藏到系统托盘，单击托盘恢复窗口，右键正常退出。',
-    keywords: [
-      '托盘',
-      '关闭到托盘',
-      '后台运行',
-      'Windows',
-    ],
-    releases: [],
-    tags: [
-      'interface',
-      'utility',
-    ],
-    discoverReleases: true,
-    publishInShadow: true,
-  },
-  {
     repo: 'Littview/zotero-openalex-pdf',
     releases: [
       {
@@ -10864,6 +10809,26 @@ export const plugins: PluginInfoBase[] = [
     discoverReleases: true,
   },
   {
+    repo: 'walylz/zotero-last-closed-pdf',
+    summaryZh: '双击文献条目或按回车时，自动打开该条目上次关闭的 PDF 附件，方便在原文和译文之间续读。记录仅保存在本机。',
+    disclosure: {
+      pricing: ['free'],
+      openSource: 'open',
+      pricingNotes: '所有功能免费，无第三方服务费用。',
+    },
+    keywords: [
+      'Last Closed PDF',
+      '上次关闭',
+      '默认附件',
+      '续读',
+      '译文',
+    ],
+    releases: [],
+    tags: ['attachment', 'reader'],
+    discoverReleases: true,
+    publishInShadow: true,
+  },
+  {
     repo: 'wangqian06/zotero-pdf-background',
     aliases: [
       'q77190858/zotero-pdf-background',
@@ -11689,6 +11654,87 @@ export const plugins: PluginInfoBase[] = [
       'metadata',
     ],
     discoverReleases: true,
+  },
+  {
+    repo: 'XinJZhou/zotero-copilot',
+    aliases: ['lisontowind/zotero-copilot'],
+    releases: [
+      {
+        targetZoteroVersion: '10',
+        tagName: 'v0.3.45',
+        assetName: 'zotero-copilot.xpi',
+      },
+      {
+        targetZoteroVersion: '9',
+        tagName: 'v0.3.45',
+        assetName: 'zotero-copilot.xpi',
+      },
+      {
+        targetZoteroVersion: '8',
+        tagName: 'v0.3.45',
+        assetName: 'zotero-copilot.xpi',
+      },
+      {
+        targetZoteroVersion: '9',
+        tagName: 'v0.3.30',
+        assetName: 'zotero-copilot.xpi',
+      },
+    ],
+    tags: [
+      'ai',
+    ],
+    discoverReleases: true,
+    useReviewedReleases: true,
+  },
+  {
+    repo: 'XinJZhou/zotero-mineru',
+    aliases: ['lisontowind/zotero-mineru'],
+    releases: [
+      {
+        targetZoteroVersion: '10',
+        tagName: 'v0.1.88',
+        assetName: 'zotero-mineru.xpi',
+      },
+      {
+        targetZoteroVersion: '9',
+        tagName: 'v0.1.88',
+        assetName: 'zotero-mineru.xpi',
+      },
+      {
+        targetZoteroVersion: '8',
+        tagName: 'v0.1.88',
+        assetName: 'zotero-mineru.xpi',
+      },
+      {
+        targetZoteroVersion: '10',
+        tagName: 'v0.1.70',
+        assetName: 'zotero-mineru.xpi',
+      },
+    ],
+    tags: [
+      'ai',
+      'attachment',
+    ],
+    discoverReleases: true,
+    useReviewedReleases: true,
+  },
+  {
+    repo: 'XinJZhou/zotero-tray',
+    aliases: ['lisontowind/zotero-tray'],
+    summaryZh: '在 Windows 上关闭 Zotero 主窗口时隐藏到系统托盘，单击托盘恢复窗口，右键正常退出。',
+    keywords: [
+      '托盘',
+      '关闭到托盘',
+      '后台运行',
+      'Windows',
+    ],
+    releases: [],
+    tags: [
+      'interface',
+      'utility',
+    ],
+    discoverReleases: true,
+    useReviewedReleases: true,
   },
   {
     repo: 'xiuxiuki/zotero-pdf2zh-batch',
