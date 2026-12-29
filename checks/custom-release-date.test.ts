@@ -22,6 +22,35 @@ test('Gitee dates come from the selected file and branch, normalized to UTC', as
   assert.equal(date, '2026-10-07T05:01:26.000Z')
 })
 
+test('Gitee release dates require the requested tag and matching attachment', async () => {
+  const url = 'https://gitee.com/owner/plugin/releases/download/v1%2Bbuild/plugin%20name.xpi'
+  const release = {
+    tag_name: 'v1+build',
+    created_at: '2026-12-29T04:31:04+08:00',
+    assets: [
+      { name: 'other.xpi', updated_at: '2026-12-29T01:00:00Z' },
+      { name: 'plugin name.xpi' },
+    ],
+  }
+  const resolve = (data: typeof release) => getCustomReleaseDate(url, undefined, undefined, undefined, async (request) => {
+    assert.equal(request, 'https://gitee.com/api/v5/repos/owner/plugin/releases/tags/v1%2Bbuild')
+    return data
+  })
+  assert.equal(await resolve(release), '2026-12-28T20:31:04.000Z')
+  assert.equal(await resolve({
+    ...release,
+    assets: [
+      { name: 'plugin name.xpi', updated_at: '2026-12-29T06:00:00Z' },
+    ],
+  }), '2026-12-29T06:00:00.000Z')
+  await assert.rejects(resolve({ ...release, tag_name: 'v2' }), /update time unavailable/)
+  await assert.rejects(resolve({
+    ...release,
+    assets: [release.assets[0]],
+  }), /update time unavailable/)
+  await assert.rejects(resolve({ ...release, created_at: 'invalid' }), /update time unavailable/)
+})
+
 test('custom GitHub URLs use the matching asset update date for pinned and latest releases', async () => {
   for (const [path, expectedTag] of [
     ['download/v1%2Bbuild/plugin%20name.xpi', 'v1+build'],
