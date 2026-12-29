@@ -40,10 +40,10 @@ export function applyCatalogMetadata(published: PluginInfo[], sources: PluginInf
   })
 }
 
-/** Keep upstream releases and supplement only explicitly reviewed local sources. */
+/** Supplement the upstream catalog with reviewed local entries and explicit release overrides. */
 export function mergeShadowCatalog(external: PluginInfo[], collected: PluginInfo[], sources: PluginInfoBase[]): PluginInfo[] {
   const published = [...external]
-  for (const source of sources.filter(p => p.publishInShadow)) {
+  for (const source of sources.filter(p => p.publishInShadow || p.useReviewedReleases)) {
     const names = new Set([
       source.repo,
       ...(source.aliases ?? []),
@@ -52,12 +52,16 @@ export function mergeShadowCatalog(external: PluginInfo[], collected: PluginInfo
       plugin.repo,
       ...(plugin.aliases ?? []),
     ].some(repo => names.has(repo.toLowerCase()))
-    if (published.some(matches))
+    const position = published.findIndex(matches)
+    if (position !== -1 && !source.useReviewedReleases)
       continue
     const plugin = collected.find(matches)
     if (!plugin?.releases.length)
       throw new Error(`Missing reviewed plugin in shadow collection: ${source.repo}`)
-    published.push(plugin)
+    if (position === -1)
+      published.push(plugin)
+    else
+      published[position] = plugin
   }
   return applyCatalogMetadata(published, sources)
 }
@@ -85,7 +89,9 @@ export function mergeSourceCatalog(current: PluginInfoBase[], upstream: Upstream
   const imported = upstream.map((source): PluginInfoBase => {
     const previous = existing.get(source.repo.toLowerCase())
     const identity = previous ?? source
-    const releases: ReleaseInfoBase[] = (outputs.get(source.repo.toLowerCase())?.releases ?? [])
+    const releases: ReleaseInfoBase[] = (previous?.useReviewedReleases
+      ? []
+      : outputs.get(source.repo.toLowerCase())?.releases ?? [])
       .filter(release => !isWithdrawnStoreRelease(identity, release))
       .map((release) => {
         const url = release.xpiDownloadUrl?.github

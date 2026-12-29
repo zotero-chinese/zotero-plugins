@@ -31,6 +31,8 @@ export interface PluginInfoBase {
   discoverReleases?: boolean
   /** Publish this reviewed source in shadow mode when upstream has not listed it. */
   publishInShadow?: boolean
+  /** Use local release selectors when upstream mixes packages from the same repository. */
+  useReviewedReleases?: boolean
 
   tags: TagType[]
 }

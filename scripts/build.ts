@@ -81,7 +81,7 @@ if (env.GITHUB_STEP_SUMMARY) {
 }
 if (mode === 'primary' && !ready)
   throw new Error('Primary promotion blocked: inspect dist/comparison.json')
-// Shadow preserves upstream releases and adds reviewed plugins not yet listed there.
+// Shadow uses upstream data with local supplements and explicit reviewed release overrides.
 const identities = [
   ...plugins,
   ...deprecatedPlugins,
