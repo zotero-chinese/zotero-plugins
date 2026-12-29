@@ -3749,15 +3749,15 @@ export const plugins: PluginInfoBase[] = [
   {
     repo: 'holamochi/ReaderKit',
     nameZh: '阅读工具箱',
-    summaryZh: '在 PDF 中逐段对照翻译、向论文提问并跳转到引用页，也可整理阅读进度并保存 Zotero 笔记。触发翻译或问答时，相关文本会发送给所选服务。',
+    summaryZh: '在 PDF 中划词翻译、逐段对照翻译，向论文提问并跳转到引用页，也可整理阅读进度并保存 Zotero 笔记。划词翻译默认开启，选中的文字会直接发送给翻译服务，可在设置中关闭；段落翻译和问答在触发后才发送相关文本。',
     disclosure: {
       pricing: ['free'],
       openSource: 'open',
-      pricingNotes: '插件功能免费，默认 Google 翻译无需密钥。问答可接本机工具或自备模型 API，第三方服务按自身规则计费。',
+      pricingNotes: '插件功能免费，微软、火山和 Google 翻译均无需密钥。问答可接本机工具或自备模型 API，第三方服务按自身规则计费。',
     },
-    keywords: ['Reader Kit', '阅读工具箱', '对照翻译', '论文问答'],
+    keywords: ['Reader Kit', '阅读工具箱', '划词翻译', '对照翻译', '论文问答'],
     releases: [
-      { targetZoteroVersion: '11', tagName: 'reader-kit-v0.4.0', assetName: 'reader-kit.xpi' },
+      { targetZoteroVersion: '11', tagName: 'reader-kit-v0.4.1', assetName: 'reader-kit.xpi' },
     ],
     tags: ['reader', 'ai', 'notes'],
     useReviewedReleases: true,
