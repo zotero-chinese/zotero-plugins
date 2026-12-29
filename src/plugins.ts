@@ -3755,7 +3755,13 @@ export const plugins: PluginInfoBase[] = [
       openSource: 'open',
       pricingNotes: '插件功能免费，微软、火山和 Google 翻译均无需密钥。问答可接本机工具或自备模型 API，第三方服务按自身规则计费。',
     },
-    keywords: ['Reader Kit', '阅读工具箱', '划词翻译', '对照翻译', '论文问答'],
+    keywords: [
+      'Reader Kit',
+      '阅读工具箱',
+      '划词翻译',
+      '对照翻译',
+      '论文问答',
+    ],
     releases: [
       { targetZoteroVersion: '11', tagName: 'reader-kit-v0.4.1', assetName: 'reader-kit.xpi' },
     ],
