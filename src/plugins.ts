@@ -2404,21 +2404,6 @@ export const plugins: PluginInfoBase[] = [
     discoverReleases: true,
   },
   {
-    repo: 'ECHOUniverse/zotero-translator-next',
-    releases: [
-      {
-        targetZoteroVersion: '10',
-        tagName: 'v0.12.1',
-        assetName: 'zotero-translator-next.xpi',
-      },
-    ],
-    tags: [
-      'ai',
-      'reader',
-    ],
-    discoverReleases: true,
-  },
-  {
     repo: 'edwintuan/pdf-ai-bookmarks',
     releases: [
       {
@@ -2474,6 +2459,21 @@ export const plugins: PluginInfoBase[] = [
     ],
     tags: [
       'integration',
+    ],
+    discoverReleases: true,
+  },
+  {
+    repo: 'ekolyn/zotero-translator-next',
+    releases: [
+      {
+        targetZoteroVersion: '10',
+        tagName: 'v0.12.1',
+        assetName: 'zotero-translator-next.xpi',
+      },
+    ],
+    tags: [
+      'ai',
+      'reader',
     ],
     discoverReleases: true,
   },
