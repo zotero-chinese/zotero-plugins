@@ -86,13 +86,15 @@ test('intentional exclusions are reported without blocking collector promotion',
   }
 })
 
-test('AI4Paper stays removed when upstream sync or published data includes it', () => {
+test('AI4Paper and PaperDesk stay removed when upstream sync or published data includes them', () => {
   const external = [
     { repo: 'WDCPClOVER/AI4Paper', releases: [] },
+    { repo: 'Geezer565/zotero-paperdesk', releases: [] },
     { repo: 'allowed/plugin', releases: [] },
   ]
   const merged = mergeSourceCatalog([], external.map(p => ({ repo: p.repo, tags: [] })), external)
   assert.ok(!plugins.some(p => p.repo.toLowerCase() === 'wdcpclover/ai4paper'))
+  assert.ok(!plugins.some(p => p.repo.toLowerCase() === 'geezer565/zotero-paperdesk'))
   assert.deepEqual(filterStorePlugins(merged).map(p => p.repo), ['allowed/plugin'])
   assert.deepEqual(filterStorePlugins(external).map(p => p.repo), ['allowed/plugin'])
 })
