@@ -86,15 +86,21 @@ test('intentional exclusions are reported without blocking collector promotion',
   }
 })
 
-test('AI4Paper and PaperDesk stay removed when upstream sync or published data includes them', () => {
+test('removed plugins stay out of the catalog after upstream sync and publication', () => {
+  const removed = [
+    'cislunarspace/bibtex-clean',
+    'etShaw-zh/zotero-career-tracker',
+    'Geezer565/zotero-paperdesk',
+    'understandlxy/mineru-html-parser-zotero',
+    'WDCPClOVER/AI4Paper',
+  ]
   const external = [
-    { repo: 'WDCPClOVER/AI4Paper', releases: [] },
-    { repo: 'Geezer565/zotero-paperdesk', releases: [] },
+    ...removed.map(repo => ({ repo, releases: [] })),
     { repo: 'allowed/plugin', releases: [] },
   ]
   const merged = mergeSourceCatalog([], external.map(p => ({ repo: p.repo, tags: [] })), external)
-  assert.ok(!plugins.some(p => p.repo.toLowerCase() === 'wdcpclover/ai4paper'))
-  assert.ok(!plugins.some(p => p.repo.toLowerCase() === 'geezer565/zotero-paperdesk'))
+  for (const repo of removed)
+    assert.ok(!plugins.some(p => p.repo.toLowerCase() === repo.toLowerCase()), repo)
   assert.deepEqual(filterStorePlugins(merged).map(p => p.repo), ['allowed/plugin'])
   assert.deepEqual(filterStorePlugins(external).map(p => p.repo), ['allowed/plugin'])
 })
