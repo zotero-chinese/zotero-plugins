@@ -1554,20 +1554,6 @@ export const plugins: PluginInfoBase[] = [
     discoverReleases: true,
   },
   {
-    repo: 'cislunarspace/bibtex-clean',
-    releases: [
-      {
-        targetZoteroVersion: '10',
-        tagName: 'custom',
-        customLink: 'https://github.com/ouyangjiahong26/bibtex-clean/releases/download/v1.3.2/bibtex-clean-v1.3.2.xpi',
-      },
-    ],
-    tags: [
-      'metadata',
-    ],
-    discoverReleases: true,
-  },
-  {
     repo: 'citestamp/zotero-plugin',
     summaryZh: '核对引用对应的文献记录，查看 CiteStamp 引文图谱、反驳和复现记录，检索会向外部元数据与 CiteStamp 服务发送标识符或题名。',
     releases: [
@@ -2611,20 +2597,6 @@ export const plugins: PluginInfoBase[] = [
     tags: [
       'ai',
       'notes',
-    ],
-    discoverReleases: true,
-  },
-  {
-    repo: 'etShaw-zh/zotero-career-tracker',
-    releases: [
-      {
-        targetZoteroVersion: '8',
-        tagName: 'v1.0.3',
-        assetName: 'career-tracker.xpi',
-      },
-    ],
-    tags: [
-      'interface',
     ],
     discoverReleases: true,
   },
@@ -10644,21 +10616,6 @@ export const plugins: PluginInfoBase[] = [
     ],
     discoverReleases: true,
     publishInShadow: true,
-  },
-  {
-    repo: 'understandlxy/mineru-html-parser-zotero',
-    releases: [
-      {
-        targetZoteroVersion: '9',
-        tagName: 'v0.1.97',
-        assetName: 'mineru-html-parser-0.1.97.xpi',
-      },
-    ],
-    tags: [
-      'attachment',
-      'utility',
-    ],
-    discoverReleases: true,
   },
   {
     repo: 'understandlxy/zotero-themes',
