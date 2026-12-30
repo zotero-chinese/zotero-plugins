@@ -3120,21 +3120,6 @@ export const plugins: PluginInfoBase[] = [
     discoverReleases: true,
   },
   {
-    repo: 'Geezer565/zotero-paperdesk',
-    nameZh: '研读',
-    summaryZh: '在 PDF 侧栏对选文或全文提问并跳回原文，可将摘录保存到 Obsidian，或离线制作带原文链接的可编辑 PPTX。',
-    disclosure: {
-      pricing: ['free'],
-      openSource: 'open',
-      pricingNotes: '插件免费。AI 问答可用本机 Ollama 或自备模型服务，费用由所选服务商决定。',
-    },
-    keywords: ['PaperDesk', '研读', '论文问答', 'PPTX'],
-    releases: [],
-    tags: ['reader', 'notes', 'ai'],
-    discoverReleases: true,
-    publishInShadow: true,
-  },
-  {
     repo: 'GenePad/wps-citation',
     summaryZh: '在 WPS 文字中插入和编辑 Zotero 引文、参考文献与笔记，支持刷新及与 Word 引文域互通；需安装 WPS。',
     keywords: [
