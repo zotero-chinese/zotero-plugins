@@ -2464,6 +2464,7 @@ export const plugins: PluginInfoBase[] = [
   },
   {
     repo: 'ekolyn/zotero-translator-next',
+    aliases: ['ECHOUniverse/zotero-translator-next'],
     releases: [
       {
         targetZoteroVersion: '10',
@@ -3600,6 +3601,26 @@ export const plugins: PluginInfoBase[] = [
     publishInShadow: true,
   },
   {
+    repo: 'harper-zh/semantic-reading',
+    nameZh: '语义阅读',
+    summaryZh: '在 PDF 原页标示英文长句的意群、句法主干和逻辑关系，支持 Zotero 原生高亮与批注。文本分析在本机完成，当前适用于 Windows x64 和 Zotero 10.0.x。',
+    disclosure: {
+      pricing: ['free'],
+      openSource: 'closed',
+      pricingNotes: '个人和非商业用途免费，无订阅或 API 费用。源码可查阅，原创部分按仓库条款保留权利。',
+    },
+    keywords: [
+      'Semantic Reading',
+      '意群',
+      '长难句',
+      '句法分析',
+    ],
+    releases: [],
+    tags: ['reader'],
+    discoverReleases: true,
+    publishInShadow: true,
+  },
+  {
     repo: 'HDU-OrangeS/zotero-paper-chat',
     releases: [
       {
@@ -3766,6 +3787,7 @@ export const plugins: PluginInfoBase[] = [
       { targetZoteroVersion: '11', tagName: 'reader-kit-v0.4.1', assetName: 'reader-kit.xpi' },
     ],
     tags: ['reader', 'ai', 'notes'],
+    discoverReleases: false,
     useReviewedReleases: true,
   },
   {
@@ -4515,6 +4537,20 @@ export const plugins: PluginInfoBase[] = [
     tags: [
       'reader',
     ],
+    discoverReleases: true,
+    publishInShadow: true,
+  },
+  {
+    repo: 'inlife/zotero-linkopen',
+    summaryZh: '生成可在 Slack、Notion 或邮件中点击的 Zotero 条目链接，经 LinkOpen 网页跳转到本机 Zotero 并选中条目。链接本身不授予文库访问权限。',
+    disclosure: {
+      pricing: ['free'],
+      openSource: 'open',
+      pricingNotes: '免费，无需注册 LinkOpen 账号，无第三方费用。',
+    },
+    keywords: ['LinkOpen', '条目链接', '链接分享'],
+    releases: [],
+    tags: ['integration', 'productivity'],
     discoverReleases: true,
     publishInShadow: true,
   },
@@ -9788,6 +9824,21 @@ export const plugins: PluginInfoBase[] = [
       'notes',
     ],
     discoverReleases: true,
+  },
+  {
+    repo: 'StarryMilkyway/zotero-duidu',
+    nameZh: '对读',
+    summaryZh: '在阅读模式逐段对照原文和译文，将图表固定在右侧，支持自定义词库、手动修改译文和重接跨栏断段。',
+    disclosure: {
+      pricing: ['free'],
+      openSource: 'open',
+      pricingNotes: '插件免费。默认的谷歌和微软翻译无需密钥；可选的智谱 GLM 或 OpenAI 兼容服务需自备密钥，费用由服务商决定。',
+    },
+    keywords: ['Duidu', '双语对读', '段落翻译', '词库'],
+    releases: [],
+    tags: ['reader', 'ai'],
+    discoverReleases: true,
+    publishInShadow: true,
   },
   {
     repo: 'steven-jianhao-li/zotero-AI-Butler',
