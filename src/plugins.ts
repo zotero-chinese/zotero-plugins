@@ -3132,7 +3132,6 @@ export const plugins: PluginInfoBase[] = [
     releases: [],
     tags: ['reader', 'notes', 'ai'],
     discoverReleases: true,
-    publishInShadow: true,
   },
   {
     repo: 'GenePad/wps-citation',
