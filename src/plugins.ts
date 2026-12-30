@@ -10039,6 +10039,35 @@ export const plugins: PluginInfoBase[] = [
     publishInShadow: true,
   },
   {
+    repo: 'superjackche/paper-autotranslate',
+    releases: [
+      {
+        targetZoteroVersion: '10',
+        tagName: 'v1.1.0',
+        assetName: 'Paper-AutoTranslate-0.3.3.xpi',
+      },
+      {
+        targetZoteroVersion: '9',
+        tagName: 'v1.1.0',
+        assetName: 'Paper-AutoTranslate-0.3.3.xpi',
+      },
+      {
+        targetZoteroVersion: '8',
+        tagName: 'v1.1.0',
+        assetName: 'Paper-AutoTranslate-0.3.3.xpi',
+      },
+      {
+        targetZoteroVersion: '7',
+        tagName: 'v1.1.0',
+        assetName: 'Paper-AutoTranslate-0.3.3.xpi',
+      },
+    ],
+    tags: [
+      'translate',
+    ],
+    discoverReleases: true,
+  },
+  {
     repo: 'Suzuka24/paper-chat-for-zotero',
     releases: [
       {
