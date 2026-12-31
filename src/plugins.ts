@@ -1023,6 +1023,20 @@ export const plugins: PluginInfoBase[] = [
     discoverReleases: true,
   },
   {
+    repo: 'automatio-co/automatio-zotero',
+    summaryZh: '让 Automatio 的 AI 在网上查找与选中文献或集合相关的资料，并将回答及来源保存为 Zotero 笔记。使用时会发送问题及条目元数据，包括摘要。',
+    disclosure: {
+      pricing: ['freemium', 'subscription', 'usage-based'],
+      openSource: 'open',
+      pricingNotes: '插件本体免费。须注册 Automatio 账号并配置 API 密钥，服务按积分计量，注册赠送的额度用完后需购买付费套餐。',
+    },
+    keywords: ['Automatio', '文库问答', '相关研究', '来源笔记'],
+    releases: [],
+    tags: ['ai', 'notes', 'integration'],
+    discoverReleases: true,
+    publishInShadow: true,
+  },
+  {
     repo: 'Avi7ii/Zotero-glass',
     releases: [
       {
@@ -3510,6 +3524,20 @@ export const plugins: PluginInfoBase[] = [
       'interface',
     ],
     discoverReleases: true,
+  },
+  {
+    repo: 'HaoshuaiXu/zotero-tag-manager',
+    summaryZh: '在标签面板显示每个标签对应的条目数，可按使用频次排序，彩色标签保持置顶。计数随文库、分类和筛选条件变化。',
+    disclosure: {
+      pricing: ['free'],
+      openSource: 'open',
+      pricingNotes: '所有功能免费。',
+    },
+    keywords: ['Tag Manager', '标签计数', '标签排序'],
+    releases: [],
+    tags: ['interface'],
+    discoverReleases: true,
+    publishInShadow: true,
   },
   {
     repo: 'haozhihuiYmh150/zotero-agent',
@@ -8534,6 +8562,20 @@ export const plugins: PluginInfoBase[] = [
     discoverReleases: true,
   },
   {
+    repo: 'QTH1225/Zotero-Cite-Autolink',
+    summaryZh: '为正文引文与参考文献添加双向跳转，支持顺序编码制和著者—出版年制。作者已实测 Windows 版 Word。',
+    disclosure: {
+      pricing: ['free'],
+      openSource: 'open',
+      pricingNotes: '所有功能免费，无试用限制或第三方 API 费用。',
+    },
+    keywords: ['Cite AutoLink', '参考文献跳转', 'Word 引文链接'],
+    releases: [],
+    tags: ['writing', 'integration'],
+    discoverReleases: true,
+    publishInShadow: true,
+  },
+  {
     repo: 'quertt/zotero-keyword-highlighter',
     releases: [
       {
@@ -10039,6 +10081,27 @@ export const plugins: PluginInfoBase[] = [
     publishInShadow: true,
   },
   {
+    repo: 'superjackche/paper-autotranslate',
+    summaryZh: '连接自托管的学术 PDF 翻译后端，支持后台排队翻译，并通过 WebDAV 将译文同步回 Zotero。',
+    disclosure: {
+      pricing: ['free'],
+      openSource: 'open',
+      pricingNotes: '插件和后端免费开源。需要自行部署后端，可使用默认的 Index-Translate 或自选模型；第三方 API 和自托管资源按所选服务计费。',
+    },
+    keywords: [
+      'Paper AutoTranslate',
+      '自托管翻译',
+      'PDF 翻译队列',
+      'WebDAV',
+    ],
+    releases: [
+      { targetZoteroVersion: '10', tagName: 'v1.1.0', assetName: 'Paper-AutoTranslate-0.3.3.xpi' },
+    ],
+    tags: ['attachment', 'integration'],
+    discoverReleases: true,
+    publishInShadow: true,
+  },
+  {
     repo: 'Suzuka24/paper-chat-for-zotero',
     releases: [
       {
@@ -10277,6 +10340,20 @@ export const plugins: PluginInfoBase[] = [
       'metadata',
     ],
     discoverReleases: true,
+  },
+  {
+    repo: 'T2ccc/zotero-everything-pdf',
+    summaryZh: '按 PDF 首页的标题和作者匹配本机文件，预览后可补挂缺失附件或替换误挂附件。仅限 Windows，需安装并运行 Everything 的完整版。安装包支持 Zotero 10–11，作者确认在 10.0.11 上测试过。',
+    disclosure: {
+      pricing: ['free'],
+      openSource: 'open',
+      pricingNotes: '插件及所需的 Everything 均免费，查找和匹配在本机完成。',
+    },
+    keywords: ['Everything PDF', '补挂附件', '本地 PDF 匹配'],
+    releases: [],
+    tags: ['attachment'],
+    discoverReleases: true,
+    publishInShadow: true,
   },
   {
     repo: 'TangQi001/zotero-ai-assist',
