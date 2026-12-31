@@ -5787,6 +5787,31 @@ export const plugins: PluginInfoBase[] = [
     publishInShadow: true,
   },
   {
+    repo: 'LemonTeaCHE/ltc-zotero-bridge',
+    summaryZh: '直接用你的 Codex、Claude Code 等外部 Agent 伴读 Zotero，复用你现有的配置、记忆与 Skill；实时感知当前正在看的论文、页码与划词，支持跳转高亮原文、写入插图笔记与跨设备同步。',
+    disclosure: {
+      pricing: ['free'],
+      openSource: 'open',
+      pricingNotes: '插件、配套 MCP Server 与可选中继脚本均免费开源（MIT）。外部 Agent 所需的模型 API 或可选云中继服务（如 Cloudflare Worker）按用户自选服务商另行计费。',
+    },
+    keywords: [
+      'Zotero Bridge',
+      'Codex',
+      'Claude Code',
+      'MCP',
+      '实时阅读上下文',
+      '划词',
+      '原文跳转',
+      '跨设备同步',
+    ],
+    releases: [],
+    tags: [
+      'ai',
+      'integration',
+    ],
+    discoverReleases: true,
+  },
+  {
     repo: 'lemos1235/zotero-putongdoc',
     releases: [
       {
