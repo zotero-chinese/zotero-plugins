@@ -125,8 +125,7 @@ async function getDownloadsCount(owner: string, repo: string) {
         asset => asset.content_type === 'application/x-xpinstall',
       )
       || release.assets.find(asset =>
-        /application\/(?:x-)?zip(?:-compressed)?/.test(asset.content_type),
-      )
+        /application\/(?:x-)?zip(?:-compressed)?/.test(asset.content_type))
       || release.assets[0]
 
     allReleases.push({
