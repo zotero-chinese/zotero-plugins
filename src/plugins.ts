@@ -3468,6 +3468,58 @@ export const plugins: PluginInfoBase[] = [
     publishInShadow: true,
   },
   {
+    repo: 'haitaibaobaobao-sketch/zotero-vocab',
+    nameZh: 'Zotero 生词本',
+    summaryZh: '读英文文献时划词记生词并自动查中文释义，生词本里按记忆曲线复习背诵。',
+    keywords: [
+      '生词本',
+      '背单词',
+      '划词',
+      '单词',
+      '英语学习',
+    ],
+    disclosure: {
+      pricing: [
+        'free',
+      ],
+      openSource: 'open',
+      pricingNotes: '所有功能免费',
+    },
+    releases: [
+      {
+        targetZoteroVersion: '11',
+        tagName: 'v1.0.0',
+        assetName: 'zotero-vocab-1.0.0.xpi',
+      },
+      {
+        targetZoteroVersion: '10',
+        tagName: 'v1.0.0',
+        assetName: 'zotero-vocab-1.0.0.xpi',
+      },
+      {
+        targetZoteroVersion: '9',
+        tagName: 'v1.0.0',
+        assetName: 'zotero-vocab-1.0.0.xpi',
+      },
+      {
+        targetZoteroVersion: '8',
+        tagName: 'v1.0.0',
+        assetName: 'zotero-vocab-1.0.0.xpi',
+      },
+      {
+        targetZoteroVersion: '7',
+        tagName: 'v1.0.0',
+        assetName: 'zotero-vocab-1.0.0.xpi',
+      },
+    ],
+    tags: [
+      'reader',
+      'notes',
+    ],
+    discoverReleases: true,
+    publishInShadow: true,
+  },
+  {
     repo: 'Haizhou-Xu/PaperRove',
     aliases: ['Haizhou-Xu/paper-lens'],
     summaryZh: '在 PDF 侧栏精读、追问和回查引文，可收藏回答与选文、整理笔记并查看本地阅读统计。',
