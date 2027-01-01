@@ -13,21 +13,32 @@ interface ReleaseIdentity {
   xpiDownloadUrl?: Record<string, string>
 }
 
-// Withdraw the releases associated with the incident in 54yyyu/zotero-mcp#955.
+const withdrawnVersions = new Map([
+  [
+    '54yyyu/zotero-mcp',
+    ['0.18.1', '0.18.2'],
+  ], // Incident tracked in 54yyyu/zotero-mcp#955.
+  [
+    'mistmoon1004/zotero-bilingual-reflow',
+    ['1.1.0'],
+  ], // Unsafe HTML rendering in submission #565.
+])
+
 export function isWithdrawnStoreRelease(plugin: RepositoryIdentity, release: ReleaseIdentity): boolean {
   const names = [
     plugin.repo,
     ...(plugin.aliases ?? []),
   ]
-  if (!names.some(name => name.toLowerCase() === '54yyyu/zotero-mcp'))
-    return false
-  const version = /^v?0\.18\.[12]$/i
-  return version.test(release.tagName ?? '') || version.test(release.xpiVersion ?? '')
-    || [
+  const versions = names.flatMap(name => withdrawnVersions.get(name.toLowerCase()) ?? [])
+  const candidates = [
+    release.tagName ?? '',
+    release.xpiVersion ?? '',
+    ...[
       release.customLink ?? '',
       ...Object.values(release.xpiDownloadUrl ?? {}),
-    ]
-      .some(url => /\/v?0\.18\.[12](?:[/?#]|$)/i.test(url))
+    ].flatMap(url => url.split(/[/?#]/)),
+  ]
+  return candidates.some(value => versions.includes(value.replace(/^v/i, '')))
 }
 
 export function filterStorePlugins<T extends RepositoryIdentity>(plugins: T[], identities: RepositoryIdentity[] = plugins, blacklist: BlacklistEntry[] = pluginBlacklist): T[] {
