@@ -141,3 +141,15 @@ test('withdrawn Zotero Agent releases do not return through upstream sync', () =
     aliases: [repo],
   }, withdrawn), true)
 })
+
+test('only the affected Bilingual Reflow release is withdrawn from the store', () => {
+  const plugin = { repo: 'MistMoon1004/zotero-bilingual-reflow' }
+  assert.equal(isWithdrawnStoreRelease(plugin, { tagName: 'v1.1.0' }), true)
+  assert.equal(isWithdrawnStoreRelease(plugin, {
+    tagName: 'latest',
+    xpiDownloadUrl: { github: 'https://github.com/mistmoon1004/zotero-bilingual-reflow/releases/download/v1.1.0/reflow.xpi' },
+  }), true)
+  assert.equal(isWithdrawnStoreRelease(plugin, { xpiVersion: '1.1.0' }), true)
+  assert.equal(isWithdrawnStoreRelease(plugin, { tagName: 'v1.1.1' }), false)
+  assert.equal(isWithdrawnStoreRelease({ repo: 'someone/other-plugin' }, { tagName: 'v1.1.0' }), false)
+})
