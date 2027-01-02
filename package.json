@@ -43,7 +43,7 @@
     "franc-min": "^6.2.0",
     "fs-extra": "^11.4.1",
     "globby": "^16.2.4",
-    "highcharts": "^12.6.2",
+    "highcharts": "^13.1.1",
     "husky": "^9.1.7",
     "jsonc": "^3.0.0",
     "lint-staged": "^17.6.0",
