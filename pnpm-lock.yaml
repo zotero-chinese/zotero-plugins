@@ -171,7 +171,7 @@ importers:
         version: 10.0.0(@typescript-eslint/typescript-estree@8.72.1(typescript@6.0.3))(@typescript-eslint/utils@8.72.1(eslint@10.14.0)(typescript@6.0.3))(@vue/compiler-sfc@3.4.31)(eslint@10.14.0)(ts-declaration-location@1.0.7(typescript@6.0.3))(typescript@6.0.3)
       '@highcharts/dashboards':
         specifier: ^3.6.0
-        version: 3.6.0(highcharts@12.6.2)
+        version: 3.6.0(highcharts@13.1.1)
       '@types/adm-zip':
         specifier: ^0.6.0
         version: 0.6.0
@@ -206,8 +206,8 @@ importers:
         specifier: ^16.2.4
         version: 16.2.4
       highcharts:
-        specifier: ^12.6.2
-        version: 12.6.2
+        specifier: ^13.1.1
+        version: 13.1.1
       husky:
         specifier: ^9.1.7
         version: 9.1.7
@@ -1456,8 +1456,8 @@ packages:
     resolution: {integrity: sha512-iZyKG96/JwPz1N55vj2Ie2vXbhu440zfUfJvSwEqEbeLluk7NnapfGqa7LH0mOsnDxTF85Mx8/dyR6HfqcbmbQ==}
     engines: {node: '>=20'}
 
-  highcharts@12.6.2:
-    resolution: {integrity: sha512-I089uxv6AN2+qIQGhOSzFMjZJFnW+TAuP3WaEj1qRrH7XN3UR8wYzPsoIYX1sDTdQiHl4KJwGd+4bAwhaF1/3w==}
+  highcharts@13.1.1:
+    resolution: {integrity: sha512-k/smhxCgaqHDsuy9ZCWs8FJNTPrbzc8BmMA4M/8f9JMwv9HgmNZjulyWwZ9q9ly6AzHpskL9mhlW8vgsSqnstg==}
     peerDependencies:
       jspdf: ^4.1.0
       svg2pdf.js: ^2.7.0
@@ -2431,9 +2431,9 @@ snapshots:
       '@eslint/core': 1.2.1
       levn: 0.4.1
 
-  '@highcharts/dashboards@3.6.0(highcharts@12.6.2)':
+  '@highcharts/dashboards@3.6.0(highcharts@13.1.1)':
     dependencies:
-      highcharts: 12.6.2
+      highcharts: 13.1.1
 
   '@humanfs/core@0.19.2':
     dependencies:
@@ -3405,7 +3405,7 @@ snapshots:
     dependencies:
       hookified: 1.15.1
 
-  highcharts@12.6.2: {}
+  highcharts@13.1.1: {}
 
   hookified@1.15.1: {}
 
