@@ -42,7 +42,7 @@
     "eslint": "^10.14.0",
     "franc-min": "^6.2.0",
     "fs-extra": "^11.4.1",
-    "globby": "^16.2.4",
+    "globby": "^17.0.0",
     "highcharts": "^12.6.2",
     "husky": "^9.1.7",
     "jsonc": "^3.0.0",
