@@ -12094,6 +12094,19 @@ export const plugins: PluginInfoBase[] = [
     discoverReleases: true,
   },
   {
+    repo: 'xujiboy/zotero-send-to-kindle',
+    summaryZh: '右键点击条目，即可将 PDF 或 EPUB 通过邮件发送到 Kindle，支持批量发送。可使用自己的 SMTP 邮箱或 Apple Mail 发信。仅限 macOS。',
+    disclosure: {
+      pricing: ['free'],
+      openSource: 'open',
+      pricingNotes: '所有功能免费。需自备亚马逊账号、Kindle 设备或 Kindle 应用，以及用于发信的邮箱。',
+    },
+    keywords: ['Send to Kindle', 'Kindle', '发送到 Kindle', '电子书阅读器', '邮件推送'],
+    releases: [],
+    tags: ['attachment', 'integration'],
+    discoverReleases: true,
+  },
+  {
     repo: 'xutaoya/paper-mind',
     releases: [
       {
