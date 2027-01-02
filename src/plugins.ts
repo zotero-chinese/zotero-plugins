@@ -3470,52 +3470,17 @@ export const plugins: PluginInfoBase[] = [
   {
     repo: 'haitaibaobaobao-sketch/zotero-vocab',
     nameZh: 'Zotero 生词本',
-    summaryZh: '读英文文献时划词记生词并自动查中文释义，生词本里按记忆曲线复习背诵。',
-    keywords: [
-      '生词本',
-      '背单词',
-      '划词',
-      '单词',
-      '英语学习',
-    ],
+    summaryZh: '在 PDF 阅读器中添加生词并按间隔复习。点击添加时会将所选单词或短语发送给有道词典查询释义。生词表保存在本地，卸载后仍会保留。',
+    keywords: ['生词本', '背单词', '划词', '单词', '英语学习'],
     disclosure: {
-      pricing: [
-        'free',
-      ],
+      pricing: ['free'],
       openSource: 'open',
-      pricingNotes: '所有功能免费',
+      pricingNotes: '所有功能免费。有道词典查询无需 API 密钥。',
     },
     releases: [
-      {
-        targetZoteroVersion: '11',
-        tagName: 'v1.0.0',
-        assetName: 'zotero-vocab-1.0.0.xpi',
-      },
-      {
-        targetZoteroVersion: '10',
-        tagName: 'v1.0.0',
-        assetName: 'zotero-vocab-1.0.0.xpi',
-      },
-      {
-        targetZoteroVersion: '9',
-        tagName: 'v1.0.0',
-        assetName: 'zotero-vocab-1.0.0.xpi',
-      },
-      {
-        targetZoteroVersion: '8',
-        tagName: 'v1.0.0',
-        assetName: 'zotero-vocab-1.0.0.xpi',
-      },
-      {
-        targetZoteroVersion: '7',
-        tagName: 'v1.0.0',
-        assetName: 'zotero-vocab-1.0.0.xpi',
-      },
+      { targetZoteroVersion: '11', tagName: 'v1.0.0', assetName: 'zotero-vocab-1.0.0.xpi' },
     ],
-    tags: [
-      'reader',
-      'notes',
-    ],
+    tags: ['reader', 'notes'],
     discoverReleases: true,
     publishInShadow: true,
   },
